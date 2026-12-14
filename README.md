@@ -3,7 +3,8 @@
 Bancada reproduzível que mede o desempenho de **PostgreSQL 18** e **MongoDB 8** na
 manipulação de documentos JSON, em **inserções** e **consultas**, em
 **10 mil / 100 mil / 500 mil** de documentos e em **três níveis de
-complexidade** (~2,5 KB, ~16 KB, ~64 KB).
+complexidade** (média de ~3,3 kB, ~5,6 kB e ~8,8 kB, com piso de 3 kB, 5 kB e 8 kB
+por documento).
 
 Dois requisitos governam o projeto, e nenhum deles é o benchmark em si:
 
@@ -37,12 +38,17 @@ docker compose build bench
 
 ./scripts/run-all.sh --list      # mostra as celulas sem executar nada
 ./scripts/run-all.sh --quick     # ~5 min, prova o encanamento de ponta a ponta
-./scripts/run-all.sh             # matriz completa: 96 celulas (90 + 6 de cache frio), varias horas
-./scripts/run-all.sh --concurrency   # acrescenta 24 celulas: 1, 4 e 16 clientes simultaneos
+./scripts/run-all.sh             # matriz completa: 60 celulas (54 + 6 de cache frio), ~4 h
+./scripts/run-all.sh --concurrency   # acrescenta 24 celulas: 1, 4 e 16 clientes simultaneos (84 no total)
 ```
 
-O runner é **resumável por exigência, não por conveniência**: uma passagem são 96
-células e várias horas, e nenhuma execução longa num notebook sobrevive intacta a um
+A matriz são **três grupos de carga**: `G1` (insert unitário), `G2a` (insert em lote)
+e `G4` (as dez consultas). O harness também implementa `G2b` (índices construídos
+depois da carga) e `G3` (carga nativa em massa, `COPY` contra `mongoimport`), que
+**não entram na matriz padrão** e não foram usados nos resultados publicados.
+
+O runner é **resumável por exigência, não por conveniência**: uma passagem são 84
+células e cerca de cinco horas, e nenhuma execução longa num notebook sobrevive intacta a um
 reboot. O estado fica em `results/state/`, cada célula é gravada assim que termina,
 e repetir o comando continua de onde parou.
 
@@ -61,12 +67,11 @@ bind mounts para caminhos Windows passam por 9p e dominariam o tempo medido. O
 
 ### Quanto tempo leva
 
-**Estimativa por extrapolação, não medida:** ~12–16 h por passagem, com margem de ±50 %.
-Base: os tempos medidos até 100k (L1) e em 10k (L2 e L3), escalados linearmente. A maior
-parte **não é consulta**: é carga de dados (cada grupo recria a base e a recarrega), e em
-L3 o tempo de parede é dominado pela geração e pelo parse dos documentos **no cliente**
-(no Mongo L3 com 10k: 55 s de parede para 3 s de tempo de engine). Para trocar a
-estimativa por um número, rode `./scripts/run-all.sh --only L3-100000` e extrapole.
+**Medido**, na execução de 11/12/2026: **15 h 23 min para as três passagens**, ou cerca
+de **5 h por passagem** de 84 células, incluindo a etapa de concorrência. A maior parte
+**não é consulta**: é carga de dados, porque cada grupo recria a base e a recarrega, e o
+tempo de parede inclui a geração e o parse dos documentos **no cliente**, que ficam fora
+do tempo de engine reportado.
 
 ### Concorrência
 
@@ -107,12 +112,16 @@ matemática de percentis não dependem de Docker nem de WSL:
 dotnet test harness\Bench.Tests\Bench.Tests.csproj -c Release
 ```
 
-**177 testes, sem banco vivo.** Entre eles, os de
+**224 testes, sem banco vivo.** Entre eles, os de
 [`CaptureTests.cs`](harness/Bench.Tests/CaptureTests.cs) quebram a paridade de
 propósito, uma linha por vez, para provar que o conferidor pega cada tipo de
 quebra — inclusive o caso em que o valor está certo mas veio do default. Um
 conferidor que aprova tudo é pior que nenhum: daria a aparência de prova sem a
 prova.
+
+> Os dois testes de `HarnessCpuTests` medem a fração de CPU do próprio processo de
+> teste e dependem da máquina estar ociosa; numa máquina carregada eles falham sem
+> que haja defeito no que medem.
 
 > Não passe `--nologo` nem outras opções do `dotnet test` clássico: com o
 > Microsoft.Testing.Platform elas são repassadas ao executável de teste, que as
@@ -163,7 +172,7 @@ docker compose --profile tools run --rm --entrypoint /opt/report/BenchReport ben
 | `infra/` | `postgresql.conf`, `mongod.conf` e `init.sql` — a matriz de paridade |
 | `harness/Bench/` | núcleo: gerador, adapters, contadores, catálogo de consultas |
 | `harness/Bench.Report/` | agregação e figuras (o único projeto com ScottPlot) |
-| `harness/Bench.Tests/` | 177 testes que rodam sem banco vivo |
+| `harness/Bench.Tests/` | 224 testes que rodam sem banco vivo |
 | `scripts/` | orquestração das células e preparação do ambiente |
 | `docs/` | metodologia, paridade, ameaças à validade, exemplos |
 | `results/` | saída (ignorado pelo git) |
@@ -185,5 +194,6 @@ Documentação e relatório em **português**; identificadores de código em ing
 ```
 
 O `.vhdx` do WSL2 **não encolhe sozinho** quando os volumes são destruídos: cresce
-até o pico (~15–25 GB numa célula L3@500k, estimativa) e fica. `--compact` documenta o
+até o pico e fica. A maior célula, L3@500k, ocupa ~3,1 GB de dados e índices no
+PostgreSQL e ~2,1 GB no MongoDB, mais WAL e journal. `--compact` documenta o
 `wsl --shutdown` + `Optimize-VHD` para recuperar o espaço ao fim da bancada.

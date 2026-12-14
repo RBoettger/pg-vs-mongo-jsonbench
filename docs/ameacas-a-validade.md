@@ -235,16 +235,18 @@ compressão por nível medir duas variáveis ao mesmo tempo (ver
 ### 2.7 Escolha de índice como fonte de viés
 
 Um GIN `jsonb_path_ops` sobre `doc->'items'` indexaria **uma entrada por
-valor-folha** — ~1 760 por documento em L3, contra ~30 do `{"items.sku":1}` do
-Mongo. Uma assimetria de ~58× em tamanho e tempo de construção, criada **pela
+valor-folha** — ~180 por documento em L3, contra ~6,5 do `{"items.sku":1}` do
+Mongo. Uma assimetria de ~28× em tamanho e tempo de construção, criada **pela
 escolha de índice, não pelas engines**.
 
 **Mitigação:** a função `doc_skus(doc)` IMMUTABLE extrai só os SKUs, e o GIN indexa
-`text[]`. Os dois lados ficam com ~30 entradas por documento. O harness **confere**
+`text[]`. Os dois lados ficam com o mesmo número de entradas por documento (~6 em L1,
+~6,5 em L2 e L3). O harness **confere**
 a contagem de entradas dos dois lados e reclama se divergirem mais de 2%.
 
-A variante indexada da Q6 (GIN `jsonb_ops` sobre o documento inteiro) seria 2,53
-bilhões de entradas em L3@500k (estimativa: ~1,27). **Fica restrita a L1**, e o relatório diz por quê.
+A variante indexada da Q6 (GIN `jsonb_ops` sobre o documento inteiro) seria de ~152
+milhões de entradas em L3@500k (304 folhas por documento), contra ~52 milhões em L1.
+**Fica restrita a L1**, e o relatório diz por quê.
 
 ### 2.8 Pausas de GC no cliente
 
@@ -341,8 +343,9 @@ desenho** antes de produzir qualquer número citável. Ficam como ameaças a dec
 6. **Estrangulamento é fato, não defeito.** Com N clientes o teto de 4 CPUs do banco é
    justamente o recurso disputado, e fica registrado por janela (`throttle_fraction`) em vez
    de virar aviso.
-7. **Achado: o PostgreSQL foi morto por falta de memória com o lote normal de L3.** Com 16
-   clientes enviando o lote do grupo principal de L3 (200 documentos de ~70 KB, ~13 MB cada) ao
+7. **Achado, com os documentos maiores de um desenho anterior: o PostgreSQL foi morto por
+   falta de memória.** Com 16 clientes enviando um lote de L3 de 200 documentos de ~70 KB
+   (~13 MB cada) ao
    mesmo tempo, o container do PostgreSQL foi encerrado pelo OOM killer do kernel (`client
    backend was terminated by signal 9`; `OOMKilled=true`), com o limite de **4 GB, igual ao do
    Mongo**. Aconteceu na célula real (100k documentos) e foi reproduzido com 10k. Medido por
@@ -352,14 +355,16 @@ desenho** antes de produzir qualquer número citável. Ficam como ameaças a dec
    MongoDB completou a mesma carga dentro do mesmo limite.
 
    **O que se fez:** o lote da etapa de concorrência passou a ser limitado por **bytes em
-   voo** (3,5 MB por lote, o de L1 com 1000 documentos), **igual para as duas engines**:
-   L1 = 1000 documentos (inalterado), L3 = **54** (contra 200 no grupo principal). Com isso o
-   pico de memória anônima (mesma amostragem, 10k) caiu para ~1,3 GB. Não se aumentou o limite de memória de nenhum
-   banco, porque isso quebraria a paridade 4 GB / 4 GB.
+   voo** (3,5 MB por lote), **igual para as duas engines**. Com isso o pico de memória
+   anônima (mesma amostragem, 10k) caiu para ~1,3 GB. Não se aumentou o limite de memória de
+   nenhum banco, porque isso quebraria a paridade 4 GB / 4 GB.
 
-   **Como ler:** o W2 concorrente **não é comparável** em documentos/s com o W2 do grupo
-   principal (lotes de 54 contra 200 em L3). E o OOM em si é um resultado, e não só um
-   obstáculo: com lotes grandes e muitos clientes o PostgreSQL precisa de bem mais memória
+   **Na configuração publicada o teto não corta nada.** Com o lote de 50 documentos dos três
+   níveis, o maior lote é de ~0,5 MiB em L3, bem abaixo dos 3,5 MB, e a etapa de concorrência
+   usa o **mesmo lote do grupo principal**. O achado fica registrado porque descreve um limite
+   real do PostgreSQL sob memória fixa, não porque afete os números deste repositório.
+
+   **Como ler:** o OOM é um resultado, e não só um obstáculo: com lotes grandes e muitos clientes o PostgreSQL precisa de bem mais memória
    transitória por conexão que o MongoDB, num limite igual. Vale em **memória fixa**; com
    mais memória o resultado seria outro, e com `work_mem` ou `max_connections` menores
    também. A amostragem de memória foi feita só a 10k documentos.

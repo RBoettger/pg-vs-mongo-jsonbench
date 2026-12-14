@@ -256,7 +256,15 @@ docker compose down -v
 | G3 | W3 — carga nativa em massa | base **vazia**, índices criados |
 | G4 | Bloco de leitura Q1–Q10 | base carregada, todos os índices |
 
-5 grupos × 3 escalas × 3 níveis × 2 engines = **90 células**, mais **6 de cache frio** em 500k (3 níveis × 2 engines) = **96 por passagem** (a escala de 1M foi retirada por decisão do usuário, por custo de execução).
+A **matriz padrão** usa três destes grupos: G1, G2a e G4. O G2b e o G3 estão
+implementados e podem ser pedidos à mão (`--group g2b`, `--group g3`), mas **não
+entram na matriz** e não foram usados nos resultados publicados: há um único tipo de
+inserção em lote, como no artigo.
+
+3 grupos × 3 escalas × 3 níveis × 2 engines = **54 células**, mais **6 de cache frio**
+em 500k (3 níveis × 2 engines) = **60 por passagem**; com a etapa de concorrência
+(seção 9), **84**. As três passagens somaram **252 células**. A escala de 1M foi
+retirada por decisão do usuário, por custo de execução.
 
 **Só um SGBD de pé por vez** — sem disputa de CPU ou de I/O. A exceção é o portão
 de correção, que sobe os dois: ali não se mede tempo, só correção.
@@ -292,20 +300,19 @@ statement solto em autocommit já é sua própria transação, com exatamente um
 de WAL no fim — mesma durabilidade, e sem os dois round trips extras por lote que
 o `InsertMany` do Mongo não paga.
 
-**Orçamento de lote em bytes, não em documentos.** Mil documentos de 64 KB são
-64 MB, acima do limite de 48 MB de mensagem do MongoDB: o driver dividiria o lote
-em silêncio e a paridade de "um comando de rede" morreria sem aviso.
+**Lote de 50 documentos nos três níveis**, um `commit` por lote, como no artigo.
 
 | Nível | Docs/lote | Pior caso |
 |---|---|---|
-| L1 | 1 000 | ~3,3 MiB |
-| L2 | 500 | ~10,6 MiB |
-| L3 | 200 | ~16,9 MiB |
+| L1 | 50 | ~0,2 MiB |
+| L2 | 50 | ~0,3 MiB |
+| L3 | 50 | ~0,5 MiB |
 
 O pior caso usa um teto **analítico** derivado do jitter do gerador, não um máximo
-medido numa amostra: a cauda de 500k documentos vai mais longe que a de 500. O
-harness confere esse produto contra o `maxMessageSizeBytes` que o servidor
-declara, e aborta se não couber.
+medido numa amostra. O harness confere esse produto contra o `maxMessageSizeBytes`
+que o servidor declara e aborta se não couber: com documentos maiores, um lote de mil
+documentos passaria do limite de 48 MB de mensagem do MongoDB, o driver o dividiria
+em silêncio e a paridade de "um comando de rede" morreria sem aviso.
 
 ### W3 — carga nativa em massa
 
@@ -365,13 +372,12 @@ justificativa de cada uma. Em resumo:
 Duas escolhas que merecem explicação:
 
 **Q5 usa `doc_skus(doc)`, não um GIN sobre `doc->'items'`.** O `jsonb_path_ops`
-cria uma entrada por valor-folha, e `items[]` em L3 tem ~1 760 folhas por
-documento — 880 milhões de entradas em 500k, contra ~30 do `{"items.sku":1}` do
-Mongo. Essa assimetria de ~58× seria criada pela escolha de índice, não pelas
-engines.
+cria uma entrada por valor-folha, e `items[]` em L3 tem ~180 folhas por documento
+— 90 milhões de entradas em 500k, contra ~6,5 do `{"items.sku":1}` do Mongo. Essa
+assimetria de ~28× seria criada pela escolha de índice, não pelas engines.
 
 **Q8 agrupa por `items[].category` (12 valores), não por sku.** Por sku, L3 com 500k
-daria ~2,5 milhões de grupos: as duas engines derramariam para disco e a consulta
+daria milhões de grupos: as duas engines derramariam para disco e a consulta
 mediria *spilling*, levando minutos por execução. Com 12 grupos a medição é do
 custo de **desnormalizar o array**, que é o que a Q8 existe para medir — e esse
 custo cresce com o nível por construção (6, 25 e 30 itens por documento).
@@ -404,15 +410,15 @@ só então move para o TOAST. Para chegar à tabela TOAST, o tamanho **já compr
 precisa passar de 2 032 B.
 
 **Correção de uma suposição anterior.** Esta seção dizia que JSON comprime 3–5×, o
-que deixaria L1 (2,5 KB → ~600 B) *inline*. O servidor real mostrou outra coisa: o
-lz4 comprime este JSON **1,29× em L1, 2,12× em L2 e 3,15× em L3** — a razão cresce
-com o tamanho do documento, porque há mais contexto repetido para o compressor
-achar. Um documento de 2,9 KB vira ~2,3 KB, que ainda passa de 2 032 B, e vai para
-a tabela TOAST. **Os três níveis ficam fora da linha.**
+que deixaria o menor nível *inline*. O servidor real mostrou outra coisa: o lz4
+comprime este JSON **1,32× em L1, 1,52× em L2 e 1,71× em L3** (média das células
+medidas) — a razão cresce com o tamanho do documento, porque há mais contexto
+repetido para o compressor achar. Um documento de 3,3 kB vira ~2,5 kB, que ainda
+passa de 2 032 B, e vai para a tabela TOAST. **Os três níveis ficam fora da linha.**
 
 Isso é coerente com o requisito original — o menor nível ter pelo menos 2 KB para
 ser atingido pelo limiar de TOAST — mas muda a leitura do eixo: ele mede a
-**intensidade** de TOAST (2 → 5 → 12,6 chunks por documento), e não a presença ou
+**intensidade** de TOAST (2,00 → 2,32 → 3,01 chunks por documento), e não a presença ou
 ausência dele. Não há um nível *inline* para servir de controle; o controle de
 detoast é a **Q2** (indexada, o filtro não detoasta) **dentro de cada nível**.
 
@@ -421,28 +427,28 @@ gen-budget`), não estimados:
 
 | | L1 | L2 | L3 |
 |---|---|---|---|
-| Piso por documento | 2 500 B | 16 000 B | 64 000 B |
-| mín / p50 / máx | 2 500 / 2 800 / 3 076 | 16 000 / 17 696 / 19 199 | 64 000 / 70 460 / 76 798 |
-| Média (desvio) | 2 784 (138) | 17 680 (880) | 70 447 (3 579) |
-| Folhas por documento | 91 | 602 | 2 531 |
-| Fração de texto livre | 23,1 % | 23,8 % | 22,1 % |
-| Projeção em 500k | 1,3 GiB | 8,3 GiB | 32,8 GiB |
-| Regime no PostgreSQL (medido) | out-of-line, **2,00** chunks, 1,29× | out-of-line, **5,00** chunks, 2,12× | out-of-line, **12,6** chunks, 3,15× |
+| Piso por documento | 3 000 B | 5 000 B | 8 000 B |
+| mín / p50 / máx | 3 000 / 3 330 / 3 657 | 5 000 / 5 572 / 6 317 | 8 000 / 8 868 / 9 599 |
+| Média (desvio) | 3 324 (162) | 5 556 (273) | 8 843 (441) |
+| Folhas por documento | 104 | 190 | 304 |
+| Fração de texto livre | 21,2 % | 21,2 % | 21,9 % |
+| Projeção em 500k | 1,5 GiB | 2,6 GiB | 4,1 GiB |
+| Regime no PostgreSQL (medido) | out-of-line, **2,00** chunks, 1,32× | out-of-line, **2,32** chunks, 1,52× | out-of-line, **3,01** chunks, 1,71× |
 
-**Piso por documento, não média.** Se o L1 tivesse média de 2,5 KB com distribuição
-de 1,5 a 3,5 KB, um terço dos documentos cairia no regime sem compressão e o nível
-seria impuro. O preenchimento é conteúdo realista — nunca lixo aleatório, que é
+**Piso por documento, não média.** Se o L1 tivesse média de 3 kB com distribuição de
+2 a 4 kB, parte dos documentos cairia no regime sem compressão e o nível seria
+impuro. O preenchimento é conteúdo realista — nunca lixo aleatório, que é
 incompressível e falsearia as razões de compressão.
 
 ### 6.1 A fração de texto livre é constante, e isso é de propósito
 
 A primeira versão do gerador dava a `notes` 52,7 % do documento em L1, 31,9 % em L2
-e 24,7 % em L3 — fração **variando com o nível**. Como linguagem natural comprime
-~2,5–3× e estrutura JSON repetitiva comprime ~4–5×, a figura "razão de compressão
-por nível" estaria medindo duas coisas ao mesmo tempo: a mudança de estrutura **e**
-a mudança da mistura texto/estrutura.
+e 24,7 % em L3 — fração **variando com o nível**. Como linguagem natural e estrutura
+JSON repetitiva comprimem em razões diferentes, a figura "razão de compressão por
+nível" estaria medindo duas coisas ao mesmo tempo: a mudança de estrutura **e** a
+mudança da mistura texto/estrutura.
 
-A correção foi adicionar estrutura até a fração de texto ficar constante em ~23 %
+A correção foi adicionar estrutura até a fração de texto ficar constante em ~21 %
 nos três níveis. Agora o eixo de complexidade varia estrutura com a mistura fixa.
 
 ### 6.2 Invariante de seletividade
@@ -516,7 +522,7 @@ unitárias vem da durabilidade.
 | Clientes | 1, 4 e 16 (o container do banco tem 4 CPUs) |
 | Níveis e escala | L1 e L3, 100k documentos |
 | Leituras (`G5r`) | Q2 (igualdade indexada), Q4 (containment indexado), Q10 (varredura) |
-| Escritas (`G5w`) | W1 (insert unitário) e W2 (insert em lote). **Lote do W2 limitado por bytes em voo** (3,5 MB): L1 = 1000 documentos, L3 = 54, e não 200. Ver [ameaças](ameacas-a-validade.md), seção 2.13, item 7 |
+| Escritas (`G5w`) | W1 (insert unitário) e W2 (insert em lote), com o mesmo lote de 50 documentos do grupo principal. O teto de bytes em voo (3,5 MB) continua armado, mas não corta nada nestes tamanhos. Ver [ameaças](ameacas-a-validade.md), seção 2.13, item 7 |
 | Janela | tempo fixo por carga: Q2 e Q4 10 s, Q10 30 s, W1 15 s, W2 20 s, mais 3 s de aquecimento descartado |
 | Células | 2 níveis × 2 grupos × 3 contagens de clientes × 2 engines = **24** |
 

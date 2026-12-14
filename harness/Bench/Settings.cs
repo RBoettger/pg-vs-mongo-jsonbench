@@ -347,10 +347,10 @@ public static class Settings
     /// Ver DocIds: gerar um documento de L3 na janela mediria o cliente, nao o banco.
     public const int ConcurrencyBodies = 512;
 
-    /// Orcamento de BYTES por lote na etapa de concorrencia (~3,5 MB, o mesmo de um lote
-    /// de L1 com 1000 documentos).
+    /// Orcamento de BYTES por lote na etapa de concorrencia (~3,5 MB).
     ///
-    /// MEDIDO: com o lote normal de L3 (200 documentos de ~70 KB = ~13 MB) e 16 clientes,
+    /// MEDIDO, com os documentos maiores de um desenho anterior: com um lote de L3 de 200
+    /// documentos de ~70 KB (~13 MB) e 16 clientes,
     /// o container do PostgreSQL foi MORTO pelo OOM killer do kernel (limite de 4 GB, o
     /// mesmo do Mongo). A memoria anonima pulou de 0,3 GB para 2,57 GB em 2 segundos: ~140
     /// MB transitorios por backend (parametros, parse para jsonb, compressao de TOAST), mais
@@ -362,7 +362,9 @@ public static class Settings
     public const int ConcurrencyBatchBudgetBytes = 3_500_000;
 
     /// Documentos por lote do W2 concorrente: o menor entre o lote do nivel e o orcamento.
-    /// L1: 1000 (inalterado). L2: 218. L3: 54 (contra 200 no grupo principal).
+    /// Com o lote de 50 documentos dos tres niveis o orcamento nao corta nada (o maior lote,
+    /// o de L3, tem ~0,5 MiB), entao a etapa de concorrencia usa o mesmo lote do grupo
+    /// principal. O teto continua armado para o caso de os documentos voltarem a crescer.
     public static int ConcurrencyBatchDocs(ComplexitySpec spec) =>
         Math.Max(1, Math.Min(spec.BatchDocs, ConcurrencyBatchBudgetBytes / spec.MinBytes));
 
