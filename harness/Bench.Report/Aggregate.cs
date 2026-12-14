@@ -100,8 +100,18 @@ public static class Aggregate
 
             // Celulas G5: o numero de clientes entra no nome do grupo, para o
             // Aggregate.Get achar cada contagem sem mudar o esquema do CSV.
+            //
+            // Celulas de CACHE FRIO: mesmo tratamento, com o sufixo _cold. Sem ele,
+            // a 500k cada cenario de leitura entra DUAS vezes por passagem (uma com
+            // cache quente e outra com cache frio) sob a mesma chave, e a
+            // consolidacao tira a media das duas -- o que nao e nem uma coisa nem
+            // outra, infla o CV e marca a celula como instavel. Com o sufixo,
+            // "G4_Reads" passa a ser so o cache quente, que e o que o artigo analisa,
+            // e o cache frio fica em "G4_Reads_cold", disponivel e separado.
             bool conc = c.Clients > 0;
-            string grp = conc ? $"{c.Group}_c{c.Clients}" : c.Group;
+            string grp = conc ? $"{c.Group}_c{c.Clients}"
+                       : c.ColdCache ? $"{c.Group}_cold"
+                       : c.Group;
 
             TidyRow R(string level, string metric, double value, string queryId = "") =>
                 new(c.Pass, c.Engine, c.Level, c.Scale, grp, workload, queryId,
@@ -112,7 +122,14 @@ public static class Aggregate
             {
                 if (a.Ops > 0)
                 {
-                    rows.Add(R("A", "engine_us_per_op", a.TotalPerOp));
+                    // engine_us_per_op e a latencia do SGBD: planejamento + execucao +
+                    // sincronizacao. No PostgreSQL o planejamento vem a parte, em
+                    // PlanMicros, e precisa ser somado; no MongoDB o opLatencies ja o
+                    // inclui e PlanMicros e zero. Sem a soma, o PostgreSQL apareceria
+                    // mais rapido do que e, contra um numero do Mongo que conta o
+                    // planejamento.
+                    rows.Add(R("A", "engine_us_per_op", a.TotalPerOp + a.PlanMicros / a.Ops));
+                    rows.Add(R("A", "plan_us_per_op", a.PlanMicros / a.Ops));
                     rows.Add(R("A", "work_us_per_op", a.WorkPerOp));
                     rows.Add(R("A", "durability_us_per_op", a.DurabilityPerOp));
                     rows.Add(R("A", "ops", a.Ops));
@@ -140,7 +157,9 @@ public static class Aggregate
             {
                 if (qa.Ops > 0)
                 {
-                    rows.Add(R("A", "engine_us_per_op", qa.TotalPerOp, qid));
+                    rows.Add(R("A", "engine_us_per_op",
+                        qa.TotalPerOp + qa.PlanMicros / qa.Ops, qid));
+                    rows.Add(R("A", "plan_us_per_op", qa.PlanMicros / qa.Ops, qid));
                     rows.Add(R("A", "work_us_per_op", qa.WorkPerOp, qid));
                 }
                 if (qa.BlocksRead + qa.BlocksHit > 0)

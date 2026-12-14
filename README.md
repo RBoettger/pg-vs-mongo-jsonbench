@@ -158,7 +158,7 @@ docker compose --profile tools run --rm --entrypoint /opt/report/BenchReport ben
 |---|---|
 | `results/relatorio.md` | o relatório, com a prova de paridade e o que **não** foi medido |
 | `results/figures/*.png` | 15 figuras, inclusive as duas centrais: tempo por consulta × nível, e custo de detoast |
-| `results/aggregated/tidy.csv` | uma linha por medida: `pass, engine, complexity, scale, group, workload, query_id, measure_level, metric, value` |
+| `results/aggregated/tidy.csv` | uma linha por medida: `pass, engine, complexity, scale, group, workload, query_id, measure_level, metric, value`. O `group` traz o sufixo `_cold` nas células de cache frio e `_cN` nas de concorrência, para que não se misturem com as demais na consolidação |
 | `results/aggregated/consolidado.csv` | média entre passagens, com CV e marcação de célula instável |
 | `results/aggregated/lotes.csv` | série temporal de vazão, que expõe as paradas de checkpoint |
 | `results/raw/*.json` | o registro completo de cada célula |

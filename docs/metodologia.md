@@ -62,7 +62,13 @@ PostgreSQL um número que exclui o fsync contra um número do Mongo que o inclui
 |---|---|---|
 | **Trabalho de engine** | `pg_stat_statements.total_exec_time` | `latencyStats.writes.latency` − espera de journal |
 | **Espera de durabilidade** | `pg_stat_io` com `object='wal'`, `context='normal'`, `backend_type='client backend'`: `fsync_time` + `write_time` | `wiredTiger.log`: `"log sync time duration (usecs)"` |
-| **Total** | soma dos dois | `latencyStats.writes.latency` |
+| **Planejamento** | `pg_stat_statements.total_plan_time` (`track_planning = on`) | já dentro do `opLatencies` |
+| **Total** | soma dos três | `latencyStats.writes.latency` |
+
+O **planejamento entra no total**. No PostgreSQL ele vem num contador à parte e é
+somado pelo relatório (`plan_us_per_op` no CSV, já incluído em `engine_us_per_op`);
+no MongoDB o `opLatencies` já o conta. Sem essa soma o PostgreSQL apareceria mais
+rápido do que é, contra um número do Mongo que inclui o planejamento.
 
 Três ganhos sobre o desenho original:
 
@@ -100,28 +106,35 @@ os fsyncs dos *nossos* commits (`client backend`) ficam à parte do trabalho do
 entre as threads**: inclui o flusher de journal em segundo plano e as trocas de
 arquivo de journal, não só o `j:true` dos nossos inserts. Medido (10k documentos):
 
-| | syncs por lote (esperado: 1) | sync ÷ latência total |
+Com os documentos maiores de um desenho anterior (lotes de 1 000, 500 e 200) isso
+apareceu de forma grosseira: 1,20, 1,45 e 1,64 syncs por lote, e em L3 a razão sync ÷
+latência chegou a **103 %** — o sync "gastava" mais tempo que o comando inteiro, e o
+trabalho derivado (total − sync) dava **negativo**. Repetindo as *mesmas* células, a
+razão foi de 57 % para **116 %** em L1 e de 103 % para **208 %** em L3.
+
+**Na configuração publicada o contador se comportou de forma consistente**, o que não
+anula a ressalva, mas delimita onde ela mordeu. Nas 54 células de escrita das três
+passagens:
+
+| | syncs por operação (esperado: 1) | sync ÷ latência total |
 |---|---|---|
-| L1 (lote de 1 000) | 1,20 | 57 % |
-| L2 (lote de 500) | 1,45 | 84 % |
-| L3 (lote de 200) | 1,64 | **103 %** |
+| W1, inserção unitária | 1,00 | 89 % a 93 % |
+| W2, lote de 50 | 1,00 | 59 % a 75 % |
 
-Em L3 o sync "gasta" mais tempo que o comando inteiro, então o trabalho derivado
-(total − sync) dá **negativo** (−98 909 µs em 3,18 s). Isso não é ruído: o contador
-mede mais do que a nossa escrita. A conferência de consistência pegou o caso, que é
-o motivo de ela existir.
-
-**E a margem não é estável.** Repetindo as *mesmas* células, a razão sync ÷ latência
-foi de 57 % para **116 %** em L1 e de 103 % para **208 %** em L3. Uma primeira versão
-deste documento tratava o excesso como "limite" (durabilidade ≤, trabalho ≥) com um
-aviso acima de 15 %; os dados desmentiram isso — com a margem indo de ~3 % a 108 %
-na mesma célula, nenhum limiar separa "normal" de "anormal", e o "limite inferior"
-de trabalho cai em zero em 2 de 5 células, o que não informa nada.
+Nenhuma célula passou de 100 %, e o trabalho derivado nunca deu negativo. Uma primeira versão deste documento tratava o excesso como "limite"
+(durabilidade ≤, trabalho ≥) com um aviso acima de 15 %; os dados daquele desenho
+desmentiram isso — com a margem indo de ~3 % a 108 % na mesma célula, nenhum limiar
+separava "normal" de "anormal".
 
 **O que se faz:** o **total** (`latencyStats.writes`) é exato e é o que se compara.
-A divisão trabalho/durabilidade **não é mensurável no MongoDB** com os contadores
-nativos, e o relatório **não a apresenta**: tabelas mostram `n/d` e a figura mostra
-uma barra única com o total. O PostgreSQL mantém a divisão, porque lá ela é exata.
+Como o contador de sync do MongoDB **não é atribuível por construção**, o relatório
+não arrisca a divisão para ele: tabelas mostram `n/d` e a figura mostra uma barra
+única com o total. O PostgreSQL mantém a divisão, porque lá ela é exata.
+
+Essa é uma escolha conservadora do relatório, e não uma afirmação de que o número do
+MongoDB seja inútil: nesta rodada ele foi consistente (tabela acima), e por isso o
+artigo que a analisa cita a espera de journal do MongoDB, sempre ao lado da ressalva
+de que o contador é global.
 Os brutos ficam nos dados (`log_sync_us`, `lat_writes_us`, e `durability_capped_us`
 com o quanto o trabalho derivado foi cortado em zero), para diagnóstico.
 
