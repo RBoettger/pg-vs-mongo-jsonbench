@@ -1,0 +1,6 @@
+{
+  "Key": "p1-Postgres-L2-10000-G4_Reads-explain",
+  "problems": [
+    "Q4 em Postgres: o plano nao usa o indice esperado \u0027docs_tags_gin\u0027. Seq scan ou COLLSCAN inesperado e bug de configuracao, nao resultado."
+  ]
+}

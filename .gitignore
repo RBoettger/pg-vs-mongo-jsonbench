@@ -1,0 +1,16 @@
+# saida de build. No Windows vai para %LOCALAPPDATA%\bt por causa do MAX_PATH;
+# ver Directory.Build.props.
+bin/
+obj/
+
+# resultados e dados gerados: regeneraveis e grandes (1M de L3 sao ~65 GiB)
+results/*
+!results/.gitkeep
+datasets/*
+!datasets/.gitkeep
+
+.env
+*.user
+
+# saida de testes
+TestResults/

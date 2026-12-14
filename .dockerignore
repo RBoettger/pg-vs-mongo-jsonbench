@@ -1,0 +1,12 @@
+# o contexto de build nao precisa de nada disso, e results/ pode ter dezenas de GB
+results/
+datasets/
+docs/
+scripts/
+**/bin/
+**/obj/
+harness/Bench.Tests/
+*.json
+!harness/**/*.json
+.git/
+.env

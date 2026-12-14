@@ -1,0 +1,1011 @@
+10:58:54  passagem 1 | niveis: L1 L2 L3 | escalas: 10000 100000 500000 | grupos: G1 G2a G4
+10:58:54  matriz completa
+10:58:54  construindo a imagem do harness
+#23 resolving provenance for metadata file
+#23 DONE 0.0s
+ Image jsonbench-harness:local Built 
+10:59:19  === portao de correcao: L1 com 10000 documentos ===
+ Container jsonbench-bench-run-56edd536e5ad Creating 
+ Container jsonbench-bench-run-56edd536e5ad Created 
+Portao de correcao: L1 com 10,000 documentos, as duas engines
+  Postgres: 10,000 documentos, 5 indices
+  Mongo: 10,000 documentos, 5 indices
+  indices equivalentes: tags 39,963, skus 60,072 nos dois lados
+  Q1: 1 linhas, identico nas duas (3 conjuntos de parametros)
+  Q2: 652 linhas, identico nas duas (3 conjuntos de parametros)
+  Q3: 74 linhas, identico nas duas (3 conjuntos de parametros)
+  Q4: 2,458 linhas, identico nas duas (3 conjuntos de parametros)
+  Q5: 23 linhas, identico nas duas (3 conjuntos de parametros)
+  Q6: 2,998 linhas, identico nas duas (3 conjuntos de parametros)
+  Q7: 6 linhas, identico nas duas (3 conjuntos de parametros)
+  Q8: 12 linhas, identico nas duas (3 conjuntos de parametros)
+  Q9: 1,000 linhas, identico nas duas (3 conjuntos de parametros)
+  Q10: 1,636 linhas, identico nas duas (3 conjuntos de parametros)
+Portao de correcao: APROVADO. Pode medir.
+10:59:42  === portao de correcao: L2 com 10000 documentos ===
+ Container jsonbench-bench-run-1c8cd8edffdc Creating 
+ Container jsonbench-bench-run-1c8cd8edffdc Created 
+Portao de correcao: L2 com 10,000 documentos, as duas engines
+  Postgres: 10,000 documentos, 5 indices
+  Mongo: 10,000 documentos, 5 indices
+  indices equivalentes: tags 54,959, skus 64,875 nos dois lados
+  Q1: 1 linhas, identico nas duas (3 conjuntos de parametros)
+  Q2: 630 linhas, identico nas duas (3 conjuntos de parametros)
+  Q3: 100 linhas, identico nas duas (3 conjuntos de parametros)
+  Q4: 2,500 linhas, identico nas duas (3 conjuntos de parametros)
+  Q5: 34 linhas, identico nas duas (3 conjuntos de parametros)
+  Q6: 2,947 linhas, identico nas duas (3 conjuntos de parametros)
+  Q7: 6 linhas, identico nas duas (3 conjuntos de parametros)
+  Q8: 12 linhas, identico nas duas (3 conjuntos de parametros)
+  Q9: 1,000 linhas, identico nas duas (3 conjuntos de parametros)
+  Q10: 1,677 linhas, identico nas duas (3 conjuntos de parametros)
+Portao de correcao: APROVADO. Pode medir.
+11:00:11  === portao de correcao: L3 com 10000 documentos ===
+ Container jsonbench-bench-run-3905ff40224d Creating 
+ Container jsonbench-bench-run-3905ff40224d Created 
+Portao de correcao: L3 com 10,000 documentos, as duas engines
+  Postgres: 10,000 documentos, 5 indices
+  Mongo: 10,000 documentos, 5 indices
+  indices equivalentes: tags 59,962, skus 65,182 nos dois lados
+  Q1: 1 linhas, identico nas duas (3 conjuntos de parametros)
+  Q2: 634 linhas, identico nas duas (3 conjuntos de parametros)
+  Q3: 100 linhas, identico nas duas (3 conjuntos de parametros)
+  Q4: 2,430 linhas, identico nas duas (3 conjuntos de parametros)
+  Q5: 32 linhas, identico nas duas (3 conjuntos de parametros)
+  Q6: 3,016 linhas, identico nas duas (3 conjuntos de parametros)
+  Q7: 6 linhas, identico nas duas (3 conjuntos de parametros)
+  Q8: 12 linhas, identico nas duas (3 conjuntos de parametros)
+  Q9: 1,000 linhas, identico nas duas (3 conjuntos de parametros)
+  Q10: 1,645 linhas, identico nas duas (3 conjuntos de parametros)
+Portao de correcao: APROVADO. Pode medir.
+11:00:45  ordem das engines nesta passagem: mongo postgres
+11:00:45  === p1-mongo-L1-10000-G1 ===
+ Container jsonbench-bench-run-e087f1356d45 Creating 
+ Container jsonbench-bench-run-e087f1356d45 Created 
+[p1-Mongo-L1-10000-G1_InsertSingle] 175.7s de parede
+  Nivel A: 7,321.0 us/op = 655.1 de trabalho + 6,665.9 de durabilidade  (20,000 ops)
+  log de escrita: 1,951 bytes/doc
+  Nivel C: 3.038 s de CPU por mil docs, 6,705 bytes escritos/doc, pico de 552 MiB
+  disco: 60 MiB (2,102 B/doc), indices 9 MiB, compressao 1.95x
+11:03:52    volume: 260 MiB
+11:03:53    concluida em 188s
+11:04:13  === p1-postgres-L1-10000-G1 ===
+ Container jsonbench-bench-run-005ae88bcd3c Creating 
+ Container jsonbench-bench-run-005ae88bcd3c Created 
+[p1-Postgres-L1-10000-G1_InsertSingle] 102.5s de parede
+  Nivel A: 3,923.9 us/op = 373.4 de trabalho + 3,550.5 de durabilidade  (20,000 ops)
+  log de escrita: 2,593 bytes/doc
+  Nivel C: 0.967 s de CPU por mil docs, 15,755 bytes escritos/doc, pico de 359 MiB
+  disco: 94 MiB (3,277 B/doc), indices 9 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:06:05    volume: 252 MiB
+11:06:06    concluida em 113s
+11:06:26  === p1-mongo-L1-10000-G2a ===
+ Container jsonbench-bench-run-f4a5d606b5f5 Creating 
+ Container jsonbench-bench-run-f4a5d606b5f5 Created 
+[p1-Mongo-L1-10000-G2a_BatchIndexesFirst] 6.7s de parede
+  Nivel A: 11,517.4 us/op = 3,612.9 de trabalho + 7,904.5 de durabilidade  (200 ops)
+  log de escrita: 1,563 bytes/doc
+  Nivel C: 0.286 s de CPU por mil docs, 1,644 bytes escritos/doc, pico de 353 MiB
+  disco: 18 MiB (1,925 B/doc), indices 2 MiB, compressao 2.01x
+11:06:44    volume: 218 MiB
+11:06:45    concluida em 19s
+11:07:05  === p1-postgres-L1-10000-G2a ===
+ Container jsonbench-bench-run-f502edcbf853 Creating 
+ Container jsonbench-bench-run-f502edcbf853 Created 
+[p1-Postgres-L1-10000-G2a_BatchIndexesFirst] 5.2s de parede
+  Nivel A: 9,407.5 us/op = 4,815.7 de trabalho + 4,591.8 de durabilidade  (200 ops)
+  log de escrita: 3,811 bytes/doc
+  Nivel C: 0.200 s de CPU por mil docs, 7,360 bytes escritos/doc, pico de 182 MiB
+  disco: 32 MiB (3,346 B/doc), indices 4 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:07:21    volume: 110 MiB
+11:07:22    concluida em 17s
+11:07:42  === p1-mongo-L1-10000-G4 ===
+ Container jsonbench-bench-run-632bef3e79ad Creating 
+ Container jsonbench-bench-run-632bef3e79ad Created 
+[p1-Mongo-L1-10000-G4_Reads] 9.6s de parede
+  Nivel A: 9,348.8 us/op = 9,348.8 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 0.493 s de CPU por mil docs, 0 bytes escritos/doc, pico de 384 MiB
+  disco: 18 MiB (1,920 B/doc), indices 2 MiB, compressao 2.01x
+11:08:02    volume: 218 MiB
+11:08:03    concluida em 21s
+11:08:23  === p1-postgres-L1-10000-G4 ===
+ Container jsonbench-bench-run-3cdb6feb5d18 Creating 
+ Container jsonbench-bench-run-3cdb6feb5d18 Created 
+[p1-Postgres-L1-10000-G4_Reads] 17.9s de parede
+  Nivel A: 36,581.0 us/op = 36,581.0 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.422 s de CPU por mil docs, 51 bytes escritos/doc, pico de 227 MiB
+  disco: 32 MiB (3,346 B/doc), indices 4 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:08:51    volume: 110 MiB
+11:08:52    concluida em 29s
+11:09:12  === p1-mongo-L1-100000-G1 ===
+ Container jsonbench-bench-run-7c34a955f639 Creating 
+ Container jsonbench-bench-run-7c34a955f639 Created 
+[p1-Mongo-L1-100000-G1_InsertSingle] 203.5s de parede
+  Nivel A: 7,546.7 us/op = 724.5 de trabalho + 6,822.2 de durabilidade  (20,000 ops)
+  log de escrita: 486 bytes/doc
+  Nivel C: 0.822 s de CPU por mil docs, 3,593 bytes escritos/doc, pico de 1,144 MiB
+  disco: 235 MiB (2,055 B/doc), indices 33 MiB, compressao 1.99x
+11:12:46    volume: 435 MiB
+11:12:47    concluida em 215s
+11:13:07  === p1-postgres-L1-100000-G1 ===
+ Container jsonbench-bench-run-395deb502f61 Creating 
+ Container jsonbench-bench-run-395deb502f61 Created 
+[p1-Postgres-L1-100000-G1_InsertSingle] 147.6s de parede
+  Nivel A: 4,755.1 us/op = 431.8 de trabalho + 4,323.3 de durabilidade  (20,000 ops)
+  log de escrita: 733 bytes/doc
+  Nivel C: 0.277 s de CPU por mil docs, 8,883 bytes escritos/doc, pico de 897 MiB
+  disco: 364 MiB (3,185 B/doc), indices 27 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:15:44    volume: 843 MiB
+11:15:46    concluida em 159s
+11:16:06  === p1-mongo-L1-100000-G2a ===
+ Container jsonbench-bench-run-d3ae9a05c03e Creating 
+ Container jsonbench-bench-run-d3ae9a05c03e Created 
+[p1-Mongo-L1-100000-G2a_BatchIndexesFirst] 52.6s de parede
+  Nivel A: 14,161.7 us/op = 4,312.6 de trabalho + 9,849.1 de durabilidade  (2,000 ops)
+  log de escrita: 1,564 bytes/doc
+  Nivel C: 0.348 s de CPU por mil docs, 2,746 bytes escritos/doc, pico de 1,019 MiB
+  disco: 176 MiB (1,843 B/doc), indices 15 MiB, compressao 2.07x
+11:17:09    volume: 376 MiB
+11:17:10    concluida em 64s
+11:17:30  === p1-postgres-L1-100000-G2a ===
+ Container jsonbench-bench-run-e93e410fd30a Creating 
+ Container jsonbench-bench-run-e93e410fd30a Created 
+[p1-Postgres-L1-100000-G2a_BatchIndexesFirst] 48.1s de parede
+  Nivel A: 11,073.7 us/op = 4,455.2 de trabalho + 6,618.5 de durabilidade  (2,000 ops)
+  log de escrita: 3,868 bytes/doc
+  Nivel C: 0.196 s de CPU por mil docs, 8,198 bytes escritos/doc, pico de 748 MiB
+  disco: 306 MiB (3,203 B/doc), indices 24 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:18:28    volume: 720 MiB
+11:18:31    concluida em 61s
+11:18:51  === p1-mongo-L1-100000-G4 ===
+ Container jsonbench-bench-run-5b7579297d9d Creating 
+ Container jsonbench-bench-run-5b7579297d9d Created 
+[p1-Mongo-L1-100000-G4_Reads] 53.3s de parede
+  Nivel A: 62,426.1 us/op = 62,426.1 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 0.296 s de CPU por mil docs, 1,823 bytes escritos/doc, pico de 1,076 MiB
+  disco: 179 MiB (1,878 B/doc), indices 15 MiB, compressao 2.04x
+11:19:55    volume: 379 MiB
+11:19:56    concluida em 65s
+11:20:16  === p1-postgres-L1-100000-G4 ===
+ Container jsonbench-bench-run-d8c9722a528a Creating 
+ Container jsonbench-bench-run-d8c9722a528a Created 
+[p1-Postgres-L1-100000-G4_Reads] 140.7s de parede
+  Nivel A: 310,012.4 us/op = 310,012.4 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.142 s de CPU por mil docs, 6,632 bytes escritos/doc, pico de 918 MiB
+  disco: 306 MiB (3,204 B/doc), indices 24 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:22:46    volume: 736 MiB
+11:22:47    concluida em 151s
+11:23:07  === p1-mongo-L1-500000-G1 ===
+ Container jsonbench-bench-run-83a274f2cdaa Creating 
+ Container jsonbench-bench-run-83a274f2cdaa Created 
+[p1-Mongo-L1-500000-G1_InsertSingle] 359.1s de parede
+  Nivel A: 7,763.3 us/op = 820.4 de trabalho + 6,942.9 de durabilidade  (20,000 ops)
+  log de escrita: 112 bytes/doc
+  Nivel C: 0.248 s de CPU por mil docs, 1,048 bytes escritos/doc, pico de 2,479 MiB
+  disco: 981 MiB (1,978 B/doc), indices 118 MiB, compressao 2.01x
+11:29:16    volume: 1182 MiB
+11:29:18    concluida em 371s
+11:29:38  === p1-postgres-L1-500000-G1 ===
+ Container jsonbench-bench-run-c0375744bf4c Creating 
+ Container jsonbench-bench-run-c0375744bf4c Created 
+[p1-Postgres-L1-500000-G1_InsertSingle] 268.3s de parede
+  Nivel A: 4,671.7 us/op = 439.5 de trabalho + 4,232.2 de durabilidade  (20,000 ops)
+  log de escrita: 228 bytes/doc
+  Nivel C: 0.059 s de CPU por mil docs, 2,298 bytes escritos/doc, pico de 2,794 MiB
+  disco: 1,564 MiB (3,154 B/doc), indices 100 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:34:15    volume: 3131 MiB
+11:34:16    concluida em 278s
+11:34:36  === p1-mongo-L1-500000-G2a ===
+ Container jsonbench-bench-run-bb2fa179aa9f Creating 
+ Container jsonbench-bench-run-bb2fa179aa9f Created 
+[p1-Mongo-L1-500000-G2a_BatchIndexesFirst] 263.3s de parede
+  Nivel A: 14,806.6 us/op = 5,150.3 de trabalho + 9,656.2 de durabilidade  (10,000 ops)
+  log de escrita: 1,565 bytes/doc
+  Nivel C: 0.601 s de CPU por mil docs, 3,980 bytes escritos/doc, pico de 2,386 MiB
+  disco: 962 MiB (2,018 B/doc), indices 123 MiB, compressao 1.99x
+  ! o container do SGBD foi estrangulado pelo cgroup em 3.1 % dos periodos de cota (4.6 s parado): parte da latencia medida e limite de CPU, nao a engine
+11:39:10    volume: 1163 MiB
+11:39:11    concluida em 275s
+11:39:31  === p1-postgres-L1-500000-G2a ===
+ Container jsonbench-bench-run-abbe372b80ab Creating 
+ Container jsonbench-bench-run-abbe372b80ab Created 
+[p1-Postgres-L1-500000-G2a_BatchIndexesFirst] 215.1s de parede
+  Nivel A: 12,098.6 us/op = 4,918.7 de trabalho + 7,180.0 de durabilidade  (10,000 ops)
+  log de escrita: 4,054 bytes/doc
+  Nivel C: 0.236 s de CPU por mil docs, 12,520 bytes escritos/doc, pico de 2,690 MiB
+  disco: 1,500 MiB (3,145 B/doc), indices 92 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+11:43:15    volume: 2794 MiB
+11:43:16    concluida em 225s
+11:43:36  === p1-mongo-L1-500000-G4 ===
+ Container jsonbench-bench-run-e736078f132d Creating 
+ Container jsonbench-bench-run-e736078f132d Created 
+[p1-Mongo-L1-500000-G4_Reads] 374.6s de parede
+  Nivel A: 601,306.7 us/op = 601,306.7 de trabalho + 0.0 de durabilidade  (300 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.601 s de CPU por mil docs, 568 bytes escritos/doc, pico de 2,727 MiB
+  disco: 936 MiB (1,962 B/doc), indices 107 MiB, compressao 2.01x
+11:50:00    volume: 1136 MiB
+11:50:02    concluida em 386s
+11:50:21  === p1-postgres-L1-500000-G4 ===
+ Container jsonbench-bench-run-c06245a12c8e Creating 
+ Container jsonbench-bench-run-c06245a12c8e Created 
+[p1-Postgres-L1-500000-G4_Reads] 805.6s de parede
+  Nivel A: 1,869,810.3 us/op = 1,869,810.3 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.381 s de CPU por mil docs, 1,787 bytes escritos/doc, pico de 2,752 MiB
+  disco: 1,503 MiB (3,152 B/doc), indices 95 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+12:03:51    volume: 3150 MiB
+12:03:53    concluida em 812s
+12:04:13  === p1-mongo-L1-500000-G4-cold ===
+ Container jsonbench-bench-run-8bbeba018668 Creating 
+ Container jsonbench-bench-run-8bbeba018668 Created 
+[p1-Mongo-L1-500000-G4_Reads-cold] 169.9s de parede
+  Nivel A: 671,025.0 us/op = 671,025.0 de trabalho + 0.0 de durabilidade  (10 ops)
+  Nivel C: 0.020 s de CPU por mil docs, 0 bytes escritos/doc, pico de 2,686 MiB
+  disco: 931 MiB (1,953 B/doc), indices 103 MiB, compressao 2.01x
+12:07:13    volume: 1132 MiB
+12:07:14    concluida em 181s
+12:07:34  === p1-postgres-L1-500000-G4-cold ===
+ Container jsonbench-bench-run-347a44cbd1f2 Creating 
+ Container jsonbench-bench-run-347a44cbd1f2 Created 
+[p1-Postgres-L1-500000-G4_Reads-cold] 181.0s de parede
+  Nivel A: 2,788,861.6 us/op = 2,788,861.6 de trabalho + 0.0 de durabilidade  (10 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.056 s de CPU por mil docs, 2,148 bytes escritos/doc, pico de 2,749 MiB
+  disco: 1,503 MiB (3,152 B/doc), indices 95 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+12:10:44    volume: 3166 MiB
+12:10:46    concluida em 192s
+12:11:06  === p1-mongo-L2-10000-G1 ===
+ Container jsonbench-bench-run-788eb7cfe5fe Creating 
+ Container jsonbench-bench-run-788eb7cfe5fe Created 
+[p1-Mongo-L2-10000-G1_InsertSingle] 188.3s de parede
+  Nivel A: 8,416.2 us/op = 753.2 de trabalho + 7,663.0 de durabilidade  (18,277 ops)
+  log de escrita: 2,523 bytes/doc
+  Nivel C: 3.345 s de CPU por mil docs, 8,662 bytes escritos/doc, pico de 671 MiB
+  disco: 84 MiB (3,109 B/doc), indices 10 MiB, compressao 2.16x
+  ! W1 parou em 18277 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+12:14:24    volume: 284 MiB
+12:14:25    concluida em 199s
+12:14:45  === p1-postgres-L2-10000-G1 ===
+ Container jsonbench-bench-run-77726dade45d Creating 
+ Container jsonbench-bench-run-77726dade45d Created 
+[p1-Postgres-L2-10000-G1_InsertSingle] 110.1s de parede
+  Nivel A: 4,071.3 us/op = 410.5 de trabalho + 3,660.8 de durabilidade  (20,000 ops)
+  log de escrita: 3,477 bytes/doc
+  Nivel C: 1.115 s de CPU por mil docs, 21,272 bytes escritos/doc, pico de 484 MiB
+  disco: 135 MiB (4,722 B/doc), indices 10 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:16:44    volume: 342 MiB
+12:16:46    concluida em 121s
+12:17:05  === p1-mongo-L2-10000-G2a ===
+ Container jsonbench-bench-run-687943df80c9 Creating 
+ Container jsonbench-bench-run-687943df80c9 Created 
+[p1-Mongo-L2-10000-G2a_BatchIndexesFirst] 9.1s de parede
+  Nivel A: 13,111.1 us/op = 5,420.0 de trabalho + 7,691.2 de durabilidade  (200 ops)
+  log de escrita: 2,244 bytes/doc
+  Nivel C: 0.429 s de CPU por mil docs, 2,325 bytes escritos/doc, pico de 387 MiB
+  disco: 26 MiB (2,754 B/doc), indices 2 MiB, compressao 2.34x
+12:17:25    volume: 226 MiB
+12:17:26    concluida em 21s
+12:17:46  === p1-postgres-L2-10000-G2a ===
+ Container jsonbench-bench-run-ea4e5ef63555 Creating 
+ Container jsonbench-bench-run-ea4e5ef63555 Created 
+[p1-Postgres-L2-10000-G2a_BatchIndexesFirst] 6.7s de parede
+  Nivel A: 10,628.0 us/op = 5,455.6 de trabalho + 5,172.4 de durabilidade  (200 ops)
+  log de escrita: 5,142 bytes/doc
+  Nivel C: 0.289 s de CPU por mil docs, 10,371 bytes escritos/doc, pico de 213 MiB
+  disco: 46 MiB (4,810 B/doc), indices 4 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:18:03    volume: 140 MiB
+12:18:05    concluida em 18s
+12:18:24  === p1-mongo-L2-10000-G4 ===
+ Container jsonbench-bench-run-280a42cd2f4c Creating 
+ Container jsonbench-bench-run-280a42cd2f4c Created 
+[p1-Mongo-L2-10000-G4_Reads] 12.0s de parede
+  Nivel A: 9,058.4 us/op = 9,058.4 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 0.429 s de CPU por mil docs, 0 bytes escritos/doc, pico de 438 MiB
+  disco: 26 MiB (2,767 B/doc), indices 2 MiB, compressao 2.34x
+12:18:47    volume: 226 MiB
+12:18:48    concluida em 24s
+12:19:08  === p1-postgres-L2-10000-G4 ===
+ Container jsonbench-bench-run-1c8da0de2d08 Creating 
+ Container jsonbench-bench-run-1c8da0de2d08 Created 
+[p1-Postgres-L2-10000-G4_Reads] 24.3s de parede
+  Nivel A: 49,723.1 us/op = 49,723.1 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.843 s de CPU por mil docs, 50 bytes escritos/doc, pico de 297 MiB
+  disco: 46 MiB (4,810 B/doc), indices 4 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:19:42    volume: 140 MiB
+12:19:44    concluida em 36s
+12:20:03  === p1-mongo-L2-100000-G1 ===
+ Container jsonbench-bench-run-494505bfbd62 Creating 
+ Container jsonbench-bench-run-494505bfbd62 Created 
+[p1-Mongo-L2-100000-G1_InsertSingle] 231.9s de parede
+  Nivel A: 8,279.1 us/op = 795.3 de trabalho + 7,483.8 de durabilidade  (18,533 ops)
+  log de escrita: 610 bytes/doc
+  Nivel C: 0.860 s de CPU por mil docs, 3,574 bytes escritos/doc, pico de 1,514 MiB
+  disco: 317 MiB (2,807 B/doc), indices 35 MiB, compressao 2.39x
+  ! W1 parou em 18533 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+12:24:05    volume: 518 MiB
+12:24:07    concluida em 244s
+12:24:26  === p1-postgres-L2-100000-G1 ===
+ Container jsonbench-bench-run-a41ba912e4ca Creating 
+ Container jsonbench-bench-run-a41ba912e4ca Created 
+[p1-Postgres-L2-100000-G1_InsertSingle] 161.9s de parede
+  Nivel A: 4,691.6 us/op = 454.9 de trabalho + 4,236.6 de durabilidade  (20,000 ops)
+  log de escrita: 957 bytes/doc
+  Nivel C: 0.298 s de CPU por mil docs, 8,624 bytes escritos/doc, pico de 1,278 MiB
+  disco: 529 MiB (4,624 B/doc), indices 29 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:27:17    volume: 1152 MiB
+12:27:19    concluida em 173s
+12:27:39  === p1-mongo-L2-100000-G2a ===
+ Container jsonbench-bench-run-f9fe68094b3b Creating 
+ Container jsonbench-bench-run-f9fe68094b3b Created 
+[p1-Mongo-L2-100000-G2a_BatchIndexesFirst] 79.7s de parede
+  Nivel A: 17,057.1 us/op = 5,638.7 de trabalho + 11,418.5 de durabilidade  (2,000 ops)
+  log de escrita: 2,246 bytes/doc
+  Nivel C: 0.530 s de CPU por mil docs, 5,012 bytes escritos/doc, pico de 1,334 MiB
+  disco: 268 MiB (2,815 B/doc), indices 27 MiB, compressao 2.36x
+12:29:10    volume: 469 MiB
+12:29:11    concluida em 92s
+12:29:31  === p1-postgres-L2-100000-G2a ===
+ Container jsonbench-bench-run-105f8da55be9 Creating 
+ Container jsonbench-bench-run-105f8da55be9 Created 
+[p1-Postgres-L2-100000-G2a_BatchIndexesFirst] 63.2s de parede
+  Nivel A: 13,309.7 us/op = 5,664.6 de trabalho + 7,645.1 de durabilidade  (2,000 ops)
+  log de escrita: 5,247 bytes/doc
+  Nivel C: 0.324 s de CPU por mil docs, 15,202 bytes escritos/doc, pico de 1,034 MiB
+  disco: 443 MiB (4,643 B/doc), indices 26 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:30:44    volume: 1145 MiB
+12:30:45    concluida em 74s
+12:31:05  === p1-mongo-L2-100000-G4 ===
+ Container jsonbench-bench-run-504a84c48a79 Creating 
+ Container jsonbench-bench-run-504a84c48a79 Created 
+[p1-Mongo-L2-100000-G4_Reads] 81.8s de parede
+  Nivel A: 83,719.8 us/op = 83,719.8 de trabalho + 0.0 de durabilidade  (300 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.399 s de CPU por mil docs, 1,267 bytes escritos/doc, pico de 1,483 MiB
+  disco: 254 MiB (2,664 B/doc), indices 16 MiB, compressao 2.39x
+12:32:37    volume: 454 MiB
+12:32:38    concluida em 93s
+12:32:58  === p1-postgres-L2-100000-G4 ===
+ Container jsonbench-bench-run-6790d7bed6a0 Creating 
+ Container jsonbench-bench-run-6790d7bed6a0 Created 
+[p1-Postgres-L2-100000-G4_Reads] 183.1s de parede
+  Nivel A: 399,107.7 us/op = 399,107.7 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.453 s de CPU por mil docs, 5,472 bytes escritos/doc, pico de 1,116 MiB
+  disco: 443 MiB (4,642 B/doc), indices 26 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:36:09    volume: 1001 MiB
+12:36:11    concluida em 193s
+12:36:31  === p1-mongo-L2-500000-G1 ===
+ Container jsonbench-bench-run-a51bfc50f951 Creating 
+ Container jsonbench-bench-run-a51bfc50f951 Created 
+[p1-Mongo-L2-500000-G1_InsertSingle] 457.1s de parede
+  Nivel A: 8,599.5 us/op = 863.0 de trabalho + 7,736.4 de durabilidade  (17,947 ops)
+  log de escrita: 135 bytes/doc
+  Nivel C: 0.247 s de CPU por mil docs, 1,293 bytes escritos/doc, pico de 2,909 MiB
+  disco: 1,383 MiB (2,800 B/doc), indices 134 MiB, compressao 2.36x
+  ! W1 parou em 17947 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+12:44:16    volume: 1584 MiB
+12:44:18    concluida em 467s
+12:44:38  === p1-postgres-L2-500000-G1 ===
+ Container jsonbench-bench-run-758c81c2ca69 Creating 
+ Container jsonbench-bench-run-758c81c2ca69 Created 
+[p1-Postgres-L2-500000-G1_InsertSingle] 342.6s de parede
+  Nivel A: 5,152.5 us/op = 490.1 de trabalho + 4,662.5 de durabilidade  (20,000 ops)
+  log de escrita: 285 bytes/doc
+  Nivel C: 0.066 s de CPU por mil docs, 2,237 bytes escritos/doc, pico de 3,578 MiB
+  disco: 2,283 MiB (4,603 B/doc), indices 115 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+12:50:30    volume: 3929 MiB
+12:50:32    concluida em 354s
+12:50:52  === p1-mongo-L2-500000-G2a ===
+ Container jsonbench-bench-run-bfea1a00e294 Creating 
+ Container jsonbench-bench-run-bfea1a00e294 Created 
+[p1-Mongo-L2-500000-G2a_BatchIndexesFirst] 349.6s de parede
+  Nivel A: 16,064.0 us/op = 5,788.4 de trabalho + 10,275.5 de durabilidade  (10,000 ops)
+  log de escrita: 2,247 bytes/doc
+  Nivel C: 0.578 s de CPU por mil docs, 5,600 bytes escritos/doc, pico de 2,877 MiB
+  disco: 1,348 MiB (2,828 B/doc), indices 124 MiB, compressao 2.32x
+12:56:51    volume: 1549 MiB
+12:56:52    concluida em 360s
+12:57:12  === p1-postgres-L2-500000-G2a ===
+ Container jsonbench-bench-run-65477bfc4ec1 Creating 
+ Container jsonbench-bench-run-65477bfc4ec1 Created 
+[p1-Postgres-L2-500000-G2a_BatchIndexesFirst] 229.8s de parede
+  Nivel A: 12,618.2 us/op = 3,913.5 de trabalho + 8,704.7 de durabilidade  (10,000 ops)
+  log de escrita: 5,448 bytes/doc
+  Nivel C: 0.220 s de CPU por mil docs, 17,407 bytes escritos/doc, pico de 3,403 MiB
+  disco: 2,185 MiB (4,583 B/doc), indices 101 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+13:01:09    volume: 3794 MiB
+13:01:11    concluida em 239s
+13:01:31  === p1-mongo-L2-500000-G4 ===
+ Container jsonbench-bench-run-3d20dcd67258 Creating 
+ Container jsonbench-bench-run-3d20dcd67258 Created 
+[p1-Mongo-L2-500000-G4_Reads] 520.8s de parede
+  Nivel A: 855,951.3 us/op = 855,951.3 de trabalho + 0.0 de durabilidade  (300 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.875 s de CPU por mil docs, 152 bytes escritos/doc, pico de 3,157 MiB
+  disco: 1,331 MiB (2,791 B/doc), indices 122 MiB, compressao 2.35x
+13:10:18    volume: 1531 MiB
+13:10:19    concluida em 528s
+13:10:39  === p1-postgres-L2-500000-G4 ===
+ Container jsonbench-bench-run-56026a80a4f1 Creating 
+ Container jsonbench-bench-run-56026a80a4f1 Created 
+[p1-Postgres-L2-500000-G4_Reads] 880.0s de parede
+  Nivel A: 2,046,836.7 us/op = 2,046,836.7 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.496 s de CPU por mil docs, 3,831 bytes escritos/doc, pico de 3,515 MiB
+  disco: 2,196 MiB (4,605 B/doc), indices 112 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+13:25:25    volume: 4371 MiB
+13:25:27    concluida em 888s
+13:25:46  === p1-mongo-L2-500000-G4-cold ===
+ Container jsonbench-bench-run-03729f94b892 Creating 
+ Container jsonbench-bench-run-03729f94b892 Created 
+[p1-Mongo-L2-500000-G4_Reads-cold] 234.4s de parede
+  Nivel A: 945,247.3 us/op = 945,247.3 de trabalho + 0.0 de durabilidade  (10 ops)
+  Nivel C: 0.029 s de CPU por mil docs, 535 bytes escritos/doc, pico de 3,155 MiB
+  disco: 1,341 MiB (2,812 B/doc), indices 134 MiB, compressao 2.36x
+13:29:48    volume: 1541 MiB
+13:29:49    concluida em 243s
+13:30:09  === p1-postgres-L2-500000-G4-cold ===
+ Container jsonbench-bench-run-b9c4eec2126a Creating 
+ Container jsonbench-bench-run-b9c4eec2126a Created 
+[p1-Postgres-L2-500000-G4_Reads-cold] 192.0s de parede
+  Nivel A: 2,673,995.9 us/op = 2,673,995.9 de trabalho + 0.0 de durabilidade  (10 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.052 s de CPU por mil docs, 2,663 bytes escritos/doc, pico de 3,526 MiB
+  disco: 2,195 MiB (4,603 B/doc), indices 111 MiB, compressao 1.37x
+  TOAST: 2.32 chunks/doc, 3,922 B armazenados de 5,974 B logicos
+13:33:29    volume: 4417 MiB
+13:33:31    concluida em 202s
+13:33:51  === p1-mongo-L3-10000-G1 ===
+ Container jsonbench-bench-run-48bfa4e0df45 Creating 
+ Container jsonbench-bench-run-48bfa4e0df45 Created 
+[p1-Mongo-L3-10000-G1_InsertSingle] 188.0s de parede
+  Nivel A: 8,355.7 us/op = 610.2 de trabalho + 7,745.5 de durabilidade  (18,328 ops)
+  log de escrita: 3,455 bytes/doc
+  Nivel C: 2.623 s de CPU por mil docs, 11,071 bytes escritos/doc, pico de 821 MiB
+  disco: 123 MiB (4,535 B/doc), indices 10 MiB, compressao 2.29x
+  ! W1 parou em 18328 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+13:37:06    volume: 323 MiB
+13:37:07    concluida em 196s
+13:37:27  === p1-postgres-L3-10000-G1 ===
+ Container jsonbench-bench-run-9b57168cca9d Creating 
+ Container jsonbench-bench-run-9b57168cca9d Created 
+[p1-Postgres-L3-10000-G1_InsertSingle] 112.2s de parede
+  Nivel A: 4,183.1 us/op = 404.5 de trabalho + 3,778.6 de durabilidade  (20,000 ops)
+  log de escrita: 4,639 bytes/doc
+  Nivel C: 1.025 s de CPU por mil docs, 27,496 bytes escritos/doc, pico de 676 MiB
+  disco: 189 MiB (6,599 B/doc), indices 10 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:39:27    volume: 459 MiB
+13:39:28    concluida em 121s
+13:39:48  === p1-mongo-L3-10000-G2a ===
+ Container jsonbench-bench-run-6c0b5efb1aef Creating 
+ Container jsonbench-bench-run-6c0b5efb1aef Created 
+[p1-Mongo-L3-10000-G2a_BatchIndexesFirst] 8.8s de parede
+  Nivel A: 12,073.2 us/op = 3,840.0 de trabalho + 8,233.2 de durabilidade  (200 ops)
+  log de escrita: 3,470 bytes/doc
+  Nivel C: 0.357 s de CPU por mil docs, 3,548 bytes escritos/doc, pico de 439 MiB
+  disco: 42 MiB (4,371 B/doc), indices 2 MiB, compressao 2.30x
+13:40:06    volume: 242 MiB
+13:40:07    concluida em 19s
+13:40:27  === p1-postgres-L3-10000-G2a ===
+ Container jsonbench-bench-run-ded2e72c34b3 Creating 
+ Container jsonbench-bench-run-ded2e72c34b3 Created 
+[p1-Postgres-L3-10000-G2a_BatchIndexesFirst] 7.0s de parede
+  Nivel A: 10,471.3 us/op = 3,858.1 de trabalho + 6,613.2 de durabilidade  (200 ops)
+  log de escrita: 6,898 bytes/doc
+  Nivel C: 0.240 s de CPU por mil docs, 13,810 bytes escritos/doc, pico de 253 MiB
+  disco: 64 MiB (6,699 B/doc), indices 4 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:40:42    volume: 174 MiB
+13:40:44    concluida em 17s
+13:41:04  === p1-mongo-L3-10000-G4 ===
+ Container jsonbench-bench-run-408d51dbd4d6 Creating 
+ Container jsonbench-bench-run-408d51dbd4d6 Created 
+[p1-Mongo-L3-10000-G4_Reads] 12.5s de parede
+  Nivel A: 9,169.3 us/op = 9,169.3 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 0.478 s de CPU por mil docs, 1 bytes escritos/doc, pico de 528 MiB
+  disco: 41 MiB (4,277 B/doc), indices 2 MiB, compressao 2.34x
+13:41:25    volume: 241 MiB
+13:41:26    concluida em 22s
+13:41:46  === p1-postgres-L3-10000-G4 ===
+ Container jsonbench-bench-run-16a3fbe33d4d Creating 
+ Container jsonbench-bench-run-16a3fbe33d4d Created 
+[p1-Postgres-L3-10000-G4_Reads] 24.0s de parede
+  Nivel A: 49,811.1 us/op = 49,811.1 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.798 s de CPU por mil docs, 50 bytes escritos/doc, pico de 420 MiB
+  disco: 64 MiB (6,699 B/doc), indices 4 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:42:18    volume: 174 MiB
+13:42:19    concluida em 33s
+13:42:40  === p1-mongo-L3-100000-G1 ===
+ Container jsonbench-bench-run-39e0bdde80b3 Creating 
+ Container jsonbench-bench-run-39e0bdde80b3 Created 
+[p1-Mongo-L3-100000-G1_InsertSingle] 251.7s de parede
+  Nivel A: 8,572.9 us/op = 753.8 de trabalho + 7,819.1 de durabilidade  (17,933 ops)
+  log de escrita: 815 bytes/doc
+  Nivel C: 0.650 s de CPU por mil docs, 3,711 bytes escritos/doc, pico de 1,824 MiB
+  disco: 496 MiB (4,414 B/doc), indices 35 MiB, compressao 2.33x
+  ! W1 parou em 17933 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+13:46:58    volume: 697 MiB
+13:46:59    concluida em 259s
+13:47:19  === p1-postgres-L3-100000-G1 ===
+ Container jsonbench-bench-run-b2452ccb574a Creating 
+ Container jsonbench-bench-run-b2452ccb574a Created 
+[p1-Postgres-L3-100000-G1_InsertSingle] 162.5s de parede
+  Nivel A: 5,017.0 us/op = 424.8 de trabalho + 4,592.3 de durabilidade  (20,000 ops)
+  log de escrita: 1,247 bytes/doc
+  Nivel C: 0.241 s de CPU por mil docs, 11,239 bytes escritos/doc, pico de 1,804 MiB
+  disco: 744 MiB (6,500 B/doc), indices 30 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:50:10    volume: 1558 MiB
+13:50:11    concluida em 172s
+13:50:31  === p1-mongo-L3-100000-G2a ===
+ Container jsonbench-bench-run-64f624667e84 Creating 
+ Container jsonbench-bench-run-64f624667e84 Created 
+[p1-Mongo-L3-100000-G2a_BatchIndexesFirst] 82.0s de parede
+  Nivel A: 16,744.8 us/op = 4,641.2 de trabalho + 12,103.6 de durabilidade  (2,000 ops)
+  log de escrita: 3,467 bytes/doc
+  Nivel C: 0.416 s de CPU por mil docs, 7,767 bytes escritos/doc, pico de 1,728 MiB
+  disco: 416 MiB (4,365 B/doc), indices 27 MiB, compressao 2.34x
+13:52:01    volume: 616 MiB
+13:52:02    concluida em 91s
+13:52:22  === p1-postgres-L3-100000-G2a ===
+ Container jsonbench-bench-run-a05f6e3b224b Creating 
+ Container jsonbench-bench-run-a05f6e3b224b Created 
+[p1-Postgres-L3-100000-G2a_BatchIndexesFirst] 70.7s de parede
+  Nivel A: 13,674.9 us/op = 4,170.2 de trabalho + 9,504.7 de durabilidade  (2,000 ops)
+  log de escrita: 6,997 bytes/doc
+  Nivel C: 0.280 s de CPU por mil docs, 18,353 bytes escritos/doc, pico de 1,402 MiB
+  disco: 621 MiB (6,514 B/doc), indices 26 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:53:40    volume: 1372 MiB
+13:53:46    concluida em 84s
+13:54:05  === p1-mongo-L3-100000-G4 ===
+ Container jsonbench-bench-run-2b468832d19e Creating 
+ Container jsonbench-bench-run-2b468832d19e Created 
+[p1-Mongo-L3-100000-G4_Reads] 112.8s de parede
+  Nivel A: 121,367.5 us/op = 121,367.5 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 0.591 s de CPU por mil docs, 920 bytes escritos/doc, pico de 1,942 MiB
+  disco: 418 MiB (4,381 B/doc), indices 28 MiB, compressao 2.34x
+13:56:06    volume: 618 MiB
+13:56:08    concluida em 123s
+13:56:27  === p1-postgres-L3-100000-G4 ===
+ Container jsonbench-bench-run-82a87e879d43 Creating 
+ Container jsonbench-bench-run-82a87e879d43 Created 
+[p1-Postgres-L3-100000-G4_Reads] 184.8s de parede
+  Nivel A: 416,755.0 us/op = 416,755.0 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 1.509 s de CPU por mil docs, 7,435 bytes escritos/doc, pico de 1,565 MiB
+  disco: 621 MiB (6,511 B/doc), indices 26 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+13:59:40    volume: 1355 MiB
+13:59:41    concluida em 194s
+14:00:01  === p1-mongo-L3-500000-G1 ===
+ Container jsonbench-bench-run-86fab125e7cf Creating 
+ Container jsonbench-bench-run-86fab125e7cf Created 
+[p1-Mongo-L3-500000-G1_InsertSingle] 544.2s de parede
+  Nivel A: 8,709.2 us/op = 805.9 de trabalho + 7,903.3 de durabilidade  (17,701 ops)
+  log de escrita: 183 bytes/doc
+  Nivel C: 0.176 s de CPU por mil docs, 1,180 bytes escritos/doc, pico de 3,800 MiB
+  disco: 2,165 MiB (4,384 B/doc), indices 141 MiB, compressao 2.33x
+  ! W1 parou em 17701 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto
+14:09:11    volume: 2365 MiB
+14:09:13    concluida em 552s
+14:09:33  === p1-postgres-L3-500000-G1 ===
+ Container jsonbench-bench-run-582c2cc6f734 Creating 
+ Container jsonbench-bench-run-582c2cc6f734 Created 
+[p1-Postgres-L3-500000-G1_InsertSingle] 379.7s de parede
+  Nivel A: 4,869.1 us/op = 424.8 de trabalho + 4,444.3 de durabilidade  (20,000 ops)
+  log de escrita: 343 bytes/doc
+  Nivel C: 0.055 s de CPU por mil docs, 2,445 bytes escritos/doc, pico de 4,096 MiB
+  disco: 3,208 MiB (6,468 B/doc), indices 115 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+14:15:59    volume: 5670 MiB
+14:16:02    concluida em 389s
+14:16:21  === p1-mongo-L3-500000-G2a ===
+ Container jsonbench-bench-run-600fd9a99faa Creating 
+ Container jsonbench-bench-run-600fd9a99faa Created 
+[p1-Mongo-L3-500000-G2a_BatchIndexesFirst] 417.7s de parede
+  Nivel A: 17,376.8 us/op = 5,234.5 de trabalho + 12,142.3 de durabilidade  (10,000 ops)
+  log de escrita: 3,468 bytes/doc
+  Nivel C: 0.563 s de CPU por mil docs, 8,314 bytes escritos/doc, pico de 3,765 MiB
+  disco: 2,096 MiB (4,395 B/doc), indices 130 MiB, compressao 2.31x
+14:23:26    volume: 2296 MiB
+14:23:27    concluida em 426s
+14:23:47  === p1-postgres-L3-500000-G2a ===
+ Container jsonbench-bench-run-05c139073361 Creating 
+ Container jsonbench-bench-run-05c139073361 Created 
+[p1-Postgres-L3-500000-G2a_BatchIndexesFirst] 300.7s de parede
+  Nivel A: 15,510.5 us/op = 4,300.8 de trabalho + 11,209.6 de durabilidade  (10,000 ops)
+  log de escrita: 7,238 bytes/doc
+  Nivel C: 0.295 s de CPU por mil docs, 24,230 bytes escritos/doc, pico de 4,096 MiB
+  disco: 3,081 MiB (6,460 B/doc), indices 107 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+14:28:56    volume: 4970 MiB
+14:28:57    concluida em 310s
+14:29:17  === p1-mongo-L3-500000-G4 ===
+ Container jsonbench-bench-run-fa0eda447993 Creating 
+ Container jsonbench-bench-run-fa0eda447993 Created 
+[p1-Mongo-L3-500000-G4_Reads] 806.0s de parede
+  Nivel A: 1,266,630.7 us/op = 1,266,630.7 de trabalho + 0.0 de durabilidade  (300 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 1.326 s de CPU por mil docs, 389 bytes escritos/doc, pico de 4,050 MiB
+  disco: 2,067 MiB (4,334 B/doc), indices 132 MiB, compressao 2.35x
+14:42:49    volume: 2267 MiB
+14:42:51    concluida em 814s
+14:43:11  === p1-postgres-L3-500000-G4 ===
+ Container jsonbench-bench-run-fc007f4f8c5e Creating 
+ Container jsonbench-bench-run-fc007f4f8c5e Created 
+[p1-Postgres-L3-500000-G4_Reads] 1,504.5s de parede
+  Nivel A: 3,522,623.4 us/op = 3,522,623.4 de trabalho + 0.0 de durabilidade  (300 ops)
+  Nivel C: 2.318 s de CPU por mil docs, 1,418 bytes escritos/doc, pico de 4,096 MiB
+  disco: 3,085 MiB (6,470 B/doc), indices 111 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+15:08:20    volume: 5596 MiB
+15:08:22    concluida em 1511s
+15:08:42  === p1-mongo-L3-500000-G4-cold ===
+ Container jsonbench-bench-run-aebb1403e55c Creating 
+ Container jsonbench-bench-run-aebb1403e55c Created 
+[p1-Mongo-L3-500000-G4_Reads-cold] 444.2s de parede
+  Nivel A: 1,621,828.3 us/op = 1,621,828.3 de trabalho + 0.0 de durabilidade  (10 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.050 s de CPU por mil docs, 578 bytes escritos/doc, pico de 3,989 MiB
+  disco: 2,061 MiB (4,322 B/doc), indices 136 MiB, compressao 2.36x
+15:16:15    volume: 2261 MiB
+15:16:16    concluida em 454s
+15:16:36  === p1-postgres-L3-500000-G4-cold ===
+ Container jsonbench-bench-run-5dda61cd16cc Creating 
+ Container jsonbench-bench-run-5dda61cd16cc Created 
+[p1-Postgres-L3-500000-G4_Reads-cold] 376.8s de parede
+  Nivel A: 5,401,051.7 us/op = 5,401,051.7 de trabalho + 0.0 de durabilidade  (10 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.102 s de CPU por mil docs, 1,244 bytes escritos/doc, pico de 4,096 MiB
+  disco: 3,083 MiB (6,465 B/doc), indices 109 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+15:23:02    volume: 4777 MiB
+15:23:03    concluida em 387s
+15:23:23  === etapa de concorrencia: clientes 1 4 16 | niveis L1 L3 | 100000 documentos ===
+15:23:23  === p1-mongo-L1-100000-G5r-c1 ===
+ Container jsonbench-bench-run-cf4ba7117e98 Creating 
+ Container jsonbench-bench-run-cf4ba7117e98 Created 
+[p1-Mongo-L1-100000-G5_ConcurrentReads-c1] 88.8s de parede
+  Nivel A: 8,876.1 us/op = 8,876.1 de trabalho + 0.0 de durabilidade  (5,202 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.771 s de CPU por mil docs, 1,966 bytes escritos/doc, pico de 1,113 MiB
+  disco: 181 MiB (1,900 B/doc), indices 15 MiB, compressao 2.01x
+  Q2 com 1 cliente(s): 329.0 ops/s, 3,291 ops em 10.0s, servidor 2,282 us/op, cliente a 28 % da CPU
+  Q4 com 1 cliente(s): 131.9 ops/s, 1,320 ops em 10.0s, servidor 6,887 us/op, cliente a 10 % da CPU
+  Q10 com 1 cliente(s): 19.7 ops/s, 591 ops em 30.0s, servidor 50,035 us/op, cliente a 2 % da CPU
+15:25:01    volume: 381 MiB
+15:25:03    concluida em 100s
+15:25:23  === p1-postgres-L1-100000-G5r-c1 ===
+ Container jsonbench-bench-run-aa29b8519b01 Creating 
+ Container jsonbench-bench-run-aa29b8519b01 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentReads-c1] 99.4s de parede
+  Nivel A: 14,249.6 us/op = 14,249.6 de trabalho + 0.0 de durabilidade  (3,375 ops)
+  Nivel C: 0.676 s de CPU por mil docs, 5,733 bytes escritos/doc, pico de 799 MiB
+  disco: 306 MiB (3,204 B/doc), indices 24 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  Q2 com 1 cliente(s): 325.3 ops/s, 3,253 ops em 10.0s, servidor 2,402 us/op, cliente a 23 % da CPU
+  Q4 com 1 cliente(s): 6.3 ops/s, 64 ops em 10.1s, servidor 157,345 us/op, cliente a 1 % da CPU
+  Q10 com 1 cliente(s): 1.9 ops/s, 58 ops em 30.2s, servidor 520,821 us/op, cliente a 0 % da CPU
+15:27:12    volume: 736 MiB
+15:27:13    concluida em 110s
+15:27:33  === p1-mongo-L1-100000-G5r-c4 ===
+ Container jsonbench-bench-run-637eed187dde Creating 
+ Container jsonbench-bench-run-637eed187dde Created 
+[p1-Mongo-L1-100000-G5_ConcurrentReads-c4] 89.9s de parede
+  Nivel A: 8,320.9 us/op = 8,320.9 de trabalho + 0.0 de durabilidade  (22,237 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 2.292 s de CPU por mil docs, 1,996 bytes escritos/doc, pico de 1,080 MiB
+  disco: 182 MiB (1,906 B/doc), indices 15 MiB, compressao 2.01x
+  Q2 com 4 cliente(s): 1,554.7 ops/s, 15,549 ops em 10.0s, servidor 1,951 us/op, cliente a 19 % da CPU
+  Q4 com 4 cliente(s): 474.4 ops/s, 4,748 ops em 10.0s, servidor 7,664 us/op, cliente a 8 % da CPU
+  Q10 com 4 cliente(s): 64.6 ops/s, 1,940 ops em 30.1s, servidor 60,985 us/op, cliente a 1 % da CPU
+15:29:13    volume: 382 MiB
+15:29:14    concluida em 101s
+15:29:34  === p1-postgres-L1-100000-G5r-c4 ===
+ Container jsonbench-bench-run-d360be3d49a7 Creating 
+ Container jsonbench-bench-run-d360be3d49a7 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentReads-c4] 99.4s de parede
+  Nivel A: 11,429.0 us/op = 11,429.0 de trabalho + 0.0 de durabilidade  (16,840 ops)
+  Nivel C: 2.380 s de CPU por mil docs, 5,715 bytes escritos/doc, pico de 798 MiB
+  disco: 306 MiB (3,204 B/doc), indices 24 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  Q2 com 4 cliente(s): 1,644.2 ops/s, 16,443 ops em 10.0s, servidor 1,873 us/op, cliente a 12 % da CPU
+  Q4 com 4 cliente(s): 20.6 ops/s, 209 ops em 10.1s, servidor 191,992 us/op, cliente a 0 % da CPU
+  Q10 com 4 cliente(s): 6.2 ops/s, 188 ops em 30.5s, servidor 646,467 us/op, cliente a 0 % da CPU
+15:31:23    volume: 736 MiB
+15:31:25    concluida em 111s
+15:31:44  === p1-mongo-L1-100000-G5r-c16 ===
+ Container jsonbench-bench-run-ec2355d41562 Creating 
+ Container jsonbench-bench-run-ec2355d41562 Created 
+[p1-Mongo-L1-100000-G5_ConcurrentReads-c16] 90.6s de parede
+  Nivel A: 43,973.6 us/op = 43,973.6 de trabalho + 0.0 de durabilidade  (15,019 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 2.413 s de CPU por mil docs, 1,919 bytes escritos/doc, pico de 1,098 MiB
+  disco: 176 MiB (1,843 B/doc), indices 15 MiB, compressao 2.07x
+  Q2 com 16 cliente(s): 1,116.8 ops/s, 11,175 ops em 10.0s, servidor 6,433 us/op, cliente a 19 % da CPU
+  Q4 com 16 cliente(s): 273.2 ops/s, 2,748 ops em 10.1s, servidor 44,845 us/op, cliente a 6 % da CPU
+  Q10 com 16 cliente(s): 36.2 ops/s, 1,096 ops em 30.3s, servidor 424,559 us/op, cliente a 1 % da CPU
+15:33:26    volume: 376 MiB
+15:33:27    concluida em 103s
+15:33:47  === p1-postgres-L1-100000-G5r-c16 ===
+ Container jsonbench-bench-run-ca1c61080403 Creating 
+ Container jsonbench-bench-run-ca1c61080403 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentReads-c16] 105.7s de parede
+  Nivel A: 62,195.4 us/op = 62,195.4 de trabalho + 0.0 de durabilidade  (11,925 ops)
+  Nivel C: 2.670 s de CPU por mil docs, 6,111 bytes escritos/doc, pico de 828 MiB
+  disco: 306 MiB (3,204 B/doc), indices 24 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  Q2 com 16 cliente(s): 1,162.9 ops/s, 11,702 ops em 10.1s, servidor 6,484 us/op, cliente a 11 % da CPU
+  Q4 com 16 cliente(s): 11.1 ops/s, 120 ops em 10.8s, servidor 1,400,036 us/op, cliente a 1 % da CPU
+  Q10 com 16 cliente(s): 3.2 ops/s, 103 ops em 32.0s, servidor 4,833,059 us/op, cliente a 0 % da CPU
+15:35:42    volume: 736 MiB
+15:35:44    concluida em 117s
+15:36:04  === p1-mongo-L1-100000-G5w-c1 ===
+ Container jsonbench-bench-run-e1c412403c19 Creating 
+ Container jsonbench-bench-run-e1c412403c19 Created 
+[p1-Mongo-L1-100000-G5_ConcurrentWrites-c1] 72.9s de parede
+  Nivel A: 9,349.6 us/op = 2,001.1 de trabalho + 7,348.4 de durabilidade  (2,687 ops)
+  log de escrita: 475 bytes/doc
+  Nivel C: 0.192 s de CPU por mil docs, 2,186 bytes escritos/doc, pico de 1,370 MiB
+  disco: 289 MiB (1,976 B/doc), indices 31 MiB, compressao 1.98x
+  W1 com 1 cliente(s): 119.7 ops/s, 1,796 ops em 15.0s, servidor 7,192 us/op, cliente a 15 % da CPU
+  W2 com 1 cliente(s): 44.5 ops/s (2,227 docs/s), 891 ops em 20.0s, servidor 13,698 us/op, cliente a 40 % da CPU
+15:37:27    volume: 489 MiB
+15:37:29    concluida em 85s
+15:37:49  === p1-postgres-L1-100000-G5w-c1 ===
+ Container jsonbench-bench-run-ec6713f48880 Creating 
+ Container jsonbench-bench-run-ec6713f48880 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentWrites-c1] 85.8s de parede
+  Nivel A: 6,170.4 us/op = 1,475.0 de trabalho + 4,695.4 de durabilidade  (4,214 ops)
+  log de escrita: 1,321 bytes/doc
+  Nivel C: 0.109 s de CPU por mil docs, 6,098 bytes escritos/doc, pico de 1,178 MiB
+  disco: 499 MiB (3,138 B/doc), indices 30 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  W1 com 1 cliente(s): 209.2 ops/s, 3,139 ops em 15.0s, servidor 3,948 us/op, cliente a 17 % da CPU
+  W2 com 1 cliente(s): 53.7 ops/s (2,685 docs/s), 1,075 ops em 20.0s, servidor 12,660 us/op, cliente a 12 % da CPU
+15:39:24    volume: 1170 MiB
+15:39:27    concluida em 98s
+15:39:47  === p1-mongo-L1-100000-G5w-c4 ===
+ Container jsonbench-bench-run-5b272dcdc727 Creating 
+ Container jsonbench-bench-run-5b272dcdc727 Created 
+[p1-Mongo-L1-100000-G5_ConcurrentWrites-c4] 79.1s de parede
+  Nivel A: 16,530.8 us/op = 11,808.2 de trabalho + 4,722.6 de durabilidade  (6,166 ops)
+  log de escrita: 800 bytes/doc
+  Nivel C: 0.185 s de CPU por mil docs, 1,294 bytes escritos/doc, pico de 1,895 MiB
+  disco: 441 MiB (1,889 B/doc), indices 39 MiB, compressao 2.03x
+  W1 com 4 cliente(s): 248.7 ops/s, 3,733 ops em 15.0s, servidor 14,669 us/op, cliente a 7 % da CPU
+  W2 com 4 cliente(s): 121.5 ops/s (6,077 docs/s), 2,433 ops em 20.0s, servidor 19,387 us/op, cliente a 30 % da CPU
+15:41:17    volume: 641 MiB
+15:41:18    concluida em 91s
+15:41:38  === p1-postgres-L1-100000-G5w-c4 ===
+ Container jsonbench-bench-run-af2a3c0e54b3 Creating 
+ Container jsonbench-bench-run-af2a3c0e54b3 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentWrites-c4] 93.8s de parede
+  Nivel A: 5,011.8 us/op = 1,900.2 de trabalho + 3,111.6 de durabilidade  (9,451 ops)
+  log de escrita: 1,885 bytes/doc
+  Nivel C: 0.176 s de CPU por mil docs, 6,952 bytes escritos/doc, pico de 1,656 MiB
+  disco: 722 MiB (3,123 B/doc), indices 41 MiB, compressao 1.20x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  W1 com 4 cliente(s): 484.2 ops/s, 7,266 ops em 15.0s, servidor 2,344 us/op, cliente a 7 % da CPU
+  W2 com 4 cliente(s): 108.8 ops/s (5,441 docs/s), 2,185 ops em 20.1s, servidor 13,883 us/op, cliente a 6 % da CPU
+15:43:22    volume: 1681 MiB
+15:43:26    concluida em 108s
+15:43:46  === p1-mongo-L1-100000-G5w-c16 ===
+ Container jsonbench-bench-run-80ea5e70dc53 Creating 
+ Container jsonbench-bench-run-80ea5e70dc53 Created 
+[p1-Mongo-L1-100000-G5_ConcurrentWrites-c16] 80.1s de parede
+  Nivel A: 21,618.7 us/op = 20,061.7 de trabalho + 1,557.1 de durabilidade  (15,651 ops)
+  log de escrita: 951 bytes/doc
+  Nivel C: 0.218 s de CPU por mil docs, 1,513 bytes escritos/doc, pico de 2,083 MiB
+  disco: 545 MiB (1,860 B/doc), indices 44 MiB, compressao 2.05x
+  W1 com 16 cliente(s): 817.4 ops/s, 12,273 ops em 15.0s, servidor 17,734 us/op, cliente a 19 % da CPU
+  W2 com 16 cliente(s): 168.7 ops/s (8,434 docs/s), 3,378 ops em 20.0s, servidor 35,732 us/op, cliente a 58 % da CPU
+15:45:17    volume: 745 MiB
+15:45:18    concluida em 92s
+15:45:38  === p1-postgres-L1-100000-G5w-c16 ===
+ Container jsonbench-bench-run-ea75f45cc227 Creating 
+ Container jsonbench-bench-run-ea75f45cc227 Created 
+[p1-Postgres-L1-100000-G5_ConcurrentWrites-c16] 99.6s de parede
+  Nivel A: 4,499.7 us/op = 3,430.3 de trabalho + 1,069.4 de durabilidade  (27,707 ops)
+  log de escrita: 2,299 bytes/doc
+  Nivel C: 0.293 s de CPU por mil docs, 7,544 bytes escritos/doc, pico de 2,102 MiB
+  disco: 994 MiB (3,180 B/doc), indices 55 MiB, compressao 1.18x
+  TOAST: 2.00 chunks/doc, 2,669 B armazenados de 3,535 B logicos
+  W1 com 16 cliente(s): 1,625.0 ops/s, 24,388 ops em 15.0s, servidor 1,091 us/op, cliente a 15 % da CPU
+  W2 com 16 cliente(s): 164.6 ops/s (8,231 docs/s), 3,319 ops em 20.2s, servidor 29,547 us/op, cliente a 7 % da CPU
+15:47:27    volume: 2288 MiB
+15:47:33    concluida em 115s
+15:47:53  === p1-mongo-L3-100000-G5r-c1 ===
+ Container jsonbench-bench-run-787544bbe18f Creating 
+ Container jsonbench-bench-run-787544bbe18f Created 
+[p1-Mongo-L3-100000-G5_ConcurrentReads-c1] 140.4s de parede
+  Nivel A: 9,295.4 us/op = 9,295.4 de trabalho + 0.0 de durabilidade  (4,986 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 0.833 s de CPU por mil docs, 1,641 bytes escritos/doc, pico de 1,913 MiB
+  disco: 412 MiB (4,323 B/doc), indices 27 MiB, compressao 2.36x
+  Q2 com 1 cliente(s): 344.3 ops/s, 3,443 ops em 10.0s, servidor 2,154 us/op, cliente a 28 % da CPU
+  Q4 com 1 cliente(s): 138.6 ops/s, 1,387 ops em 10.0s, servidor 6,505 us/op, cliente a 11 % da CPU
+  Q10 com 1 cliente(s): 5.2 ops/s, 156 ops em 30.0s, servidor 191,707 us/op, cliente a 1 % da CPU
+15:50:23    volume: 613 MiB
+15:50:24    concluida em 151s
+15:50:44  === p1-postgres-L3-100000-G5r-c1 ===
+ Container jsonbench-bench-run-d9d909b2e508 Creating 
+ Container jsonbench-bench-run-d9d909b2e508 Created 
+[p1-Postgres-L3-100000-G5_ConcurrentReads-c1] 126.5s de parede
+  Nivel A: 14,929.6 us/op = 14,929.6 de trabalho + 0.0 de durabilidade  (3,221 ops)
+  Nivel C: 0.770 s de CPU por mil docs, 9,358 bytes escritos/doc, pico de 1,561 MiB
+  disco: 621 MiB (6,512 B/doc), indices 26 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  Q2 com 1 cliente(s): 314.8 ops/s, 3,149 ops em 10.0s, servidor 2,488 us/op, cliente a 22 % da CPU
+  Q4 com 1 cliente(s): 3.8 ops/s, 38 ops em 10.1s, servidor 264,426 us/op, cliente a 1 % da CPU
+  Q10 com 1 cliente(s): 1.1 ops/s, 34 ops em 30.2s, servidor 888,409 us/op, cliente a 0 % da CPU
+15:53:00    volume: 1355 MiB
+15:53:01    concluida em 137s
+15:53:21  === p1-mongo-L3-100000-G5r-c4 ===
+ Container jsonbench-bench-run-8c7c9270cb6f Creating 
+ Container jsonbench-bench-run-8c7c9270cb6f Created 
+[p1-Mongo-L3-100000-G5_ConcurrentReads-c4] 144.0s de parede
+  Nivel A: 8,415.0 us/op = 8,415.0 de trabalho + 0.0 de durabilidade  (22,105 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 2.227 s de CPU por mil docs, 1,511 bytes escritos/doc, pico de 1,922 MiB
+  disco: 419 MiB (4,397 B/doc), indices 27 MiB, compressao 2.32x
+  Q2 com 4 cliente(s): 1,690.5 ops/s, 16,909 ops em 10.0s, servidor 1,738 us/op, cliente a 21 % da CPU
+  Q4 com 4 cliente(s): 466.6 ops/s, 4,668 ops em 10.0s, servidor 7,803 us/op, cliente a 8 % da CPU
+  Q10 com 4 cliente(s): 17.5 ops/s, 528 ops em 30.2s, servidor 227,647 us/op, cliente a 0 % da CPU
+15:55:56    volume: 620 MiB
+15:55:57    concluida em 156s
+15:56:17  === p1-postgres-L3-100000-G5r-c4 ===
+ Container jsonbench-bench-run-4f93a62a9651 Creating 
+ Container jsonbench-bench-run-4f93a62a9651 Created 
+[p1-Postgres-L3-100000-G5_ConcurrentReads-c4] 127.9s de parede
+  Nivel A: 11,796.8 us/op = 11,796.8 de trabalho + 0.0 de durabilidade  (16,438 ops)
+  Nivel C: 2.435 s de CPU por mil docs, 7,577 bytes escritos/doc, pico de 1,571 MiB
+  disco: 621 MiB (6,512 B/doc), indices 26 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  Q2 com 4 cliente(s): 1,619.3 ops/s, 16,197 ops em 10.0s, servidor 1,908 us/op, cliente a 12 % da CPU
+  Q4 com 4 cliente(s): 12.5 ops/s, 128 ops em 10.3s, servidor 318,439 us/op, cliente a 0 % da CPU
+  Q10 com 4 cliente(s): 3.7 ops/s, 113 ops em 30.9s, servidor 1,081,867 us/op, cliente a 0 % da CPU
+15:58:34    volume: 1355 MiB
+15:58:36    concluida em 139s
+15:58:56  === p1-mongo-L3-100000-G5r-c16 ===
+ Container jsonbench-bench-run-447a2e1f30ac Creating 
+ Container jsonbench-bench-run-447a2e1f30ac Created 
+[p1-Mongo-L3-100000-G5_ConcurrentReads-c16] 146.6s de parede
+  Nivel A: 45,037.7 us/op = 45,037.7 de trabalho + 0.0 de durabilidade  (14,941 ops)
+  log de escrita: 0 bytes/doc
+  Nivel C: 2.453 s de CPU por mil docs, 1,736 bytes escritos/doc, pico de 1,891 MiB
+  disco: 410 MiB (4,296 B/doc), indices 27 MiB, compressao 2.37x
+  Q2 com 16 cliente(s): 1,169.9 ops/s, 11,731 ops em 10.0s, servidor 5,708 us/op, cliente a 19 % da CPU
+  Q4 com 16 cliente(s): 270.2 ops/s, 2,718 ops em 10.1s, servidor 44,586 us/op, cliente a 6 % da CPU
+  Q10 com 16 cliente(s): 16.0 ops/s, 492 ops em 30.7s, servidor 985,303 us/op, cliente a 1 % da CPU
+16:01:33    volume: 610 MiB
+16:01:34    concluida em 158s
+16:01:54  === p1-postgres-L3-100000-G5r-c16 ===
+ Container jsonbench-bench-run-6489fa585992 Creating 
+ Container jsonbench-bench-run-6489fa585992 Created 
+[p1-Postgres-L3-100000-G5_ConcurrentReads-c16] 141.5s de parede
+  Nivel A: 65,011.6 us/op = 65,011.6 de trabalho + 0.0 de durabilidade  (11,783 ops)
+  Nivel C: 2.938 s de CPU por mil docs, 9,405 bytes escritos/doc, pico de 1,610 MiB
+  disco: 621 MiB (6,512 B/doc), indices 26 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  Q2 com 16 cliente(s): 1,156.5 ops/s, 11,637 ops em 10.1s, servidor 6,633 us/op, cliente a 11 % da CPU
+  Q4 com 16 cliente(s): 6.8 ops/s, 76 ops em 11.2s, servidor 2,258,468 us/op, cliente a 0 % da CPU
+  Q10 com 16 cliente(s): 2.1 ops/s, 70 ops em 33.6s, servidor 7,388,589 us/op, cliente a 0 % da CPU
+16:04:25    volume: 1356 MiB
+16:04:27    concluida em 153s
+16:04:47  === p1-mongo-L3-100000-G5w-c1 ===
+ Container jsonbench-bench-run-5d85a5d8d2ec Creating 
+ Container jsonbench-bench-run-5d85a5d8d2ec Created 
+[p1-Mongo-L3-100000-G5_ConcurrentWrites-c1] 128.0s de parede
+  Nivel A: 11,342.5 us/op = 2,054.8 de trabalho + 9,287.7 de durabilidade  (1,844 ops)
+  log de escrita: 603 bytes/doc
+  Nivel C: 0.231 s de CPU por mil docs, 1,975 bytes escritos/doc, pico de 1,875 MiB
+  disco: 505 MiB (4,249 B/doc), indices 34 MiB, compressao 2.41x
+  W1 com 1 cliente(s): 96.7 ops/s, 1,451 ops em 15.0s, servidor 8,745 us/op, cliente a 17 % da CPU
+  W2 com 1 cliente(s): 19.6 ops/s (981 docs/s), 393 ops em 20.0s, servidor 20,934 us/op, cliente a 59 % da CPU
+16:07:05    volume: 706 MiB
+16:07:07    concluida em 140s
+16:07:26  === p1-postgres-L3-100000-G5w-c1 ===
+ Container jsonbench-bench-run-965f286fc4d2 Creating 
+ Container jsonbench-bench-run-965f286fc4d2 Created 
+[p1-Postgres-L3-100000-G5_ConcurrentWrites-c1] 112.0s de parede
+  Nivel A: 10,004.6 us/op = 2,125.7 de trabalho + 7,878.9 de durabilidade  (2,433 ops)
+  log de escrita: 1,587 bytes/doc
+  Nivel C: 0.142 s de CPU por mil docs, 10,774 bytes escritos/doc, pico de 1,994 MiB
+  disco: 834 MiB (6,470 B/doc), indices 30 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  W1 com 1 cliente(s): 124.0 ops/s, 1,860 ops em 15.0s, servidor 6,818 us/op, cliente a 13 % da CPU
+  W2 com 1 cliente(s): 28.6 ops/s (1,432 docs/s), 573 ops em 20.0s, servidor 20,350 us/op, cliente a 13 % da CPU
+16:09:28    volume: 1792 MiB
+16:09:32    concluida em 126s
+16:09:52  === p1-mongo-L3-100000-G5w-c4 ===
+ Container jsonbench-bench-run-6f6fce954f6b Creating 
+ Container jsonbench-bench-run-6f6fce954f6b Created 
+[p1-Mongo-L3-100000-G5_ConcurrentWrites-c4] 127.0s de parede
+  Nivel A: 22,163.9 us/op = 15,716.6 de trabalho + 6,447.3 de durabilidade  (3,859 ops)
+  log de escrita: 1,115 bytes/doc
+  Nivel C: 0.249 s de CPU por mil docs, 3,853 bytes escritos/doc, pico de 2,172 MiB
+  disco: 644 MiB (4,291 B/doc), indices 45 MiB, compressao 2.39x
+  W1 com 4 cliente(s): 194.9 ops/s, 2,927 ops em 15.0s, servidor 18,491 us/op, cliente a 8 % da CPU
+  W2 com 4 cliente(s): 46.4 ops/s (2,321 docs/s), 932 ops em 20.1s, servidor 33,701 us/op, cliente a 38 % da CPU
+16:12:10    volume: 844 MiB
+16:12:11    concluida em 139s
+16:12:31  === p1-postgres-L3-100000-G5w-c4 ===
+ Container jsonbench-bench-run-81919e5e28ec Creating 
+ Container jsonbench-bench-run-81919e5e28ec Created 
+[p1-Postgres-L3-100000-G5_ConcurrentWrites-c4] 120.2s de parede
+  Nivel A: 7,410.2 us/op = 2,708.8 de trabalho + 4,701.4 de durabilidade  (5,861 ops)
+  log de escrita: 2,497 bytes/doc
+  Nivel C: 0.260 s de CPU por mil docs, 11,789 bytes escritos/doc, pico de 2,450 MiB
+  disco: 1,061 MiB (6,455 B/doc), indices 36 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  W1 com 4 cliente(s): 314.5 ops/s, 4,720 ops em 15.0s, servidor 3,612 us/op, cliente a 6 % da CPU
+  W2 com 4 cliente(s): 57.0 ops/s (2,849 docs/s), 1,141 ops em 20.0s, servidor 23,121 us/op, cliente a 7 % da CPU
+16:14:41    volume: 2276 MiB
+16:14:45    concluida em 134s
+16:15:05  === p1-mongo-L3-100000-G5w-c16 ===
+ Container jsonbench-bench-run-b91d50c1fdb5 Creating 
+ Container jsonbench-bench-run-b91d50c1fdb5 Created 
+[p1-Mongo-L3-100000-G5_ConcurrentWrites-c16] 126.1s de parede
+  Nivel A: 23,990.9 us/op = 22,162.4 de trabalho + 1,828.5 de durabilidade  (10,352 ops)
+  log de escrita: 1,161 bytes/doc
+  Nivel C: 0.291 s de CPU por mil docs, 3,794 bytes escritos/doc, pico de 2,181 MiB
+  disco: 634 MiB (4,299 B/doc), indices 43 MiB, compressao 2.38x
+  W1 com 16 cliente(s): 639.5 ops/s, 9,603 ops em 15.0s, servidor 21,388 us/op, cliente a 24 % da CPU
+  W2 com 16 cliente(s): 37.0 ops/s (1,851 docs/s), 749 ops em 20.2s, servidor 57,368 us/op, cliente a 58 % da CPU
+16:17:22    volume: 834 MiB
+16:17:23    concluida em 138s
+16:17:43  === p1-postgres-L3-100000-G5w-c16 ===
+ Container jsonbench-bench-run-2bdb4f5ba3fa Creating 
+ Container jsonbench-bench-run-2bdb4f5ba3fa Created 
+[p1-Postgres-L3-100000-G5_ConcurrentWrites-c16] 136.1s de parede
+  Nivel A: 7,754.4 us/op = 6,119.4 de trabalho + 1,635.0 de durabilidade  (17,429 ops)
+  log de escrita: 3,292 bytes/doc
+  Nivel C: 0.425 s de CPU por mil docs, 13,235 bytes escritos/doc, pico de 2,607 MiB
+  disco: 1,357 MiB (6,445 B/doc), indices 43 MiB, compressao 1.53x
+  TOAST: 3.01 chunks/doc, 5,564 B armazenados de 9,532 B logicos
+  W1 com 16 cliente(s): 1,044.4 ops/s, 15,674 ops em 15.0s, servidor 1,758 us/op, cliente a 12 % da CPU
+  W2 com 16 cliente(s): 86.9 ops/s (4,346 docs/s), 1,755 ops em 20.2s, servidor 61,309 us/op, cliente a 12 % da CPU
+16:20:09    volume: 2876 MiB
+16:20:11    concluida em 148s
+16:20:31  passagem 1 concluida: 84 celulas em results/raw/
+16:20:31  gerando relatorio
+  insert-write-bytes-per-doc.png
+  throughput-over-time-500k-L1.png
+  throughput-over-time-500k-L2.png
+  throughput-over-time-500k-L3.png
+  query-time-by-complexity.png
+  detoast-cost-q9-q10.png
+  disk-size-stacked.png
+  compression-and-toast-by-level.png
+  (sem dados para index-build-time)
+  level-a-vs-level-d-gap.png
+  concurrency-Q2.png
+  concurrency-Q4.png
+  concurrency-Q10.png
+  concurrency-W1.png
+  concurrency-W2.png
+  query-time-scale-10000.png
+  query-time-scale-100000.png
+  query-time-scale-500000.png
+escrevendo relatorio
+  relatorio.md (368 linhas)

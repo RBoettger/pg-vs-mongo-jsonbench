@@ -1,0 +1,4712 @@
+{
+  "_id": "85a93bd6a36aef9000000000",
+  "audit": {
+    "diffs": [
+      {
+        "actor": "operador_4471",
+        "at": "2024-02-05T14:09:00.000Z",
+        "changes": [
+          {
+            "field": "items[25].qty",
+            "from": 73,
+            "to": 465
+          },
+          {
+            "field": "items[16].qty",
+            "from": 430,
+            "to": 122
+          },
+          {
+            "field": "items[2].sku",
+            "from": 51,
+            "to": 332
+          },
+          {
+            "field": "items[6].qty",
+            "from": 235,
+            "to": 83
+          },
+          {
+            "field": "items[9].unit_price_cents",
+            "from": 314,
+            "to": 377
+          }
+        ]
+      },
+      {
+        "actor": "operador_9032",
+        "at": "2025-02-26T08:18:00.000Z",
+        "changes": [
+          {
+            "field": "items[18].unit_price_cents",
+            "from": 115,
+            "to": 130
+          },
+          {
+            "field": "items[2].unit_price_cents",
+            "from": 495,
+            "to": 308
+          },
+          {
+            "field": "items[24].qty",
+            "from": 271,
+            "to": 287
+          }
+        ]
+      },
+      {
+        "actor": "operador_9032",
+        "at": "2024-04-05T14:12:00.000Z",
+        "changes": [
+          {
+            "field": "items[7].qty",
+            "from": 243,
+            "to": 128
+          },
+          {
+            "field": "items[4].sku",
+            "from": 127,
+            "to": 351
+          },
+          {
+            "field": "items[19].qty",
+            "from": 464,
+            "to": 55
+          }
+        ]
+      },
+      {
+        "actor": "system",
+        "at": "2024-11-26T22:24:00.000Z",
+        "changes": [
+          {
+            "field": "items[24].sku",
+            "from": 163,
+            "to": 63
+          },
+          {
+            "field": "items[13].qty",
+            "from": 356,
+            "to": 189
+          },
+          {
+            "field": "items[19].sku",
+            "from": 170,
+            "to": 489
+          }
+        ]
+      },
+      {
+        "actor": "operador_9032",
+        "at": "2025-03-10T13:11:00.000Z",
+        "changes": [
+          {
+            "field": "items[22].sku",
+            "from": 298,
+            "to": 382
+          },
+          {
+            "field": "items[29].unit_price_cents",
+            "from": 349,
+            "to": 17
+          },
+          {
+            "field": "items[16].unit_price_cents",
+            "from": 382,
+            "to": 370
+          }
+        ]
+      },
+      {
+        "actor": "robo_fiscal",
+        "at": "2025-05-14T15:30:00.000Z",
+        "changes": [
+          {
+            "field": "items[17].sku",
+            "from": 341,
+            "to": 21
+          },
+          {
+            "field": "items[27].sku",
+            "from": 290,
+            "to": 431
+          },
+          {
+            "field": "items[5].qty",
+            "from": 223,
+            "to": 29
+          },
+          {
+            "field": "items[24].qty",
+            "from": 401,
+            "to": 117
+          },
+          {
+            "field": "items[7].sku",
+            "from": 368,
+            "to": 36
+          }
+        ]
+      },
+      {
+        "actor": "operador_9032",
+        "at": "2025-06-09T08:51:00.000Z",
+        "changes": [
+          {
+            "field": "items[25].unit_price_cents",
+            "from": 440,
+            "to": 450
+          },
+          {
+            "field": "items[5].qty",
+            "from": 84,
+            "to": 380
+          },
+          {
+            "field": "items[26].qty",
+            "from": 133,
+            "to": 357
+          }
+        ]
+      },
+      {
+        "actor": "robo_fiscal",
+        "at": "2024-05-30T07:34:00.000Z",
+        "changes": [
+          {
+            "field": "items[23].unit_price_cents",
+            "from": 456,
+            "to": 168
+          },
+          {
+            "field": "items[27].sku",
+            "from": 380,
+            "to": 489
+          },
+          {
+            "field": "items[6].unit_price_cents",
+            "from": 220,
+            "to": 480
+          },
+          {
+            "field": "items[29].unit_price_cents",
+            "from": 39,
+            "to": 145
+          },
+          {
+            "field": "items[18].unit_price_cents",
+            "from": 251,
+            "to": 404
+          }
+        ]
+      }
+    ],
+    "revision": 8
+  },
+  "channel": "whatsapp",
+  "created_at": "2025-04-27T08:07:00.000Z",
+  "customer": {
+    "address": {
+      "city": "Vitoria",
+      "country": "BR",
+      "state": "ES",
+      "zip": "26249-828"
+    },
+    "addresses": [
+      {
+        "city": "Niteroi",
+        "country": "BR",
+        "kind": "billing",
+        "state": "RJ",
+        "zip": "25738-681"
+      },
+      {
+        "city": "Porto Alegre",
+        "country": "BR",
+        "kind": "alternativo",
+        "state": "RS",
+        "zip": "83061-456"
+      },
+      {
+        "city": "Belo Horizonte",
+        "country": "BR",
+        "kind": "alternativo",
+        "state": "MG",
+        "zip": "11762-040"
+      },
+      {
+        "city": "Manaus",
+        "country": "BR",
+        "kind": "billing",
+        "state": "AM",
+        "zip": "57401-012"
+      }
+    ],
+    "billing_address": {
+      "city": "Niteroi",
+      "country": "BR",
+      "state": "RJ",
+      "zip": "22423-774"
+    },
+    "contacts": [
+      {
+        "kind": "telefone",
+        "value": "ct_62750f401040cfe2",
+        "verified": false
+      },
+      {
+        "kind": "push_token",
+        "value": "ct_232fffdcc26b72e4",
+        "verified": true
+      },
+      {
+        "kind": "whatsapp",
+        "value": "ct_46094dfc2feaae5c",
+        "verified": true
+      }
+    ],
+    "id": "cust_0000000000",
+    "name": "Patricia Fontoura Peixoto",
+    "preferences": {
+      "language": "en-US",
+      "notifications": {
+        "email": {
+          "digest": "never",
+          "enabled": true
+        },
+        "push": {
+          "enabled": true,
+          "quiet_hours": "23-06"
+        }
+      }
+    },
+    "tier": "prata"
+  },
+  "gift_message": "Frete recalculado por mudanca de CEP depois da confirmacao do pedido.",
+  "history": [
+    {
+      "actor": "operador_9032",
+      "at": "2025-04-27T11:37:00.000Z",
+      "from": null,
+      "payload": {
+        "channel": "telefone",
+        "ip_hash": "deb74245d65d4027",
+        "latency_ms": 3340,
+        "trace": {
+          "service": "payments",
+          "span": "d5f2f232e8166146"
+        }
+      },
+      "reason": "reagendado",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-04-28T01:53:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "3fd003b3f8152f2f",
+        "latency_ms": 3761,
+        "trace": {
+          "service": "notifications",
+          "span": "7918ccc313ae51ee"
+        }
+      },
+      "reason": "checkout",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_estoque",
+      "at": "2025-04-28T04:54:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "6de7478839d3eb1b",
+        "latency_ms": 2922,
+        "trace": {
+          "service": "orders",
+          "span": "8bb5b4a2f20b8921"
+        }
+      },
+      "reason": "reagendado",
+      "to": "created"
+    },
+    {
+      "actor": "system",
+      "at": "2025-04-28T15:24:00.000Z",
+      "from": "created",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "181380f4b1b882d3",
+        "latency_ms": 3863,
+        "trace": {
+          "service": "notifications",
+          "span": "5e97552d5a4a3c22"
+        }
+      },
+      "reason": "nota_emitida",
+      "to": "cancelled"
+    },
+    {
+      "actor": "system",
+      "at": "2025-04-29T03:09:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "7060caa482529099",
+        "latency_ms": 1360,
+        "trace": {
+          "service": "fulfillment",
+          "span": "32a2b14c7e75d680"
+        }
+      },
+      "reason": "tentativa_falha",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-04-29T18:03:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "31a9f7b9efd2fdcb",
+        "latency_ms": 626,
+        "trace": {
+          "service": "fulfillment",
+          "span": "e88ebc4c2d8b822b"
+        }
+      },
+      "reason": "cancelado_cliente",
+      "to": "paid"
+    },
+    {
+      "actor": "operador_9032",
+      "at": "2025-04-30T02:07:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "f2a1fde29e427b36",
+        "latency_ms": 2129,
+        "trace": {
+          "service": "fulfillment",
+          "span": "316666eeb8ddcd7d"
+        }
+      },
+      "reason": "pagamento_aprovado",
+      "to": "packed"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-04-30T16:02:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "0d30d7cad0d5970a",
+        "latency_ms": 1901,
+        "trace": {
+          "service": "payments",
+          "span": "9db77a30068298a9"
+        }
+      },
+      "reason": "cancelado_cliente",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-04-30T22:12:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "f2cfc0b087d01bff",
+        "latency_ms": 2215,
+        "trace": {
+          "service": "payments",
+          "span": "3adbe944300a87c4"
+        }
+      },
+      "reason": "checkout",
+      "to": "packed"
+    },
+    {
+      "actor": "robo_estoque",
+      "at": "2025-05-01T00:19:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "121392aaff3d75d3",
+        "latency_ms": 3480,
+        "trace": {
+          "service": "fulfillment",
+          "span": "b249d9e08a7a030e"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-01T14:08:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "b2f23f70948334c7",
+        "latency_ms": 327,
+        "trace": {
+          "service": "payments",
+          "span": "b61e78984b9dd677"
+        }
+      },
+      "reason": "coleta_transportadora",
+      "to": "packed"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-02T02:05:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "c55b57f9280de147",
+        "latency_ms": 1322,
+        "trace": {
+          "service": "notifications",
+          "span": "a8a441674ee233eb"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-02T02:15:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "0f20604b41fd946f",
+        "latency_ms": 3825,
+        "trace": {
+          "service": "orders",
+          "span": "4fbde9e88d6a48dc"
+        }
+      },
+      "reason": "entregue",
+      "to": "packed"
+    },
+    {
+      "actor": "operador_1180",
+      "at": "2025-05-02T05:04:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "4f9681dbf2c3b654",
+        "latency_ms": 3528,
+        "trace": {
+          "service": "payments",
+          "span": "a27d6547e5f6dfba"
+        }
+      },
+      "reason": "checkout",
+      "to": "created"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-02T13:43:00.000Z",
+      "from": "created",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "0de614c63c3d2c6a",
+        "latency_ms": 501,
+        "trace": {
+          "service": "payments",
+          "span": "71651d8a7cd5be2c"
+        }
+      },
+      "reason": "saiu_para_entrega",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-03T03:27:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "c01f47e7ef199b7f",
+        "latency_ms": 1837,
+        "trace": {
+          "service": "payments",
+          "span": "6eb07a4c61201615"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-03T04:06:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "de8c03b5be21c13c",
+        "latency_ms": 1542,
+        "trace": {
+          "service": "notifications",
+          "span": "06b14bccad6af3bc"
+        }
+      },
+      "reason": "tentativa_falha",
+      "to": "cancelled"
+    },
+    {
+      "actor": "operador_9032",
+      "at": "2025-05-03T05:44:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "412e81f9c0d3df79",
+        "latency_ms": 805,
+        "trace": {
+          "service": "payments",
+          "span": "78832d16f35819b4"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n1",
+      "at": "2025-05-03T08:06:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "bbf2ee049e279df6",
+        "latency_ms": 1623,
+        "trace": {
+          "service": "notifications",
+          "span": "a43765ab0997e646"
+        }
+      },
+      "reason": "entregue",
+      "to": "paid"
+    },
+    {
+      "actor": "robo_estoque",
+      "at": "2025-05-03T17:07:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "web",
+        "ip_hash": "a9ee64e656575337",
+        "latency_ms": 689,
+        "trace": {
+          "service": "payments",
+          "span": "ece224b82421d59c"
+        }
+      },
+      "reason": "cancelado_cliente",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-03T18:30:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "1e1349af4b9a5c4a",
+        "latency_ms": 2589,
+        "trace": {
+          "service": "fulfillment",
+          "span": "aa5a5990cad4e562"
+        }
+      },
+      "reason": "em_transito",
+      "to": "created"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-03T20:03:00.000Z",
+      "from": "created",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "fb28dca9254ff3c9",
+        "latency_ms": 3025,
+        "trace": {
+          "service": "notifications",
+          "span": "54f6d55d08251a6b"
+        }
+      },
+      "reason": "saiu_para_entrega",
+      "to": "created"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-04T08:58:00.000Z",
+      "from": "created",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "f5802fcd0a9662b2",
+        "latency_ms": 128,
+        "trace": {
+          "service": "fulfillment",
+          "span": "81ca3869c8dba57a"
+        }
+      },
+      "reason": "cancelado_cliente",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n1",
+      "at": "2025-05-04T13:27:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "10f205d114dab1b3",
+        "latency_ms": 3325,
+        "trace": {
+          "service": "fulfillment",
+          "span": "229eb3898e40ce05"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "cancelled"
+    },
+    {
+      "actor": "operador_1180",
+      "at": "2025-05-04T19:09:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "9c6aa64f9bf6589a",
+        "latency_ms": 1841,
+        "trace": {
+          "service": "fulfillment",
+          "span": "9a66b3dfced205d2"
+        }
+      },
+      "reason": "reagendado",
+      "to": "cancelled"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-05T05:36:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "telefone",
+        "ip_hash": "ea6887a996816e4b",
+        "latency_ms": 1880,
+        "trace": {
+          "service": "orders",
+          "span": "1a2c68d07f6f5b76"
+        }
+      },
+      "reason": "entregue",
+      "to": "cancelled"
+    },
+    {
+      "actor": "operador_4471",
+      "at": "2025-05-05T16:49:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "telefone",
+        "ip_hash": "609e604b8da6ff09",
+        "latency_ms": 2996,
+        "trace": {
+          "service": "orders",
+          "span": "1903840e481108cd"
+        }
+      },
+      "reason": "coleta_transportadora",
+      "to": "cancelled"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-06T05:05:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "1a1cc43f2369d721",
+        "latency_ms": 2858,
+        "trace": {
+          "service": "orders",
+          "span": "770c0b689f79b416"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "created"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-06T12:06:00.000Z",
+      "from": "created",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "be3d70fb782d4a52",
+        "latency_ms": 2391,
+        "trace": {
+          "service": "orders",
+          "span": "2b8d933bccc7d64e"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "paid"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-06T13:27:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "5e72baa51e99cd3c",
+        "latency_ms": 1362,
+        "trace": {
+          "service": "fulfillment",
+          "span": "0c956e34e4ab297a"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "cancelled"
+    },
+    {
+      "actor": "operador_9032",
+      "at": "2025-05-06T18:01:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "14e79c74eb52d689",
+        "latency_ms": 2788,
+        "trace": {
+          "service": "notifications",
+          "span": "25b470617206de18"
+        }
+      },
+      "reason": "coleta_transportadora",
+      "to": "cancelled"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-07T04:36:00.000Z",
+      "from": "cancelled",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "6bdcb683db0f7064",
+        "latency_ms": 3141,
+        "trace": {
+          "service": "fulfillment",
+          "span": "df55ca495ace19dd"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "packed"
+    },
+    {
+      "actor": "operador_9032",
+      "at": "2025-05-07T16:30:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "5a3b7253beb8c26f",
+        "latency_ms": 1441,
+        "trace": {
+          "service": "fulfillment",
+          "span": "c40d8c0e827f408d"
+        }
+      },
+      "reason": "reagendado",
+      "to": "packed"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-07T22:54:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "web",
+        "ip_hash": "cc6a66c5c3d3db65",
+        "latency_ms": 3602,
+        "trace": {
+          "service": "orders",
+          "span": "88ac85b4f264b3aa"
+        }
+      },
+      "reason": "checkout",
+      "to": "delivered"
+    },
+    {
+      "actor": "system",
+      "at": "2025-05-08T03:22:00.000Z",
+      "from": "delivered",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "a02da50716fac97f",
+        "latency_ms": 1444,
+        "trace": {
+          "service": "orders",
+          "span": "674cf8351c176900"
+        }
+      },
+      "reason": "separacao_iniciada",
+      "to": "packed"
+    },
+    {
+      "actor": "operador_1180",
+      "at": "2025-05-08T16:35:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "whatsapp",
+        "ip_hash": "2f3ca239d26bac90",
+        "latency_ms": 1378,
+        "trace": {
+          "service": "notifications",
+          "span": "088124b8028ad958"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "paid"
+    },
+    {
+      "actor": "robo_fiscal",
+      "at": "2025-05-08T21:51:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "4facff00915c77df",
+        "latency_ms": 2864,
+        "trace": {
+          "service": "fulfillment",
+          "span": "8dabdb51cf2a575e"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "packed"
+    },
+    {
+      "actor": "robo_estoque",
+      "at": "2025-05-09T09:43:00.000Z",
+      "from": "packed",
+      "payload": {
+        "channel": "marketplace",
+        "ip_hash": "d5f75dea332e0dd9",
+        "latency_ms": 2816,
+        "trace": {
+          "service": "payments",
+          "span": "b5632d61ea32008f"
+        }
+      },
+      "reason": "tentativa_falha",
+      "to": "shipped"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-09T14:56:00.000Z",
+      "from": "shipped",
+      "payload": {
+        "channel": "parceiro_b2b",
+        "ip_hash": "918f160759b85e52",
+        "latency_ms": 3390,
+        "trace": {
+          "service": "fulfillment",
+          "span": "3148272e26f3b6f4"
+        }
+      },
+      "reason": "cancelado_antifraude",
+      "to": "paid"
+    },
+    {
+      "actor": "atendimento_n2",
+      "at": "2025-05-10T03:08:00.000Z",
+      "from": "paid",
+      "payload": {
+        "channel": "web",
+        "ip_hash": "922d62dc9eccd2ae",
+        "latency_ms": 577,
+        "trace": {
+          "service": "orders",
+          "span": "a20b825de70df312"
+        }
+      },
+      "reason": "cancelado_cliente",
+      "to": "shipped"
+    },
+    {
+      "actor": "atendimento_n1",
+      "at": "2025-05-10T17:09:00.000Z",
+      "from": "shipped",
+      "payload": {
+        "channel": "mobile_app",
+        "ip_hash": "c17fb966fa03422d",
+        "latency_ms": 604,
+        "trace": {
+          "service": "fulfillment",
+          "span": "b75d9020f05dd2ce"
+        }
+      },
+      "reason": "entregue",
+      "to": "paid"
+    }
+  ],
+  "items": [
+    {
+      "attributes": {
+        "capacidade": "110V",
+        "color": "12",
+        "garantia_meses": "220V",
+        "material": "12",
+        "peso_g": "importado",
+        "tamanho": "G",
+        "tensao": "500",
+        "voltage": "brilhante"
+      },
+      "category": "jardim",
+      "discounts": [
+        {
+          "cents": 162,
+          "kind": "volume"
+        },
+        {
+          "cents": 1061,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1676,
+          "kind": "cupom"
+        },
+        {
+          "cents": 2720,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Secador de Cabelo Premium 100",
+      "qty": 2,
+      "sku": "SKU-01049-BL",
+      "tags": [
+        "casa",
+        "cozinha",
+        "jardim"
+      ],
+      "unit_price_cents": 84265,
+      "variants": [
+        {
+          "code": "V-826-BL",
+          "price_history": [
+            {
+              "at": "2024-05-01",
+              "cents": 151074,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-19",
+              "cents": 28504,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-02-18",
+              "cents": 191421,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-03-08",
+              "cents": 7384,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-01-13",
+              "cents": 157267,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 104
+        },
+        {
+          "code": "V-999-WH",
+          "price_history": [
+            {
+              "at": "2024-06-01",
+              "cents": 189523,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-06",
+              "cents": 52818,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-10-27",
+              "cents": 162096,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 59
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PE-01",
+        "location": {
+          "aisle": "D22",
+          "bin": "68",
+          "shelf": "6"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "110V",
+        "capacidade": "P",
+        "color": "G",
+        "garantia_meses": "500",
+        "origem": "grafite",
+        "peso_g": "grafite",
+        "tamanho": "P",
+        "tensao": "preto",
+        "voltage": "12"
+      },
+      "category": "beleza",
+      "discounts": [
+        {
+          "cents": 2568,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 1561,
+          "kind": "volume"
+        }
+      ],
+      "name": "Suporte Articulado Essencial 562",
+      "qty": 1,
+      "sku": "SKU-01476-BK",
+      "tags": [
+        "casa",
+        "infantil",
+        "moda",
+        "automotivo"
+      ],
+      "unit_price_cents": 106027,
+      "variants": [
+        {
+          "code": "V-758-BL",
+          "price_history": [
+            {
+              "at": "2024-03-08",
+              "cents": 43808,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-05-25",
+              "cents": 26361,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-21",
+              "cents": 131073,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 161
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-02",
+        "location": {
+          "aisle": "D22",
+          "bin": "88",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "capacidade": "inox",
+        "color": "azul",
+        "material": "24",
+        "tamanho": "G",
+        "tensao": "500",
+        "voltage": "110V"
+      },
+      "category": "automotivo",
+      "discounts": [
+        {
+          "cents": 826,
+          "kind": "cupom"
+        },
+        {
+          "cents": 743,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1663,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Carregador Turbo Compacto 439",
+      "qty": 2,
+      "sku": "SKU-01993-BL",
+      "tags": [
+        "eletronicos",
+        "casa",
+        "infantil",
+        "automotivo"
+      ],
+      "unit_price_cents": 47427,
+      "variants": [
+        {
+          "code": "V-636-GR",
+          "price_history": [
+            {
+              "at": "2024-08-02",
+              "cents": 61907,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-03-25",
+              "cents": 5953,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-16",
+              "cents": 142458,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-16",
+              "cents": 168608,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 100
+        },
+        {
+          "code": "V-970-RD",
+          "price_history": [
+            {
+              "at": "2024-10-14",
+              "cents": 79695,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-12-02",
+              "cents": 137159,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-18",
+              "cents": 171053,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-09",
+              "cents": 93346,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 126
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "D14",
+          "bin": "25",
+          "shelf": "8"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "110V",
+        "capacidade": "P",
+        "color": "500",
+        "garantia_meses": "nacional",
+        "material": "500",
+        "origem": "branco",
+        "peso_g": "24",
+        "tamanho": "110V",
+        "tensao": "110V",
+        "voltage": "1200"
+      },
+      "category": "beleza",
+      "discounts": [
+        {
+          "cents": 820,
+          "kind": "campanha"
+        },
+        {
+          "cents": 2782,
+          "kind": "cupom"
+        }
+      ],
+      "name": "Suporte Articulado Plus 853",
+      "qty": 3,
+      "sku": "SKU-00274-RD",
+      "tags": [
+        "casa",
+        "cozinha"
+      ],
+      "unit_price_cents": 19698,
+      "variants": [
+        {
+          "code": "V-543-BL",
+          "price_history": [
+            {
+              "at": "2024-03-06",
+              "cents": 25676,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-15",
+              "cents": 110188,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-02-14",
+              "cents": 59804,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 114
+        },
+        {
+          "code": "V-258-GR",
+          "price_history": [
+            {
+              "at": "2024-03-07",
+              "cents": 23244,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-10-22",
+              "cents": 97233,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-06",
+              "cents": 117672,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            }
+          ],
+          "stock": 353
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "B08",
+          "bin": "23",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "500",
+        "color": "1200",
+        "material": "importado",
+        "origem": "grafite",
+        "tamanho": "grafite",
+        "tensao": "110V",
+        "voltage": "grafite"
+      },
+      "category": "beleza",
+      "discounts": [
+        {
+          "cents": 1748,
+          "kind": "campanha"
+        },
+        {
+          "cents": 2276,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 469,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 1111,
+          "kind": "volume"
+        }
+      ],
+      "name": "Fone Bluetooth Essencial 433",
+      "qty": 2,
+      "sku": "SKU-01691-WH",
+      "tags": [
+        "casa",
+        "infantil",
+        "moda",
+        "automotivo"
+      ],
+      "unit_price_cents": 46657,
+      "variants": [
+        {
+          "code": "V-197-WH",
+          "price_history": [
+            {
+              "at": "2024-08-27",
+              "cents": 16510,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-02-27",
+              "cents": 69836,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-21",
+              "cents": 175948,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-23",
+              "cents": 59786,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-12-19",
+              "cents": 187198,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 333
+        },
+        {
+          "code": "V-997-RD",
+          "price_history": [
+            {
+              "at": "2024-02-12",
+              "cents": 170311,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-01",
+              "cents": 189135,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-07",
+              "cents": 186776,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 281
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "A36",
+          "bin": "80",
+          "shelf": "9"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "importado",
+        "capacidade": "24",
+        "color": "220V",
+        "garantia_meses": "110V",
+        "material": "110V",
+        "origem": "220V",
+        "peso_g": "220V",
+        "tamanho": "azul",
+        "voltage": "24"
+      },
+      "category": "livros",
+      "discounts": [
+        {
+          "cents": 368,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 289,
+          "kind": "campanha"
+        },
+        {
+          "cents": 309,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Monitor LED Ultra 226",
+      "qty": 3,
+      "sku": "SKU-00558-GN",
+      "tags": [
+        "moda",
+        "esporte",
+        "livros",
+        "jardim"
+      ],
+      "unit_price_cents": 103943,
+      "variants": [
+        {
+          "code": "V-765-BL",
+          "price_history": [
+            {
+              "at": "2024-06-22",
+              "cents": 17437,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-14",
+              "cents": 181550,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-25",
+              "cents": 47427,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-14",
+              "cents": 147619,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-05-25",
+              "cents": 153514,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 98
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "B27",
+          "bin": "47",
+          "shelf": "6"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "color": "branco",
+        "garantia_meses": "1200",
+        "material": "azul",
+        "peso_g": "preto",
+        "tamanho": "24",
+        "tensao": "inox",
+        "voltage": "G"
+      },
+      "category": "casa",
+      "discounts": [
+        {
+          "cents": 1505,
+          "kind": "volume"
+        },
+        {
+          "cents": 238,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Cafeteira Expresso Pro 619",
+      "qty": 2,
+      "sku": "SKU-01756-BK",
+      "tags": [
+        "eletronicos",
+        "moda",
+        "esporte",
+        "livros"
+      ],
+      "unit_price_cents": 23123,
+      "variants": [
+        {
+          "code": "V-281-RD",
+          "price_history": [
+            {
+              "at": "2024-12-18",
+              "cents": 75110,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-25",
+              "cents": 146459,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-11-27",
+              "cents": 40972,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 321
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "B32",
+          "bin": "01",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "brilhante",
+        "color": "inox",
+        "garantia_meses": "P",
+        "material": "500",
+        "origem": "G",
+        "tamanho": "P",
+        "tensao": "grafite",
+        "voltage": "inox"
+      },
+      "category": "cozinha",
+      "discounts": [
+        {
+          "cents": 850,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1308,
+          "kind": "cupom"
+        }
+      ],
+      "name": "Panela de Pressao Max 505",
+      "qty": 1,
+      "sku": "SKUX-2704671",
+      "tags": [
+        "cozinha",
+        "beleza",
+        "jardim"
+      ],
+      "unit_price_cents": 155249,
+      "variants": [
+        {
+          "code": "V-969-BL",
+          "price_history": [
+            {
+              "at": "2024-03-26",
+              "cents": 17713,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-07-17",
+              "cents": 135219,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-19",
+              "cents": 43942,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-22",
+              "cents": 113713,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 337
+        },
+        {
+          "code": "V-742-RD",
+          "price_history": [
+            {
+              "at": "2024-12-08",
+              "cents": 7797,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-24",
+              "cents": 76073,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-08",
+              "cents": 195247,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-11",
+              "cents": 135509,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-07-09",
+              "cents": 67676,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 178
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "A23",
+          "bin": "38",
+          "shelf": "1"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "inox",
+        "capacidade": "24",
+        "color": "24",
+        "garantia_meses": "P",
+        "material": "P",
+        "origem": "inox",
+        "peso_g": "branco",
+        "tamanho": "azul",
+        "tensao": "azul",
+        "voltage": "preto"
+      },
+      "category": "pet",
+      "discounts": [
+        {
+          "cents": 1814,
+          "kind": "campanha"
+        },
+        {
+          "cents": 707,
+          "kind": "volume"
+        },
+        {
+          "cents": 2989,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Air Fryer Turbo 434",
+      "qty": 2,
+      "sku": "SKUX-4338001",
+      "tags": [
+        "cozinha",
+        "infantil",
+        "esporte",
+        "livros"
+      ],
+      "unit_price_cents": 119788,
+      "variants": [
+        {
+          "code": "V-272-RD",
+          "price_history": [
+            {
+              "at": "2024-08-01",
+              "cents": 157614,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-08-25",
+              "cents": 80661,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-05-15",
+              "cents": 45059,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 221
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "B37",
+          "bin": "79",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "500",
+        "capacidade": "azul",
+        "color": "nacional",
+        "garantia_meses": "preto",
+        "material": "fosco",
+        "origem": "nacional",
+        "peso_g": "M",
+        "tamanho": "brilhante",
+        "tensao": "12"
+      },
+      "category": "infantil",
+      "discounts": [
+        {
+          "cents": 2035,
+          "kind": "campanha"
+        },
+        {
+          "cents": 2686,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Impressora Laser Duo 808",
+      "qty": 3,
+      "sku": "SKUX-1816555",
+      "tags": [
+        "casa",
+        "livros",
+        "jardim"
+      ],
+      "unit_price_cents": 143040,
+      "variants": [
+        {
+          "code": "V-992-RD",
+          "price_history": [
+            {
+              "at": "2024-12-04",
+              "cents": 43416,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-09-22",
+              "cents": 166067,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-18",
+              "cents": 57270,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-10-23",
+              "cents": 178093,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 186
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-02",
+        "location": {
+          "aisle": "C27",
+          "bin": "64",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "capacidade": "grafite",
+        "color": "preto",
+        "garantia_meses": "P",
+        "material": "P",
+        "origem": "grafite",
+        "peso_g": "G",
+        "tamanho": "1200",
+        "tensao": "M",
+        "voltage": "220V"
+      },
+      "category": "acessorios",
+      "discounts": [
+        {
+          "cents": 2934,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 2538,
+          "kind": "volume"
+        },
+        {
+          "cents": 131,
+          "kind": "volume"
+        }
+      ],
+      "name": "Caixa de Som Essencial 885",
+      "qty": 3,
+      "sku": "SKUX-3390190",
+      "tags": [
+        "acessorios",
+        "cozinha",
+        "livros",
+        "beleza"
+      ],
+      "unit_price_cents": 16139,
+      "variants": [
+        {
+          "code": "V-441-WH",
+          "price_history": [
+            {
+              "at": "2024-07-12",
+              "cents": 34618,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-02",
+              "cents": 143632,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-06",
+              "cents": 21501,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 216
+        },
+        {
+          "code": "V-721-GR",
+          "price_history": [
+            {
+              "at": "2024-05-28",
+              "cents": 70128,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-13",
+              "cents": 21142,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-10-08",
+              "cents": 12159,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 104
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "C39",
+          "bin": "84",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "110V",
+        "capacidade": "azul",
+        "color": "24",
+        "material": "importado",
+        "tamanho": "azul",
+        "tensao": "fosco"
+      },
+      "category": "automotivo",
+      "discounts": [
+        {
+          "cents": 2061,
+          "kind": "campanha"
+        },
+        {
+          "cents": 2708,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1923,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Smartwatch Compacto 322",
+      "qty": 2,
+      "sku": "SKUX-0116946",
+      "tags": [
+        "infantil",
+        "moda",
+        "pet",
+        "jardim"
+      ],
+      "unit_price_cents": 42137,
+      "variants": [
+        {
+          "code": "V-954-GR",
+          "price_history": [
+            {
+              "at": "2024-05-03",
+              "cents": 95627,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-08",
+              "cents": 182886,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-17",
+              "cents": 168130,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-03-20",
+              "cents": 101257,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 210
+        },
+        {
+          "code": "V-530-BL",
+          "price_history": [
+            {
+              "at": "2024-09-21",
+              "cents": 92389,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-01-17",
+              "cents": 114209,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-23",
+              "cents": 7356,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-01-24",
+              "cents": 160000,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 332
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "C13",
+          "bin": "33",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "importado",
+        "color": "24",
+        "garantia_meses": "grafite",
+        "material": "24",
+        "origem": "importado",
+        "peso_g": "M",
+        "tamanho": "1200",
+        "tensao": "M"
+      },
+      "category": "automotivo",
+      "discounts": [
+        {
+          "cents": 1928,
+          "kind": "volume"
+        },
+        {
+          "cents": 1192,
+          "kind": "cupom"
+        },
+        {
+          "cents": 2277,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1943,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Smartwatch Pro 673",
+      "qty": 4,
+      "sku": "SKUX-4743447",
+      "tags": [
+        "casa",
+        "esporte",
+        "pet"
+      ],
+      "unit_price_cents": 128874,
+      "variants": [
+        {
+          "code": "V-717-GR",
+          "price_history": [
+            {
+              "at": "2024-11-05",
+              "cents": 133833,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-04",
+              "cents": 5389,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-09-28",
+              "cents": 18270,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-10-20",
+              "cents": 119450,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-07-12",
+              "cents": 23035,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 29
+        },
+        {
+          "code": "V-411-BL",
+          "price_history": [
+            {
+              "at": "2024-04-20",
+              "cents": 165218,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-03-07",
+              "cents": 160632,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-07",
+              "cents": 50473,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-04-03",
+              "cents": 131636,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-23",
+              "cents": 159305,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 173
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PE-01",
+        "location": {
+          "aisle": "B22",
+          "bin": "23",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "500",
+        "capacidade": "220V",
+        "color": "preto",
+        "garantia_meses": "110V",
+        "material": "brilhante",
+        "origem": "inox",
+        "peso_g": "G",
+        "tamanho": "inox",
+        "voltage": "nacional"
+      },
+      "category": "jardim",
+      "discounts": [
+        {
+          "cents": 1000,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 2543,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Caixa de Som Turbo 351",
+      "qty": 1,
+      "sku": "SKUX-3028460",
+      "tags": [
+        "moda",
+        "automotivo"
+      ],
+      "unit_price_cents": 56580,
+      "variants": [
+        {
+          "code": "V-933-RD",
+          "price_history": [
+            {
+              "at": "2024-01-27",
+              "cents": 146578,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-10",
+              "cents": 106956,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-15",
+              "cents": 21227,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 2
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "B35",
+          "bin": "98",
+          "shelf": "4"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "G",
+        "capacidade": "M",
+        "color": "24",
+        "garantia_meses": "P",
+        "material": "500",
+        "origem": "inox",
+        "tamanho": "12",
+        "tensao": "preto",
+        "voltage": "preto"
+      },
+      "category": "casa",
+      "discounts": [
+        {
+          "cents": 2603,
+          "kind": "volume"
+        },
+        {
+          "cents": 1787,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1332,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Mochila Executiva Plus 826",
+      "qty": 2,
+      "sku": "SKUX-4546205",
+      "tags": [
+        "eletronicos",
+        "casa",
+        "moda",
+        "livros"
+      ],
+      "unit_price_cents": 186759,
+      "variants": [
+        {
+          "code": "V-680-BL",
+          "price_history": [
+            {
+              "at": "2024-06-15",
+              "cents": 105937,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-06-19",
+              "cents": 12837,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-11-28",
+              "cents": 107186,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 49
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "A06",
+          "bin": "14",
+          "shelf": "1"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "brilhante",
+        "capacidade": "1200",
+        "color": "P",
+        "garantia_meses": "azul",
+        "material": "nacional",
+        "origem": "1200",
+        "peso_g": "M",
+        "tensao": "P",
+        "voltage": "110V"
+      },
+      "category": "livros",
+      "discounts": [
+        {
+          "cents": 2863,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1747,
+          "kind": "cupom"
+        },
+        {
+          "cents": 2423,
+          "kind": "volume"
+        },
+        {
+          "cents": 2000,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Teclado Mecanico Smart 965",
+      "qty": 4,
+      "sku": "SKUX-0696093",
+      "tags": [
+        "moda",
+        "esporte"
+      ],
+      "unit_price_cents": 54283,
+      "variants": [
+        {
+          "code": "V-767-RD",
+          "price_history": [
+            {
+              "at": "2024-07-20",
+              "cents": 36535,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-14",
+              "cents": 125410,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-11-01",
+              "cents": 185430,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-03-05",
+              "cents": 20668,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 298
+        },
+        {
+          "code": "V-649-WH",
+          "price_history": [
+            {
+              "at": "2024-09-17",
+              "cents": 91463,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-12",
+              "cents": 55501,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-02-22",
+              "cents": 68605,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-01",
+              "cents": 72783,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-14",
+              "cents": 136337,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            }
+          ],
+          "stock": 387
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "D13",
+          "bin": "03",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "1200",
+        "color": "12",
+        "garantia_meses": "importado",
+        "material": "24",
+        "origem": "M",
+        "tensao": "preto",
+        "voltage": "azul"
+      },
+      "category": "eletronicos",
+      "discounts": [
+        {
+          "cents": 2277,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1724,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1141,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 2544,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Impressora Laser Pro 515",
+      "qty": 1,
+      "sku": "SKUX-1789904",
+      "tags": [
+        "cozinha",
+        "infantil",
+        "automotivo"
+      ],
+      "unit_price_cents": 174402,
+      "variants": [
+        {
+          "code": "V-328-GR",
+          "price_history": [
+            {
+              "at": "2024-01-03",
+              "cents": 23731,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-12-23",
+              "cents": 173200,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-03-23",
+              "cents": 76732,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-20",
+              "cents": 10964,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 127
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PE-01",
+        "location": {
+          "aisle": "D23",
+          "bin": "86",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "capacidade": "1200",
+        "color": "grafite",
+        "material": "inox",
+        "peso_g": "fosco",
+        "tamanho": "fosco",
+        "tensao": "500",
+        "voltage": "branco"
+      },
+      "category": "esporte",
+      "discounts": [
+        {
+          "cents": 2804,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1599,
+          "kind": "campanha"
+        },
+        {
+          "cents": 2511,
+          "kind": "cupom"
+        }
+      ],
+      "name": "Teclado Mecanico Smart 503",
+      "qty": 1,
+      "sku": "SKUX-3734591",
+      "tags": [
+        "livros",
+        "automotivo",
+        "jardim"
+      ],
+      "unit_price_cents": 183194,
+      "variants": [
+        {
+          "code": "V-568-BL",
+          "price_history": [
+            {
+              "at": "2024-09-07",
+              "cents": 14371,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-09-21",
+              "cents": 164536,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-07-07",
+              "cents": 197028,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-12-26",
+              "cents": 121926,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-24",
+              "cents": 1380,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 68
+        },
+        {
+          "code": "V-220-RD",
+          "price_history": [
+            {
+              "at": "2024-03-24",
+              "cents": 45821,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-02-16",
+              "cents": 5364,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-07-11",
+              "cents": 117332,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-11",
+              "cents": 188460,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-10",
+              "cents": 43966,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 50
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PE-01",
+        "location": {
+          "aisle": "D33",
+          "bin": "84",
+          "shelf": "8"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "capacidade": "1200",
+        "material": "12",
+        "origem": "importado",
+        "peso_g": "fosco",
+        "tamanho": "220V",
+        "tensao": "G",
+        "voltage": "24"
+      },
+      "category": "eletronicos",
+      "discounts": [
+        {
+          "cents": 2800,
+          "kind": "volume"
+        },
+        {
+          "cents": 987,
+          "kind": "cupom"
+        },
+        {
+          "cents": 2653,
+          "kind": "volume"
+        },
+        {
+          "cents": 2021,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Ventilador de Mesa Classic 538",
+      "qty": 2,
+      "sku": "SKUX-4048692",
+      "tags": [
+        "casa",
+        "cozinha",
+        "livros"
+      ],
+      "unit_price_cents": 83714,
+      "variants": [
+        {
+          "code": "V-588-GR",
+          "price_history": [
+            {
+              "at": "2024-03-08",
+              "cents": 139245,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-10-06",
+              "cents": 115762,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-02",
+              "cents": 180831,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-18",
+              "cents": 33520,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            }
+          ],
+          "stock": 378
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PE-01",
+        "location": {
+          "aisle": "B15",
+          "bin": "30",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "preto",
+        "capacidade": "importado",
+        "color": "brilhante",
+        "garantia_meses": "nacional",
+        "material": "fosco",
+        "peso_g": "importado",
+        "tensao": "110V",
+        "voltage": "importado"
+      },
+      "category": "beleza",
+      "discounts": [
+        {
+          "cents": 2180,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1291,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 343,
+          "kind": "cupom"
+        },
+        {
+          "cents": 498,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Panela de Pressao Ultra 280",
+      "qty": 2,
+      "sku": "SKUX-1261587",
+      "tags": [
+        "infantil",
+        "moda",
+        "beleza",
+        "pet"
+      ],
+      "unit_price_cents": 49126,
+      "variants": [
+        {
+          "code": "V-366-RD",
+          "price_history": [
+            {
+              "at": "2024-11-25",
+              "cents": 184003,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-20",
+              "cents": 86972,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-26",
+              "cents": 149374,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-06-05",
+              "cents": 191684,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 113
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "A09",
+          "bin": "83",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "azul",
+        "capacidade": "nacional",
+        "garantia_meses": "nacional",
+        "material": "nacional",
+        "origem": "brilhante",
+        "peso_g": "branco",
+        "tensao": "220V",
+        "voltage": "importado"
+      },
+      "category": "eletronicos",
+      "discounts": [
+        {
+          "cents": 1882,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 1081,
+          "kind": "cupom"
+        }
+      ],
+      "name": "Monitor LED Smart 452",
+      "qty": 1,
+      "sku": "SKUX-4448578",
+      "tags": [
+        "cozinha",
+        "jardim"
+      ],
+      "unit_price_cents": 145711,
+      "variants": [
+        {
+          "code": "V-121-RD",
+          "price_history": [
+            {
+              "at": "2024-05-21",
+              "cents": 67804,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-07-04",
+              "cents": 51900,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-15",
+              "cents": 87057,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-12-11",
+              "cents": 101766,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 27
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "A12",
+          "bin": "85",
+          "shelf": "4"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "branco",
+        "capacidade": "brilhante",
+        "color": "24",
+        "garantia_meses": "importado",
+        "material": "P",
+        "origem": "brilhante",
+        "peso_g": "500",
+        "tamanho": "M",
+        "tensao": "fosco",
+        "voltage": "110V"
+      },
+      "category": "livros",
+      "discounts": [
+        {
+          "cents": 2177,
+          "kind": "volume"
+        },
+        {
+          "cents": 1562,
+          "kind": "volume"
+        },
+        {
+          "cents": 864,
+          "kind": "volume"
+        },
+        {
+          "cents": 2954,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Fone Bluetooth Pro 792",
+      "qty": 4,
+      "sku": "SKUX-4156662",
+      "tags": [
+        "acessorios",
+        "infantil"
+      ],
+      "unit_price_cents": 57224,
+      "variants": [
+        {
+          "code": "V-779-WH",
+          "price_history": [
+            {
+              "at": "2024-08-27",
+              "cents": 34764,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-01",
+              "cents": 133046,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-07-26",
+              "cents": 114588,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-03-10",
+              "cents": 83000,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-12-07",
+              "cents": 190584,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 223
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "C14",
+          "bin": "63",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "P",
+        "capacidade": "P",
+        "color": "fosco",
+        "garantia_meses": "500",
+        "material": "220V",
+        "origem": "G",
+        "peso_g": "inox",
+        "voltage": "1200"
+      },
+      "category": "casa",
+      "discounts": [
+        {
+          "cents": 2479,
+          "kind": "cupom"
+        },
+        {
+          "cents": 267,
+          "kind": "cupom"
+        }
+      ],
+      "name": "Monitor LED Classic 860",
+      "qty": 2,
+      "sku": "SKUX-3804818",
+      "tags": [
+        "cozinha",
+        "livros"
+      ],
+      "unit_price_cents": 25746,
+      "variants": [
+        {
+          "code": "V-961-WH",
+          "price_history": [
+            {
+              "at": "2024-07-07",
+              "cents": 5922,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-10-19",
+              "cents": 70928,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-03-13",
+              "cents": 137941,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-21",
+              "cents": 144748,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 201
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "D07",
+          "bin": "01",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "500",
+        "capacidade": "24",
+        "color": "12",
+        "garantia_meses": "12",
+        "material": "nacional",
+        "origem": "azul",
+        "peso_g": "nacional",
+        "tamanho": "branco",
+        "tensao": "inox",
+        "voltage": "preto"
+      },
+      "category": "moda",
+      "discounts": [
+        {
+          "cents": 663,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1470,
+          "kind": "volume"
+        },
+        {
+          "cents": 199,
+          "kind": "volume"
+        },
+        {
+          "cents": 892,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Jogo de Lencol Compacto 836",
+      "qty": 2,
+      "sku": "SKUX-0018644",
+      "tags": [
+        "acessorios",
+        "jardim"
+      ],
+      "unit_price_cents": 97187,
+      "variants": [
+        {
+          "code": "V-273-RD",
+          "price_history": [
+            {
+              "at": "2024-12-24",
+              "cents": 160711,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-08",
+              "cents": 184197,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-09",
+              "cents": 64899,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-11",
+              "cents": 95800,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-02-06",
+              "cents": 179063,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 80
+        }
+      ],
+      "warehouse": {
+        "code": "CD-RS-01",
+        "location": {
+          "aisle": "A10",
+          "bin": "80",
+          "shelf": "2"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "grafite",
+        "capacidade": "preto",
+        "color": "grafite",
+        "garantia_meses": "12",
+        "material": "1200",
+        "origem": "fosco",
+        "peso_g": "220V",
+        "tamanho": "brilhante",
+        "tensao": "fosco",
+        "voltage": "1200"
+      },
+      "category": "casa",
+      "discounts": [
+        {
+          "cents": 2580,
+          "kind": "cupom"
+        },
+        {
+          "cents": 582,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Teclado Mecanico Plus 555",
+      "qty": 2,
+      "sku": "SKUX-0882365",
+      "tags": [
+        "automotivo",
+        "pet"
+      ],
+      "unit_price_cents": 32798,
+      "variants": [
+        {
+          "code": "V-184-RD",
+          "price_history": [
+            {
+              "at": "2024-04-07",
+              "cents": 30325,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-02",
+              "cents": 191659,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-04-19",
+              "cents": 77342,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 165
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "C30",
+          "bin": "56",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "G",
+        "capacidade": "nacional",
+        "garantia_meses": "220V",
+        "material": "110V",
+        "origem": "brilhante",
+        "peso_g": "branco",
+        "tamanho": "M",
+        "tensao": "inox",
+        "voltage": "branco"
+      },
+      "category": "livros",
+      "discounts": [
+        {
+          "cents": 196,
+          "kind": "cupom"
+        },
+        {
+          "cents": 1471,
+          "kind": "campanha"
+        },
+        {
+          "cents": 168,
+          "kind": "volume"
+        }
+      ],
+      "name": "Cafeteira Expresso Pro 760",
+      "qty": 4,
+      "sku": "SKUX-2208681",
+      "tags": [
+        "acessorios",
+        "cozinha",
+        "livros",
+        "automotivo"
+      ],
+      "unit_price_cents": 80483,
+      "variants": [
+        {
+          "code": "V-860-BL",
+          "price_history": [
+            {
+              "at": "2024-01-11",
+              "cents": 82530,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-05-23",
+              "cents": 161507,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-08-22",
+              "cents": 153760,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-02-03",
+              "cents": 123878,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 20
+        },
+        {
+          "code": "V-798-GR",
+          "price_history": [
+            {
+              "at": "2024-03-15",
+              "cents": 185870,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-11-22",
+              "cents": 79600,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-05-07",
+              "cents": 146142,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            }
+          ],
+          "stock": 390
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "C32",
+          "bin": "14",
+          "shelf": "1"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "branco",
+        "capacidade": "grafite",
+        "garantia_meses": "azul",
+        "material": "preto",
+        "origem": "24",
+        "peso_g": "M",
+        "tamanho": "preto",
+        "tensao": "1200",
+        "voltage": "500"
+      },
+      "category": "esporte",
+      "discounts": [
+        {
+          "cents": 1695,
+          "kind": "volume"
+        },
+        {
+          "cents": 2986,
+          "kind": "volume"
+        },
+        {
+          "cents": 2294,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1203,
+          "kind": "fidelidade"
+        }
+      ],
+      "name": "Liquidificador Duo 577",
+      "qty": 2,
+      "sku": "SKUX-1559061",
+      "tags": [
+        "casa",
+        "esporte",
+        "livros"
+      ],
+      "unit_price_cents": 191960,
+      "variants": [
+        {
+          "code": "V-924-WH",
+          "price_history": [
+            {
+              "at": "2024-06-02",
+              "cents": 198757,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-05",
+              "cents": 166214,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-08-18",
+              "cents": 154471,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            }
+          ],
+          "stock": 136
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "B23",
+          "bin": "32",
+          "shelf": "3"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "P",
+        "capacidade": "branco",
+        "color": "P",
+        "garantia_meses": "24",
+        "material": "azul",
+        "peso_g": "preto",
+        "tamanho": "inox",
+        "voltage": "nacional"
+      },
+      "category": "cozinha",
+      "discounts": [
+        {
+          "cents": 1475,
+          "kind": "cupom"
+        },
+        {
+          "cents": 2267,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 2158,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1135,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Cafeteira Expresso Duo 741",
+      "qty": 3,
+      "sku": "SKUX-3701018",
+      "tags": [
+        "eletronicos",
+        "cozinha"
+      ],
+      "unit_price_cents": 68747,
+      "variants": [
+        {
+          "code": "V-179-RD",
+          "price_history": [
+            {
+              "at": "2024-10-16",
+              "cents": 129241,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-12-27",
+              "cents": 25499,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-09-06",
+              "cents": 191921,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 315
+        },
+        {
+          "code": "V-213-BL",
+          "price_history": [
+            {
+              "at": "2024-09-15",
+              "cents": 50756,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-03-15",
+              "cents": 133722,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            },
+            {
+              "at": "2024-10-02",
+              "cents": 80669,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-10-12",
+              "cents": 117888,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-02-25",
+              "cents": 10839,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 376
+        }
+      ],
+      "warehouse": {
+        "code": "CD-SP-01",
+        "location": {
+          "aisle": "A21",
+          "bin": "74",
+          "shelf": "8"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "branco",
+        "capacidade": "1200",
+        "color": "branco",
+        "garantia_meses": "importado",
+        "material": "500",
+        "origem": "M",
+        "peso_g": "G",
+        "tamanho": "500",
+        "tensao": "preto",
+        "voltage": "inox"
+      },
+      "category": "beleza",
+      "discounts": [
+        {
+          "cents": 2608,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1217,
+          "kind": "campanha"
+        },
+        {
+          "cents": 1046,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Mochila Executiva Turbo 769",
+      "qty": 4,
+      "sku": "SKUX-1719714",
+      "tags": [
+        "acessorios",
+        "casa",
+        "automotivo"
+      ],
+      "unit_price_cents": 84817,
+      "variants": [
+        {
+          "code": "V-787-BL",
+          "price_history": [
+            {
+              "at": "2024-11-19",
+              "cents": 153080,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-03-03",
+              "cents": 91531,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "CO",
+                  "name": "Centro-Oeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-10",
+              "cents": 102202,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "SE",
+                  "name": "Sudeste"
+                }
+              }
+            }
+          ],
+          "stock": 221
+        }
+      ],
+      "warehouse": {
+        "code": "CD-MG-01",
+        "location": {
+          "aisle": "B07",
+          "bin": "12",
+          "shelf": "5"
+        }
+      }
+    },
+    {
+      "attributes": {
+        "acabamento": "importado",
+        "capacidade": "G",
+        "color": "24",
+        "garantia_meses": "M",
+        "material": "grafite",
+        "origem": "fosco",
+        "peso_g": "branco",
+        "tamanho": "inox",
+        "tensao": "brilhante",
+        "voltage": "branco"
+      },
+      "category": "acessorios",
+      "discounts": [
+        {
+          "cents": 213,
+          "kind": "campanha"
+        },
+        {
+          "cents": 709,
+          "kind": "fidelidade"
+        },
+        {
+          "cents": 853,
+          "kind": "volume"
+        },
+        {
+          "cents": 1667,
+          "kind": "campanha"
+        }
+      ],
+      "name": "Cafeteira Expresso Pro 834",
+      "qty": 2,
+      "sku": "SKUX-4255674",
+      "tags": [
+        "cozinha",
+        "jardim"
+      ],
+      "unit_price_cents": 141843,
+      "variants": [
+        {
+          "code": "V-524-WH",
+          "price_history": [
+            {
+              "at": "2024-05-13",
+              "cents": 148370,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-01-18",
+              "cents": 58616,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-11-23",
+              "cents": 84696,
+              "source": {
+                "kind": "contrato",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-03-17",
+              "cents": 3615,
+              "source": {
+                "kind": "promocao",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 224
+        },
+        {
+          "code": "V-815-GR",
+          "price_history": [
+            {
+              "at": "2024-08-13",
+              "cents": 4007,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            },
+            {
+              "at": "2024-01-25",
+              "cents": 25376,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "N",
+                  "name": "Norte"
+                }
+              }
+            },
+            {
+              "at": "2024-06-20",
+              "cents": 142319,
+              "source": {
+                "kind": "leilao",
+                "region": {
+                  "code": "S",
+                  "name": "Sul"
+                }
+              }
+            },
+            {
+              "at": "2024-10-22",
+              "cents": 110754,
+              "source": {
+                "kind": "tabela",
+                "region": {
+                  "code": "NE",
+                  "name": "Nordeste"
+                }
+              }
+            }
+          ],
+          "stock": 178
+        }
+      ],
+      "warehouse": {
+        "code": "CD-PR-01",
+        "location": {
+          "aisle": "A10",
+          "bin": "69",
+          "shelf": "2"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "ab_bucket": "b0",
+    "app_version": "9.16.1",
+    "campaign_id": "cmp_8824",
+    "checkout_ms": 13124,
+    "client_tz": "America/Sao_Paulo",
+    "device_model": "Galaxy A55",
+    "experiment": "recomendacao_b",
+    "ip_hash": "c037405162ab5c28",
+    "locale": "es-AR",
+    "os": "Android 14",
+    "payment_method": "cartao_debito",
+    "referrer": "afiliado",
+    "risk_score": 498,
+    "session_id": "sess_b386ca29ebee5f73",
+    "store_id": "loja_sp_04",
+    "utm_campaign": "black_dezembro",
+    "utm_medium": "referral",
+    "utm_source": "google",
+    "visitor_id": "vis_39a37dcc7f2b204b",
+    "warehouse_hint": "CD-PR-01",
+    "x_attr_000": {
+      "n": 68628,
+      "s": "nacional"
+    },
+    "x_attr_001": "v_9d4dbc6e133debb6",
+    "x_attr_002": "v_9cbb898371229c61",
+    "x_attr_003": "v_89362306b27a57ba",
+    "x_attr_004": "v_24e9f3def949bb22",
+    "x_attr_005": {
+      "n": 12221,
+      "s": "inox"
+    },
+    "x_attr_006": "v_c1ce64caf90224f1",
+    "x_attr_007": "v_b70c0593f0b631ef",
+    "x_attr_008": "v_cc11f946f50828a9",
+    "x_attr_009": "v_b3e605abd4ae4ceb",
+    "x_attr_010": {
+      "n": 23917,
+      "s": "fosco"
+    },
+    "x_attr_011": "v_e8ad15f9a2631769",
+    "x_attr_012": "v_36f30dbde45359ec",
+    "x_attr_013": "v_8646a52844685c89",
+    "x_attr_014": "v_9681e2c4901d1c4f",
+    "x_attr_015": {
+      "n": 71735,
+      "s": "grafite"
+    },
+    "x_attr_016": "v_4a05b7793f14b9df",
+    "x_attr_017": "v_d93f063f2b62a027",
+    "x_attr_018": "v_633e86f9d500ba2c",
+    "x_attr_019": "v_824baf39ef6bb9f3",
+    "x_attr_020": {
+      "n": 51776,
+      "s": "grafite"
+    },
+    "x_attr_021": "v_d79fa0520024771f",
+    "x_attr_022": "v_57bdbc59ef13ce80",
+    "x_attr_023": "v_101106c747c4c681",
+    "x_attr_024": "v_d4a7787824570c35",
+    "x_attr_025": {
+      "n": 32330,
+      "s": "preto"
+    },
+    "x_attr_026": "v_9e1ea315c3379098",
+    "x_attr_027": "v_f8511d1e4ec64fc9",
+    "x_attr_028": "v_a4ed3c85dede25a5",
+    "x_attr_029": "v_9e47e36cc1ad445",
+    "x_attr_030": {
+      "n": 64569,
+      "s": "G"
+    },
+    "x_attr_031": "v_d40898f052b7b924",
+    "x_attr_032": "v_27e4989ea5eb2de7",
+    "x_attr_033": "v_4228d3e9b25bd157",
+    "x_attr_034": "v_6a60e02307e647d3",
+    "x_attr_035": {
+      "n": 764,
+      "s": "azul"
+    },
+    "x_attr_036": "v_817f283f117a439c",
+    "x_attr_037": "v_b445b0e88a54f799",
+    "x_attr_038": "v_141973688bc76316",
+    "x_attr_039": "v_f1134b0d9c32aa7c",
+    "x_attr_040": {
+      "n": 50551,
+      "s": "brilhante"
+    },
+    "x_attr_041": "v_9598892f93d74104",
+    "x_attr_042": "v_acafdf84ccf21bfc",
+    "x_attr_043": "v_7b2a09f5ac806261",
+    "x_attr_044": "v_1c3c2a1f463fd2bf",
+    "x_attr_045": {
+      "n": 53619,
+      "s": "inox"
+    },
+    "x_attr_046": "v_10740f25f1044ca4",
+    "x_attr_047": "v_3de1eb0acdb56393",
+    "x_attr_048": "v_7180cf63b4d6aa0f",
+    "x_attr_049": "v_bf742a113b9428ad",
+    "x_attr_050": {
+      "n": 21638,
+      "s": "inox"
+    },
+    "x_attr_051": "v_a4c9b4de8db8a5b3",
+    "x_attr_052": "v_ea7c86ab541bc3b3",
+    "x_attr_053": "v_adc8b00a7b5c85f7",
+    "x_attr_054": "v_829c6afa254564a8",
+    "x_attr_055": {
+      "n": 5835,
+      "s": "500"
+    },
+    "x_attr_056": "v_32065bdf771ef2ad",
+    "x_attr_057": "v_2072258ff45fc8d8",
+    "x_attr_058": "v_b1e870125c4964c6",
+    "x_attr_059": "v_a1102498a2764b06",
+    "x_attr_060": {
+      "n": 36773,
+      "s": "preto"
+    },
+    "x_attr_061": "v_254a6a48adb76c92"
+  },
+  "notes": "Pedido marcado para auditoria por valor acima da media do cliente. Substituicao de item por indisponibilidade, variante equivalente enviada. Item com restricao de transporte aereo, roteirizado por via terrestre. Endereco de entrega em condominio, deixar na portaria se ausente. Substituicao de item por indisponibilidade, variante equivalente enviada. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Observacao do separador: conferir quantidade do item de maior giro. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Cliente corporativo com condicao comercial negociada por contrato anual. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Garantia estendida oferecida no checkout e recusada pelo cliente. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Reagendamento solicitado pelo cliente via atendimento telefonico. Reagendamento solicitado pelo cliente via atendimento telefonico. Promocao relampago aplicada automaticamente durante a janela da campanha. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Entrega em area de risco, transportadora exige agendamento previo. Produto fragil, favor sinalizar a caixa com etiqueta de cuidado. Item com restricao de transporte aereo, roteirizado por via terrestre. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Prazo de entrega ampliado por restricao de circulacao na regiao. Item com restricao de transporte aereo, roteirizado por via terrestre. Devolucao parcial autorizada, aguardando coleta reversa pela transportadora. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Pagamento via pix confirmado em menos de um minuto apos o checkout. Entrega em area de risco, transportadora exige agendamento previo. Transportadora relatou avaria na embalagem externa durante o transporte. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Pedido com pagamento aprovado apos revisao manual do antifraude. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Observacao do separador: conferir quantidade do item de maior giro. Produto fragil, favor sinalizar a caixa com etiqueta de cuidado. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Item com restricao de transporte aereo, roteirizado por via terrestre. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Substituicao de item por indisponibilidade, variante equivalente enviada. Garantia estendida oferecida no checkout e recusada pelo cliente. Cupom aplicado manualmente pelo atendimento apos falha no checkout. Prazo de entrega ampliado por restricao de circulacao na regiao. Item com restricao de transporte aereo, roteirizado por via terrestre. Reagendamento solicitado pelo cliente via atendimento telefonico. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Cliente corporativo com condicao comercial negociada por contrato anual. Entrega em area de risco, transportadora exige agendamento previo. Pedido consolidado com outro do mesmo cliente para reduzir frete. Centro de distribuicao sinalizou estoque baixo para o item principal. Divergencia de peso detectada na conferencia, recontagem realizada. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Item com restricao de transporte aereo, roteirizado por via terrestre. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Transportadora relatou avaria na embalagem externa durante o transporte. Garantia estendida oferecida no checkout e recusada pelo cliente. Cliente corporativo com condicao comercial negociada por contrato anual. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Pedido com pagamento aprovado apos revisao manual do antifraude. Observacao do separador: conferir quantidade do item de maior giro. Endereco de entrega em condominio, deixar na portaria se ausente. Cupom aplicado manualmente pelo atendimento apos falha no checkout. Pagamento via pix confirmado em menos de um minuto apos o checkout. Separacao parcial: um item saiu de outro centro de distribuicao. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Transportadora relatou avaria na embalagem externa durante o transporte. Atendimento confirmou dados cadastrais por telefone antes do envio. Substituicao de item por indisponibilidade, variante equivalente enviada. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Atendimento registrou duvida sobre compatibilidade entre dois itens. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Pedido elegivel para retirada em loja, cliente optou por entrega. Observacao interna: verificar disponibilidade antes de confirmar prazo. Devolucao parcial autorizada, aguardando coleta reversa pela transportadora. Transportadora relatou avaria na embalagem externa durante o transporte. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Transportadora relatou avaria na embalagem externa durante o transporte. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Cliente informou que o telefone de contato mudou recentemente. Item com restricao de transporte aereo, roteirizado por via terrestre. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Pagamento via pix confirmado em menos de um minuto apos o checkout. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Pedido consolidado com outro do mesmo cliente para reduzir frete. Garantia estendida oferecida no checkout e recusada pelo cliente. Endereco de entrega em condominio, deixar na portaria se ausente. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Endereco de entrega em condominio, deixar na portaria se ausente. Observacao interna: verificar disponibilidade antes de confirmar prazo. Cliente informou que o telefone de contato mudou recentemente. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Garantia estendida oferecida no checkout e recusada pelo cliente. Garantia estendida oferecida no checkout e recusada pelo cliente. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Reagendamento solicitado pelo cliente via atendimento telefonico. Cliente corporativo com condicao comercial negociada por contrato anual. Garantia estendida oferecida no checkout e recusada pelo cliente. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Observacao interna: verificar disponibilidade antes de confirmar prazo. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Centro de distribuicao sinalizou estoque baixo para o item principal. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Reagendamento solicitado pelo cliente via atendimento telefonico. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Transportadora relatou avaria na embalagem externa durante o transporte. Observacao do separador: conferir quantidade do item de maior giro. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Observacao do separador: conferir quantidade do item de maior giro. Pedido consolidado com outro do mesmo cliente para reduzir frete. Pedido com pagamento aprovado apos revisao manual do antifraude. Produto fragil, favor sinalizar a caixa com etiqueta de cuidado. Garantia estendida oferecida no checkout e recusada pelo cliente. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Cliente corporativo com condicao comercial negociada por contrato anual. Observacao do separador: conferir quantidade do item de maior giro. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Observacao do separador: conferir quantidade do item de maior giro. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Substituicao de item por indisponibilidade, variante equivalente enviada. Pedido elegivel para retirada em loja, cliente optou por entrega. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Entrega agendada para o proximo dia util conforme preferencia do cliente. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Cupom aplicado manualmente pelo atendimento apos falha no checkout. Transportadora relatou avaria na embalagem externa durante o transporte. Prazo de entrega ampliado por restricao de circulacao na regiao. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Prazo de entrega ampliado por restricao de circulacao na regiao. Pagamento via pix confirmado em menos de um minuto apos o checkout. Observacao do separador: conferir quantidade do item de maior giro. Entrega agendada para o proximo dia util conforme preferencia do cliente. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Centro de distribuicao sinalizou estoque baixo para o item principal. Observacao interna: verificar disponibilidade antes de confirmar prazo. Divergencia de peso detectada na conferencia, recontagem realizada. Cliente corporativo com condicao comercial negociada por contrato anual. Transportadora relatou avaria na embalagem externa durante o transporte. Centro de distribuicao sinalizou estoque baixo para o item principal. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Pedido elegivel para retirada em loja, cliente optou por entrega. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Endereco de entrega em condominio, deixar na portaria se ausente. Pedido elegivel para retirada em loja, cliente optou por entrega. Item com restricao de transporte aereo, roteirizado por via terrestre. Observacao interna: verificar disponibilidade antes de confirmar prazo. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Garantia estendida oferecida no checkout e recusada pelo cliente. Pedido marcado para auditoria por valor acima da media do cliente. Transportadora relatou avaria na embalagem externa durante o transporte. Produto fragil, favor sinalizar a caixa com etiqueta de cuidado. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Reagendamento solicitado pelo cliente via atendimento telefonico. Entrega agendada para o proximo dia util conforme preferencia do cliente. Prazo de entrega ampliado por restricao de circulacao na regiao. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Substituicao de item por indisponibilidade, variante equivalente enviada. Reagendamento solicitado pelo cliente via atendimento telefonico. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Divergencia de peso detectada na conferencia, recontagem realizada. Divergencia de peso detectada na conferencia, recontagem realizada. Endereco de entrega em condominio, deixar na portaria se ausente. Promocao relampago aplicada automaticamente durante a janela da campanha. Atendimento registrou duvida sobre compatibilidade entre dois itens. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Entrega em area de risco, transportadora exige agendamento previo. Item com restricao de transporte aereo, roteirizado por via terrestre. Pedido consolidado com outro do mesmo cliente para reduzir frete. Substituicao de item por indisponibilidade, variante equivalente enviada. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Pedido elegivel para retirada em loja, cliente optou por entrega. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Substituicao de item por indisponibilidade, variante equivalente enviada. Prazo de entrega ampliado por restricao de circulacao na regiao. Endereco de entrega em condominio, deixar na portaria se ausente. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Atendimento confirmou dados cadastrais por telefone antes do envio. Substituicao de item por indisponibilidade, variante equivalente enviada. Item com restricao de transporte aereo, roteirizado por via terrestre. Entrega em area de risco, transportadora exige agendamento previo. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Observacao do separador: conferir quantidade do item de maior giro. Endereco de entrega em condominio, deixar na portaria se ausente. Item com restricao de transporte aereo, roteirizado por via terrestre. Atendimento registrou duvida sobre compatibilidade entre dois itens. Cliente corporativo com condicao comercial negociada por contrato anual. Houve tentativa de entrega sem sucesso, destinatario ausente no local. Divergencia de peso detectada na conferencia, recontagem realizada. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Substituicao de item por indisponibilidade, variante equivalente enviada. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Reagendamento solicitado pelo cliente via atendimento telefonico. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Endereco de entrega em condominio, deixar na portaria se ausente. Item com restricao de transporte aereo, roteirizado por via terrestre. Pedido consolidado com outro do mesmo cliente para reduzir frete. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Codigo de rastreio reemitido apos perda do volume na triagem inicial. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Reagendamento solicitado pelo cliente via atendimento telefonico. Divergencia de peso detectada na conferencia, recontagem realizada. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Entrega agendada para o proximo dia util conforme preferencia do cliente. Pedido elegivel para retirada em loja, cliente optou por entrega. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Pedido consolidado com outro do mesmo cliente para reduzir frete. Pedido com pagamento aprovado apos revisao manual do antifraude. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Separacao parcial: um item saiu de outro centro de distribuicao. Transportadora relatou avaria na embalagem externa durante o transporte. Cupom aplicado manualmente pelo atendimento apos falha no checkout. Entrega agendada para o proximo dia util conforme preferencia do cliente. Garantia estendida oferecida no checkout e recusada pelo cliente. Pagamento via pix confirmado em menos de um minuto apos o checkout. Cliente informou que o telefone de contato mudou recentemente. Substituicao de item por indisponibilidade, variante equivalente enviada. Endereco de entrega em condominio, deixar na portaria se ausente. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Atendimento confirmou dados cadastrais por telefone antes do envio. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Promocao relampago aplicada automaticamente durante a janela da campanha. Entrega em area de risco, transportadora exige agendamento previo. Separacao parcial: um item saiu de outro centro de distribuicao. Observacao interna: verificar disponibilidade antes de confirmar prazo. Endereco de entrega em condominio, deixar na portaria se ausente. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Devolucao parcial autorizada, aguardando coleta reversa pela transportadora. Observacao do separador: conferir quantidade do item de maior giro. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Atendimento confirmou dados cadastrais por telefone antes do envio. Transportadora relatou avaria na embalagem externa durante o transporte. Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Separacao parcial: um item saiu de outro centro de distribuicao. Promocao relampago aplicada automaticamente durante a janela da campanha. Pedido marcado para auditoria por valor acima da media do cliente. Reagendamento solicitado pelo cliente via atendimento telefonico. Pedido marcado para auditoria por valor acima da media do cliente. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Item com restricao de transporte aereo, roteirizado por via terrestre. Divergencia de peso detectada na conferencia, recontagem realizada. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Observacao interna: verificar disponibilidade antes de confirmar prazo. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Pedido consolidado com outro do mesmo cliente para reduzir frete. Cliente corporativo com condicao comercial negociada por contrato anual. Promocao relampago aplicada automaticamente durante a janela da campanha. Garantia estendida oferecida no checkout e recusada pelo cliente. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Atendimento confirmou dados cadastrais por telefone antes do envio. Atendimento registrou duvida sobre compatibilidade entre dois itens. Produto fragil, favor sinalizar a caixa com etiqueta de cuidado. Substituicao de item por indisponibilidade, variante equivalente enviada. Cliente relatou dificuldade de navegacao no aplicativo durante a compra. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Substituicao de item por indisponibilidade, variante equivalente enviada. Pedido elegivel para retirada em loja, cliente optou por entrega. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Pedido marcado para auditoria por valor acima da media do cliente. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Endereco de entrega em condominio, deixar na portaria se ausente. Entrega agendada para o proximo dia util conforme preferencia do cliente. Promocao relampago aplicada automaticamente durante a janela da campanha. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Atendimento confirmou dados cadastrais por telefone antes do envio. Observacao interna: verificar disponibilidade antes de confirmar prazo. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Cliente pediu que a nota fiscal fosse enviada por email separadamente. Atendimento registrou duvida sobre compatibilidade entre dois itens. Historico mostra duas tentativas de pagamento recusadas antes da aprovacao. Item presente: solicitado embrulho sem indicacao de valor na embalagem. Entrega em area de risco, transportadora exige agendamento previo. Item de pre-venda com previsao de disponibilidade para o mes seguinte. Atendimento registrou duvida sobre compatibilidade entre dois itens. Observacao interna: verificar disponibilidade antes de confirmar prazo. Garantia estendida oferecida no checkout e recusada pelo cliente. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Pedido elegivel para retirada em loja, cliente optou por entrega. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Reagendamento solicitado pelo cliente via atendimento telefonico. Entrega agendada para o proximo dia util conforme preferencia do cliente. Garantia estendida oferecida no checkout e recusada pelo cliente. Pedido com pagamento aprovado apos revisao manual do antifraude. Produto frag",
+  "shipping": {
+    "carrier": "azul_cargo",
+    "cost_cents": 510,
+    "eta_days": 20,
+    "method": "expresso",
+    "tracking": {
+      "code": "BR499362795BR",
+      "events": [
+        {
+          "at": "2025-04-27T10:07:00.000Z",
+          "location": {
+            "city": "Curitiba",
+            "state": "PR"
+          },
+          "status": "aguardando_retirada"
+        },
+        {
+          "at": "2025-04-28T16:07:00.000Z",
+          "location": {
+            "city": "Campinas",
+            "state": "SP"
+          },
+          "status": "destinatario_ausente"
+        },
+        {
+          "at": "2025-04-29T17:07:00.000Z",
+          "location": {
+            "city": "Porto Alegre",
+            "state": "RS"
+          },
+          "status": "em_transito"
+        },
+        {
+          "at": "2025-04-29T19:07:00.000Z",
+          "location": {
+            "city": "Manaus",
+            "state": "AM"
+          },
+          "status": "destinatario_ausente"
+        },
+        {
+          "at": "2025-04-30T09:07:00.000Z",
+          "location": {
+            "city": "Recife",
+            "state": "PE"
+          },
+          "status": "aguardando_retirada"
+        },
+        {
+          "at": "2025-05-02T00:07:00.000Z",
+          "location": {
+            "city": "Campinas",
+            "state": "SP"
+          },
+          "status": "entregue"
+        },
+        {
+          "at": "2025-05-02T13:07:00.000Z",
+          "location": {
+            "city": "Curitiba",
+            "state": "PR"
+          },
+          "status": "chegou_unidade"
+        },
+        {
+          "at": "2025-05-03T19:07:00.000Z",
+          "location": {
+            "city": "Niteroi",
+            "state": "RJ"
+          },
+          "status": "aguardando_retirada"
+        },
+        {
+          "at": "2025-05-05T08:07:00.000Z",
+          "location": {
+            "city": "Campinas",
+            "state": "SP"
+          },
+          "status": "destinatario_ausente"
+        },
+        {
+          "at": "2025-05-06T13:07:00.000Z",
+          "location": {
+            "city": "Joinville",
+            "state": "SC"
+          },
+          "status": "entregue"
+        },
+        {
+          "at": "2025-05-07T19:07:00.000Z",
+          "location": {
+            "city": "Curitiba",
+            "state": "PR"
+          },
+          "status": "saiu_para_entrega"
+        },
+        {
+          "at": "2025-05-09T09:07:00.000Z",
+          "location": {
+            "city": "Niteroi",
+            "state": "RJ"
+          },
+          "status": "aguardando_retirada"
+        },
+        {
+          "at": "2025-05-10T03:07:00.000Z",
+          "location": {
+            "city": "Goiania",
+            "state": "GO"
+          },
+          "status": "entregue"
+        }
+      ]
+    },
+    "weight_grams": 4486
+  },
+  "status": "paid",
+  "tags": [
+    "frete_gratis",
+    "primeira_compra",
+    "assinatura",
+    "pre_venda",
+    "pad_canal_b",
+    "pad_auditoria_b",
+    "pad_devolucao_a",
+    "pad_devolucao_b",
+    "pad_garantia_a"
+  ],
+  "total_cents": 5845670
+}

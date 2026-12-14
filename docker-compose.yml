@@ -1,0 +1,186 @@
+# =============================================================================
+#  Bancada PostgreSQL (JSONB) vs MongoDB -- dados semiestruturados
+#
+#  Apenas UM SGBD de pe por vez. O orquestrador (scripts/run-all.sh) sobe a
+#  engine da celula, espera o healthcheck, roda a medicao e derruba com
+#  `down -v` destruindo o volume. Subir os dois ao mesmo tempo criaria disputa
+#  de CPU e de I/O e invalidaria qualquer numero.
+#
+#    docker compose up -d postgres
+#    docker compose run --rm bench run --engine postgres --scale 10000 ...
+#    docker compose down -v
+#
+#  Os limites de CPU e memoria sao IDENTICOS para as duas engines e impostos
+#  por cgroup -- e tambem de onde saem as metricas do Nivel C.
+# =============================================================================
+
+name: jsonbench
+
+networks:
+  bench:
+    driver: bridge
+
+volumes:
+  # Volumes NOMEADOS: ext4 dentro da VM do WSL2. Nunca bind mount para caminho
+  # do Windows -- /mnt/c passa por drvfs/9p e o I/O do filesystem dominaria o
+  # tempo medido.
+  pgdata:
+  mongodata:
+  mongoconfigdb:
+
+services:
+
+  # ---------------------------------------------------------------------------
+  postgres:
+    image: ${PG_IMAGE:-postgres:18.7}
+    container_name: jsonbench-postgres
+    networks: [bench]
+
+    cpus: 4.0
+    mem_limit: 4g
+    # /dev/shm e usado por tuplestores de consulta paralela. O paralelismo
+    # intra-consulta esta desligado por paridade, mas 64 MB (o default do
+    # Docker) e apertado demais para qualquer folga. Conta contra mem_limit.
+    shm_size: 256m
+
+    environment:
+      POSTGRES_USER: ${BENCH_USER:-bench}
+      POSTGRES_PASSWORD: ${BENCH_PASSWORD:-bench}
+      POSTGRES_DB: ${BENCH_DB:-bench}
+
+      # PGDATA explicito: a imagem oficial do PG 18 mudou o caminho default, e
+      # o postgresql.conf aponta data_directory para ca. Fixar aqui torna a
+      # configuracao estavel entre versoes de imagem.
+      PGDATA: /var/lib/postgresql/data/pgdata
+
+      # PARIDADE DE COLLATION. Sem locale C o PG compara strings via libc/ICU
+      # enquanto o Mongo compara byte a byte -- vale 2-3x em indice de texto.
+      # --data-checksums ja e default no PG 18; escrito para ficar auditavel
+      # (o par e o checksum do WiredTiger, tambem ligado por default).
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C --data-checksums"
+
+    command:
+      - postgres
+      - -c
+      - config_file=/etc/postgresql/postgresql.conf
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/postgres/postgresql.conf:/etc/postgresql/postgresql.conf:ro
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/10-init.sql:ro
+
+    ports:
+      - "${PG_PORT:-55432}:5432"
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${BENCH_USER:-bench} -d ${BENCH_DB:-bench}"]
+      interval: 2s
+      timeout: 5s
+      retries: 40
+      start_period: 10s
+
+    # A bancada e de I/O e de CPU; logar em json-file sem limite encheria o
+    # disco numa passagem de 500k. O orquestrador captura o que precisa antes do
+    # down -v.
+    logging:
+      driver: json-file
+      options:
+        max-size: "64m"
+        max-file: "3"
+
+  # ---------------------------------------------------------------------------
+  mongo:
+    image: ${MONGO_IMAGE:-mongo:8.3.18}
+    container_name: jsonbench-mongo
+    networks: [bench]
+
+    cpus: 4.0
+    mem_limit: 4g
+
+    # SEM autenticacao, igual ao PostgreSQL com trust na rede interna: um
+    # handshake de SCRAM por conexao seria custo de um lado so. Cliente unico,
+    # rede interna do compose, porta publicada apenas em localhost.
+    command:
+      - mongod
+      - --config
+      - /etc/mongo/mongod.conf
+
+    volumes:
+      - mongodata:/data/db
+      - mongoconfigdb:/data/configdb
+      - ./infra/mongo/mongod.conf:/etc/mongo/mongod.conf:ro
+
+    ports:
+      - "${MONGO_PORT:-57017}:27017"
+
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 2s
+      timeout: 5s
+      retries: 40
+      start_period: 10s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "64m"
+        max-file: "3"
+
+  # ---------------------------------------------------------------------------
+  #  Harness. NAO recebe o socket do Docker: quem orquestra os containers e o
+  #  run-all.sh na distro WSL. Este container so executa a medicao de UMA
+  #  celula e escreve em results/.
+  #
+  #  Em `profiles` para que `docker compose up -d` nunca o suba por acidente;
+  #  o uso e sempre `docker compose run --rm bench ...`.
+  bench:
+    image: jsonbench-harness:local
+    build:
+      context: .
+      dockerfile: harness/Dockerfile
+    container_name: jsonbench-harness
+    networks: [bench]
+    profiles: [tools]
+
+    # 2 CPUs nas cargas de cliente unico. A etapa de concorrencia roda com 4
+    # (BENCH_CPUS=4, definido pelo run-all.sh): com 16 clientes o harness e o banco
+    # disputam CPU, e um cliente saturado mediria o harness, nao o banco. A VM tem 10.
+    cpus: ${BENCH_CPUS:-2.0}
+    # 2 GB nas demais cargas; a de concorrencia usa 5 (BENCH_MEM=5g). Medido em L3 com 16
+    # clientes: cada um monta um lote de 200 documentos de 70 KB (28 MB em strings, mais a
+    # arvore BSON no Mongo), e 16 deles estouraram os 2 GB com OutOfMemoryException.
+    mem_limit: ${BENCH_MEM:-2g}
+
+    # Nivel C: os contadores de cgroup do container do SGBD. `cgroup: host` da ao
+    # harness o namespace de cgroup do HOST, onde os containers aparecem em
+    # /sys/fs/cgroup/docker/<id>. Um bind mount de /sys/fs/cgroup NAO serve: no
+    # Docker Desktop com WSL2 a fonte do bind e mapeada para a distro do usuario,
+    # cuja subarvore (systemd: init.scope, system.slice, user.slice) nao contem os
+    # containers -- foi o que a primeira medicao real mostrou, com o Nivel C inteiro
+    # "nao medido". Verificado: com --cgroupns=host o container enxerga
+    # /sys/fs/cgroup/docker/<id do banco>/{cpu.stat,io.stat,memory.peak}.
+    # Somente leitura por padrao; o harness le, nunca escreve.
+    cgroup: host
+
+    environment:
+      PGHOST: postgres
+      PGPORT: "5432"
+      PGUSER: ${BENCH_USER:-bench}
+      PGPASSWORD: ${BENCH_PASSWORD:-bench}
+      PGDATABASE: ${BENCH_DB:-bench}
+      MONGO_HOST: mongo
+      MONGO_PORT: "27017"
+      BENCH_RESULTS: /work/results
+      BENCH_DATASETS: /work/datasets
+      # Mesma politica de GC do .csproj, repetida em runtime para o caso de a
+      # imagem ser executada fora do compose.
+      DOTNET_gcServer: "0"
+      DOTNET_gcConcurrent: "0"
+      DOTNET_TieredPMStubs: "0"
+
+    volumes:
+      - ./results:/work/results
+      - ./datasets:/work/datasets
+
+    # os dois hostnames resolvem sempre; so um dos SGBDs esta de pe por vez
+    depends_on: []

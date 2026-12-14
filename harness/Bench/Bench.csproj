@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Nucleo de medicao: gerador de documentos, adapters das duas engines,
+       contadores server-side e cronometragem. Deliberadamente SEM ScottPlot: a
+       renderizacao de figuras vive em Bench.Report, porque o SkiaSharp arrasta
+       binarios nativos de toda plataforma conhecida e nada disso tem a ver com
+       medir um SGBD. Manter o nucleo leve tambem deixa Bench.Tests livre deles. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Bench</RootNamespace>
+    <AssemblyName>Bench</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- Controle de GC: ver docs/metodologia.md.
+         Harness de cliente unico sequencial: GC workstation nao concorrente da pausas
+         deterministicas e nao mantem thread de GC em background roubando CPU. -->
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredCompilationQuickJitForLoops>false</TieredCompilationQuickJitForLoops>
+
+    <SelfContained>false</SelfContained>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" Version="3.14.1" />
+    <InternalsVisibleTo Include="Bench.Tests" />
+    <PackageReference Include="Npgsql" Version="11.0.0" />
+  </ItemGroup>
+
+</Project>

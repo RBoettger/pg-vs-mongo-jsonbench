@@ -1,0 +1,28 @@
+<Project>
+
+  <!-- ====================================================================
+       Caminhos de saida curtos no Windows.
+
+       O Windows limita um caminho a 260 caracteres. As saidas de build
+       empilham varios niveis (bin/Release/net10.0/<rid>/publish/runtimes/
+       linux-musl-loongarch64/native/libSkiaSharp.so sao ~90 caracteres por
+       si) e qualquer diretorio de projeto um pouco profundo estoura o
+       limite. O sintoma e MSB3021/MSB3030 em copias de arquivo nativo, e
+       nao da para resolver projeto por projeto.
+
+       Entao no Windows o build sai para %LOCALAPPDATA%\bt\<projeto>\.
+       Saida de build e regeneravel: nada aqui precisa de backup.
+       No Linux (o container onde a bancada de fato roda) nao existe esse
+       limite e a saida fica no lugar padrao, dentro do projeto.
+
+       Para mandar para outro lugar: BENCH_OUT_ROOT=D:\curto
+       ==================================================================== -->
+  <PropertyGroup Condition="'$(OS)' == 'Windows_NT'">
+    <BenchOutRoot Condition="'$(BENCH_OUT_ROOT)' != ''">$(BENCH_OUT_ROOT)</BenchOutRoot>
+    <BenchOutRoot Condition="'$(BenchOutRoot)' == ''">$(LOCALAPPDATA)\bt</BenchOutRoot>
+
+    <BaseOutputPath>$(BenchOutRoot)\$(MSBuildProjectName)\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(BenchOutRoot)\$(MSBuildProjectName)\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+
+</Project>

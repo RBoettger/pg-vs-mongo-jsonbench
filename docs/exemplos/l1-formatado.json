@@ -1,0 +1,120 @@
+{
+  "_id": "6504108578b7406d00000000",
+  "channel": "marketplace",
+  "created_at": "2024-05-21T07:09:00.000Z",
+  "customer": {
+    "address": {
+      "city": "Curitiba",
+      "country": "BR",
+      "state": "PR",
+      "zip": "50988-146"
+    },
+    "email": "cliente00000000@exemplo.com.br",
+    "id": "cust_0000000000",
+    "name": "Beatriz Guimaraes Siqueira",
+    "phone": "+5597963248781",
+    "tier": "diamante"
+  },
+  "items": [
+    {
+      "category": "moda",
+      "name": "Cafeteira Expresso Max 437",
+      "qty": 1,
+      "sku": "SKU-00311-OR",
+      "tags": [
+        "cozinha",
+        "jardim"
+      ],
+      "unit_price_cents": 177730
+    },
+    {
+      "category": "pet",
+      "name": "Mouse Optico Premium 814",
+      "qty": 4,
+      "sku": "SKU-01289-BL",
+      "tags": [
+        "moda"
+      ],
+      "unit_price_cents": 148306
+    },
+    {
+      "category": "cozinha",
+      "name": "Liquidificador Slim 729",
+      "qty": 3,
+      "sku": "SKU-01272-GR",
+      "tags": [
+        "moda",
+        "livros"
+      ],
+      "unit_price_cents": 197760
+    },
+    {
+      "category": "pet",
+      "name": "Monitor LED Slim 759",
+      "qty": 3,
+      "sku": "SKU-00704-GR",
+      "tags": [
+        "moda"
+      ],
+      "unit_price_cents": 83514
+    },
+    {
+      "category": "casa",
+      "name": "Garrafa Termica Premium 995",
+      "qty": 1,
+      "sku": "SKU-00991-OR",
+      "tags": [
+        "infantil",
+        "beleza"
+      ],
+      "unit_price_cents": 185567
+    }
+  ],
+  "metadata": {
+    "ab_bucket": "b3",
+    "app_version": "7.5.7",
+    "campaign_id": "cmp_7400",
+    "checkout_ms": 24850,
+    "client_tz": "America/Recife",
+    "device_model": "iPhone 15",
+    "experiment": "checkout_v3",
+    "ip_hash": "1834cc42b149d6c4",
+    "locale": "en-US",
+    "os": "macOS 15",
+    "payment_method": "cartao_credito",
+    "referrer": "organic_search",
+    "risk_score": 156,
+    "session_id": "sess_ccc179f905815c98",
+    "store_id": "loja_mg_01",
+    "utm_campaign": "always_on",
+    "utm_medium": "email",
+    "utm_source": "newsletter",
+    "visitor_id": "vis_9726d2b601334e82",
+    "warehouse_hint": "CD-MG-01",
+    "x_attr_000": "v_e4ba9ba76e14c962",
+    "x_attr_001": "v_7e04e99040d2c74",
+    "x_attr_002": "v_5b788c51933e9145",
+    "x_attr_003": "v_8eb905a1ef5ade62",
+    "x_attr_004": "v_ba4d463d2e56ed4d",
+    "x_attr_005": "v_6ceefbcd6faca62d",
+    "x_attr_006": "v_d27e4da31f52c74",
+    "x_attr_007": "v_47ea0ae70444cb49",
+    "x_attr_008": "v_35f786a1f21d242b"
+  },
+  "notes": "Frete recalculado por mudanca de CEP depois da confirmacao do pedido. Garantia estendida oferecida no checkout e recusada pelo cliente. Nota fiscal precisa sair no CNPJ informado no cadastro comercial. Pedido reprocessado apos falha temporaria no servico de calculo de frete. Cliente recorrente com historico de compras sem nenhuma ocorrencia. Cliente autorizou deixar o pacote com vizinho previamente cadastrado. Cliente solicitou embalagem reforcada e entrega no periodo da tarde. Substituicao de item por indisponibilidade, variante equivalente enviada. Separacao parcial: um item saiu de outro centro de distribuicao. Pagamento vi",
+  "shipping": {
+    "carrier": "loggi",
+    "cost_cents": 621,
+    "eta_days": 18,
+    "method": "retirada_loja",
+    "weight_grams": 22448
+  },
+  "status": "paid",
+  "tags": [
+    "retirada_loja",
+    "promo_relampago",
+    "reembolso_parcial",
+    "entrega_agendada"
+  ],
+  "total_cents": 1801549
+}

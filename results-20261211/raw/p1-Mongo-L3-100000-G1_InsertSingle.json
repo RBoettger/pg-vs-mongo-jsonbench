@@ -1,0 +1,154 @@
+{
+  "Key": "p1-Mongo-L3-100000-G1_InsertSingle",
+  "Engine": "Mongo",
+  "Level": "L3",
+  "Scale": 100000,
+  "Group": "G1_InsertSingle",
+  "Pass": 1,
+  "ColdCache": false,
+  "Clients": 0,
+  "Concurrency": {},
+  "WindowCgroups": {},
+  "StartedUtc": "2026-12-11T13:42:47.9984349Z",
+  "WallSeconds": 251.7111762,
+  "ServerVersion": "8.3.18",
+  "DocsLoaded": 117933,
+  "Counters": {
+    "Engine": "Mongo",
+    "WorkMicros": 13518154,
+    "PlanMicros": 0,
+    "DurabilityMicros": 140219123,
+    "Ops": 17933,
+    "DurabilityOps": 17939,
+    "LogBytes": 96063360,
+    "LogRecords": 17945,
+    "BlocksRead": 533,
+    "BlocksHit": 313365,
+    "Extra": {
+      "lat_reads_us": 17907,
+      "lat_reads_ops": 69,
+      "lat_writes_us": 153737277,
+      "lat_writes_ops": 17933,
+      "lat_commands_us": 137937,
+      "lat_commands_ops": 796,
+      "log_sync_us": 140219123,
+      "log_sync_ops": 17939,
+      "log_write_ops": 17945,
+      "log_bytes_written": 96063360,
+      "log_bytes_payload": 94926091,
+      "log_max_consecutive_sync": 0,
+      "cache_pages_read": 533,
+      "cache_pages_written": 28285,
+      "cache_pages_requested": 313898,
+      "cache_bytes_inuse": -23990076,
+      "cache_evict_pages": 0,
+      "cache_dirty_bytes": -25017747
+    },
+    "TotalMicros": 153737277,
+    "WorkPerOp": 753.8144203423856,
+    "DurabilityPerOp": 7819.0555400658,
+    "TotalPerOp": 8572.869960408187
+  },
+  "Cgroup": {
+    "Available": true,
+    "CpuUsageUsec": 76639648,
+    "CpuUserUsec": 49032557,
+    "CpuSystemUsec": 27607090,
+    "CpuNrPeriods": 1800,
+    "CpuNrThrottled": 0,
+    "CpuThrottledUsec": 0,
+    "IoReadBytes": 0,
+    "IoWriteBytes": 437686272,
+    "IoReadOps": 0,
+    "IoWriteOps": 36198,
+    "MemoryCurrent": 1639960576,
+    "MemoryPeak": 1912152064,
+    "MemMajorFaults": 0,
+    "ThrottleFraction": 0
+  },
+  "Timings": {
+    "insert_single": {
+      "N": 17933,
+      "Mean": 9943.29225383365,
+      "StdDev": 9858.331043148435,
+      "Cv": 0.9914554245700203,
+      "Min": 6192.253,
+      "P50": 9384.181,
+      "P95": 12071.7298,
+      "P99": 14061.73784,
+      "Max": 751002.5480000001,
+      "Sum": 178313059.98799884
+    }
+  },
+  "Gc": {
+    "insert_single": {
+      "Gen0": 2939,
+      "Gen1": 1,
+      "Gen2": 1,
+      "AllocatedBytes": 6314850008
+    }
+  },
+  "Sizes": {
+    "Engine": "Mongo",
+    "DataBytes": 483422208,
+    "LogicalBytes": 1124583004,
+    "IndexBytes": 37167104,
+    "TotalBytes": 520589312,
+    "PerIndex": {
+      "id": 8331264,
+      "status_created": 6127616,
+      "city": 937984,
+      "tags": 4096000,
+      "skus": 17674240
+    },
+    "PerObject": {
+      "storageSize": 483422208,
+      "size": 1124583004,
+      "totalIndexSize": 37167104,
+      "freeStorageSize": 4202496,
+      "count": 117933,
+      "avgObjSize": 9535
+    },
+    "VolumeBytes": 0,
+    "CompressionRatio": 2.3262957005069986
+  },
+  "IndexEntries": {
+    "id": 117933,
+    "status_created": 117933,
+    "city": 117933,
+    "tags": 708177,
+    "skus": 766324
+  },
+  "IndexBuildSeconds": {
+    "id": 0,
+    "status_created": 0.0335118,
+    "city": 0.0362473,
+    "tags": 0.0255696,
+    "skus": 0.0296534
+  },
+  "QueryOutcomes": {},
+  "QueryCounters": {},
+  "Metadata": {
+    "StartedUtc": "2026-12-11T13:46:58.1141051Z",
+    "Pass": 1,
+    "HostName": "DESKTOP-FBNCMI6",
+    "Kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "CpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "HarnessCpus": 2,
+    "PgImage": "postgres:18.7",
+    "PgDigest": "postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+    "MongoImage": "mongo:8.3.18",
+    "MongoDigest": "mongo@sha256:19ff07e5287e53fda5f44b72880109fda006d97f3120f512b10af9ccbf6c2b77",
+    "WslConfig": "[wsl2];memory=12GB;processors=10;swap=0;",
+    "DbCgroup": "/sys/fs/cgroup/docker/5c0a036564cad3faa0dac5d7b851562a8dc54ae1b0b221dc7122eae6c477844b",
+    "Runtime": ".NET 10.0.16 / linux-x64",
+    "DurabilityProfile": "Durable",
+    "ServerGc": false,
+    "ConcurrentGc": false
+  },
+  "EffectiveConfigFile": "/work/results/config/p1-Mongo-L3-100000-G1_InsertSingle.json",
+  "Warnings": [
+    "W1 parou em 17933 de 20000 amostras pelo teto de 180s: o fsync por documento esta mais lento que o previsto"
+  ],
+  "ParityProblems": []
+}
